@@ -1850,7 +1850,10 @@
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/tokens_9x16.jpg",
     "caption": "My Claude limit was gone by 11am 💀\r\n\r\nI only asked three things, but all in one chat since Monday. Long chats use more of your limit, because Claude re-reads the whole chat every message.\r\n\r\nThe cheat: run ccusage (free, open source) and tell Claude Code:\r\n\r\nRun npx ccusage session and tell me which chat ate my limit. Then add to CLAUDE.md: when we finish a task, remind me to type /clear.\r\n\r\nYou see every session and how many tokens it used, and every new task starts in a small, fresh chat.\r\n\r\nThe catch: it only reads Claude Code's logs, not browser chats, and the dollar figure is API pricing, not your bill.\r\n\r\nWhen did your limit run out today? 👇\r\n\r\n💬 Comment TOKENS and I'll DM you the exact prompt 📩\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #claudelimits #productivity #ai #claudecheats",
     "style": "SITCOM",
-    "at": "2026-11-28T18:00:00Z"
+    "at": "2026-11-28T18:00:00Z",
+    "posted": "2026-11-28T18:35:26.974Z",
+    "fb": "2026-11-28T18:35:47.381Z",
+    "yt": "2026-11-28T18:35:55.266Z"
   },
   {
     "at": "2026-11-29T12:00:00Z",
