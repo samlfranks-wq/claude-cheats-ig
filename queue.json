@@ -1876,7 +1876,10 @@
     "ytTitle": "Stop Describing Where Your Files Are. Use @ in Claude Code",
     "caption": "You wrote a whole paragraph explaining where one file lives. \"It's in src. No, the other src. Next to the old one.\"\n\nSo Claude went looking, and opened the wrong file.\n\nAnthropic's own Claude Code docs: reference files with @ instead of describing where code lives. Claude reads the file before responding.\n\nThe fix:\n1. Type @ and start the file name.\n2. Pick it from the list.\n3. Don't know where it lives? Ask Claude to find it first.\n\nPoint, don't describe.\n\nFollow @claude.cheats for more.\n\n#claudecode #claudeai #claude #aitools #developertools #vibecoding #productivity #claudecheats",
     "trial": "performance",
-    "style": "FACELESS"
+    "style": "FACELESS",
+    "posted": "2026-11-29T15:35:55.515Z",
+    "fb": "2026-11-29T15:36:07.465Z",
+    "yt": "2026-11-29T15:36:12.547Z"
   },
   {
     "note": "[SITCOM] PACK: '40 files pasted one by one' - Repomix (MIT, 29k) packs the project into one file with token counts. Comment PACK -> dm/PACK.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
