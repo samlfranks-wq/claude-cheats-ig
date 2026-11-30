@@ -1901,7 +1901,10 @@
     "ytTitle": "Claude's Focus Is at Zero. 4 Commands Fix It",
     "caption": "Claude's focus is at zero. Your chat is full of old tasks, giant logs and side questions. Four commands fix it.\n\n1. /clear between unrelated tasks. Clean slate.\n2. /compact with instructions, like: /compact Focus on the API changes\n3. /btw for quick side questions. The answer never enters the history.\n4. \"Use subagents to investigate X\". The research happens in its own context, not yours.\n\nAnthropic's own docs call the context window the most important resource to manage. Protect it.\n\nFollow @claude.cheats for more.\n\n#claudecode #claudeai #claude #aitools #developertools #vibecoding #productivity #claudecheats",
     "trial": "performance",
-    "style": "FACELESS"
+    "style": "FACELESS",
+    "posted": "2026-11-30T12:35:49.853Z",
+    "fb": "2026-11-30T12:36:03.934Z",
+    "yt": "2026-11-30T12:36:13.659Z"
   },
   {
     "at": "2026-11-30T15:00:00Z",
