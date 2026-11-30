@@ -1915,7 +1915,10 @@
     "ytTitle": "Claude Forgets Everything. Plug In These 4",
     "caption": "Claude forgets everything between sessions. Unless you plug in these four.\n\n1. /init: generates a starter CLAUDE.md from your project. Claude reads it at the start of every conversation.\n2. Keep it short: for each line ask \"would Claude mess up without this?\" If not, cut it.\n3. claude --continue: back into your last conversation. (claude --resume to pick an older one.)\n4. Checkpoints save with the conversation, so you can close the terminal, resume later and still rewind.\n\nSet it up once. Stop re-explaining.\n\nFollow @claude.cheats for more.\n\n#claudecode #claudeai #claude #aitools #developertools #vibecoding #productivity #claudecheats",
     "trial": "performance",
-    "style": "FACELESS"
+    "style": "FACELESS",
+    "posted": "2026-11-30T15:35:15.527Z",
+    "fb": "2026-11-30T15:35:27.145Z",
+    "yt": "2026-11-30T15:35:32.737Z"
   },
   {
     "note": "[MONTAGE] MOTION: 9 animation styles, all code (three.js/canvas/SVG/HTML via Remotion), no After Effects. Format from @matt_penny_applied_ai STYLES reel (29 Nov): 14 s loop, list fills in, 3x3 grid = cover = loop point. Comment MOTION -> dm/MOTION.md. NORMAL reel (viral attempt). videos/motion9/, cheats3d/src/STYLES9.jsx",
