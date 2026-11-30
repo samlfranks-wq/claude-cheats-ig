@@ -1940,15 +1940,6 @@
     "style": "FACELESS"
   },
   {
-    "at": "2026-12-01T15:00:00Z",
-    "note": "[SITCOM] ASK: sitcom, learning-first + non-technical (ask me questions first, best man speech), keyword ASK",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ask.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ask_9x16.jpg",
-    "caption": "💬 Comment ASK and I'll DM you the exact prompt 📩 Follow so the DM lands.\n\nClaude called my mate Gaz \"a wonderful person\". It has never met Gaz 💀\n\nThe 4 words that fix every Claude answer:\n\n1. End your prompt with \"ask me questions first\".\n2. Add \"one at a time\" so it doesn't fire 10 questions at you.\n3. Answer them. Claude now knows the stuff it was guessing.\n\nWorks on CVs, cover letters, emails, speeches, anything personal.\n\nThe catch: it WILL use your answers. All of them 😅\n\nSave this for the next thing you ask Claude to write 📌\n\nShould Sam give the speech? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claude #chatgpt #aitips #claudecheats",
-    "trial": "performance",
-    "style": "SITCOM"
-  },
-  {
     "note": "[SITCOM] NOTES: 'exam tomorrow, 9 hours of lectures' - yt-dlp subtitles only -> notes + questions + exam hints. Comment NOTES -> dm/NOTES.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/notes.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/notes_9x16.jpg",
@@ -1968,43 +1959,12 @@
     "style": "FACELESS"
   },
   {
-    "at": "2026-12-02T15:00:00Z",
-    "note": "[FACELESS] DOCSURL 'a function that no longer exists' - give Claude docs URLs, /permissions allowlist - cream-stage bot batch 3 (lib/stagekit.py), Harrison ElevenLabs, built 2026-10-04.",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/docsurl.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/docsurl_9x16.jpg",
-    "ytCover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/docsurl_16x9.jpg",
-    "ytTitle": "Claude Used a Function That No Longer Exists (Fix It)",
-    "caption": "Claude used a function that was deleted two versions ago. Confidently.\n\nIts training has a cutoff. Your library kept shipping.\n\nAnthropic's own Claude Code docs: give Claude URLs for documentation and API references.\n\nThe fix:\n1. Paste the link to the current docs right in the prompt.\n2. Claude reads them before it writes a line.\n3. Use the same docs site every day? Allowlist it with /permissions so Claude can fetch it without asking.\n\nLink the docs. Skip the fiction.\n\nFollow @claude.cheats for more.\n\n#claudecode #claudeai #claude #aitools #developertools #vibecoding #productivity #claudecheats",
-    "trial": "performance",
-    "style": "FACELESS"
-  },
-  {
     "note": "[SITCOM] WORD: 'pasted into Word, every heading broke' - Pandoc + reference doc -> real .docx. Comment WORD -> dm/WORD.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/pandoc.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/pandoc_9x16.jpg",
     "caption": "💬 Comment WORD and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI pasted Claude's report into Word. Every heading broke 💀\r\n\r\nTwo hours fixing it, the tables in one long column, and my boss wanted it by 5. Pasting moves the text, not the styles.\r\n\r\nThe cheat: install Pandoc (free, open source) and tell Claude Code:\r\n\r\nSave the report as report.md, then run pandoc report.md -o report.docx. Use my company template for the styles.\r\n\r\nA real Word file with your fonts, real tables and a contents page, in ten seconds.\r\n\r\nThe catch: fancy layouts like text boxes won't survive. Keep it simple and check the tables.\r\n\r\nHow long do you spend fixing formatting? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #microsoftword #productivity #ai #claudecheats",
     "style": "SITCOM",
     "at": "2026-12-02T18:00:00Z"
-  },
-  {
-    "at": "2026-12-03T12:00:00Z",
-    "note": "[FACELESS] CAREER 3D - 4 Claudes help you pick a career. STUDY/INTERVIEW keyword template (26 Oct read: STUDY 3D 1,317 views / 34 comments in 14h, best keyword post; topic beats format: student/early-career high-stakes moments win, tools/side-hustle lose). Comment CAREER -> dm/CAREER.md.",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/career.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/career_9x16.jpg",
-    "ytCover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/career_16x9.jpg",
-    "ytTitle": "4 Claudes Help You Pick A Career (Before The Wrong One)",
-    "caption": "💬 Comment CAREER and I'll DM you the exact prompt. Follow so the DM lands 📩\n\nI built a careers panel of 4 Claudes that helps you pick a job before you pick the wrong one 🧭\n\n👇 The panel:\n1. The Recruiter matches what you're good at to real job titles\n2. The Realist tells you the hours, the hard part, and where to check real pay\n3. The Insider walks you through a normal Tuesday in each job\n4. The Planner gives you 3 steps you can start this week\n\nChoose with your eyes open, not on a guess.\n\n📌 Save this if you're not sure what's next.\nFollow @claude.cheats for more.\n\n#careeradvice #careerchange #studentlife #jobsearch #claudeai #aitools #graduates #claudecheats",
-    "trial": "performance",
-    "style": "FACELESS"
-  },
-  {
-    "note": "[SITCOM] MATCH: '50 jobs, 0 replies' - paste the job ad + CV, rewrite it in their words; one line: only use what's true, ask me about the gaps. MADEUP-shape episode (split screen, screen inserts, cover v3). Keyword MATCH -> dm/MATCH.md. End card included. videos/match/",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/match.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/match_9x16.jpg",
-    "caption": "💬 Comment MATCH and I'll DM you the exact prompt 📩 Follow so the DM lands.\n\n50 job applications. Not one reply 💀\n\nI was sending the same CV to every job. The ad said \"stakeholder reporting\". Mine said \"made some charts\".\n\nThe fix: paste the job ad and your CV into Claude, then say:\n\nRewrite my CV in the job ad's own words. Only use what's true in my CV. Ask me about any gaps.\n\nYou get the same experience, written in the words they're looking for, and a list of what's missing instead of a made-up skill.\n\nThe catch: without that second line, Claude will happily invent experience. Keep it in, and answer the gap questions honestly.\n\nHow many jobs have you applied for this year? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claude #jobsearch #cvtips #careeradvice #claudecheats",
-    "trial": "performance",
-    "style": "SITCOM",
-    "at": "2026-12-03T15:00:00Z"
   },
   {
     "note": "[SITCOM] HAGGLE: 'broadband up 12 pounds, loyal 6 years' - give your price and the new-customer price, ask for a phone script; one line: include what I say when they refuse. MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword HAGGLE -> dm/HAGGLE.md. End card included. videos/haggle/",
@@ -2015,26 +1975,6 @@
     "at": "2026-12-03T18:00:00Z"
   },
   {
-    "note": "[SITCOM] REFUND: '5 hours late, paid in sandwich' - airline, route, delay, write my claim; one line: name the rule and say what I'm owed (UK261, up to 520 pounds). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword REFUND -> dm/REFUND.md. End card included. videos/refund/",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund_9x16.jpg",
-    "caption": "💬 Comment REFUND and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nMy flight was 5 hours late. They gave me a sandwich 🥪\r\n\r\nI said thank you. Turns out on a UK or EU flight, arriving 3+ hours late can mean real money, not a meal deal.\r\n\r\nThe fix: give Claude the airline, the route and the delay, then say:\r\n\r\nWrite my compensation claim for this flight. Name the rule that applies and say exactly what I'm owed.\r\n\r\nOn my route it named UK261 and a claim of up to £520, with the letter written and the rule quoted.\r\n\r\nThe catch: the rules change by country, and things like bad weather can void a claim. Check the rule Claude names before you send anything.\r\n\r\nWhat's your worst flight delay? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #flightdelay #traveltips #moneysaving #claudecheats",
-    "trial": "performance",
-    "style": "SITCOM",
-    "at": "2026-12-04T12:00:00Z"
-  },
-  {
-    "at": "2026-12-04T15:00:00Z",
-    "note": "[FACELESS] INSTA: cream wireframe explainer, how we connected Claude to Instagram (Graph API + queue + GitHub Action); ref jayantcreates.ai; DM in dm/INSTA.md",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/insta.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/insta_9x16.jpg",
-    "caption": "Comment INSTA and I'll send you the exact prompt I used 📩 Follow so the DM lands.\n\nHow I connected Claude to my Instagram 📲\n\nThere's no Instagram connector in Claude. So I asked Claude Code to build one on Meta's own free Instagram API.\n\n→ make a free Meta developer app (Claude walks you through every click)\n→ Claude writes the code\n→ drop each video into a queue\n→ a GitHub Action posts it every evening, laptop shut\n→ views and comments come back so Claude can tell you what's working\n\nNo scheduling app. No monthly fee.\n\nOne rule: paste your access token into a secrets file yourself. Never into the chat.\n\nFollow @claude.cheats for one Claude cheat a day.\n\n#claudecode #claude #ai #instagramtips #automation #contentcreator #aitools #productivity",
-    "trial": "performance",
-    "fbSkip": true,
-    "ytSkip": true,
-    "style": "FACELESS"
-  },
-  {
     "note": "[SITCOM] MAPLINE: 'six hours in the editor for eight seconds of map' - ask for the code, not the video: one sentence to the map-video skill; real Iraq footage + view counter in the result screen. MADEUP-shape episode. Keyword MAP -> dm/MAP.md. End card included. videos/mapline/",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/mapline.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/mapline_9x16.jpg",
@@ -2043,54 +1983,12 @@
     "at": "2026-12-04T18:00:00Z"
   },
   {
-    "at": "2026-12-05T12:00:00Z",
-    "note": "[SITCOM] SIXVIEWS: sitcom ep 9, how Claude makes video with code. Comment VIDEO -> dm/VIDEO.md. videos/sixviews/. IG-only trial at Sam request.",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/sixviews.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/sixviews_9x16.jpg",
-    "caption": "💬 Comment VIDEO and I'll DM you the exact prompt 📩 Follow so the DM lands.\n\nMy last video got six views. Five were my mum. One of Claude's got 227,000 💀\n\nHow it makes them, with no camera and no editor:\n\n1. Give it one line\n2. It sources every fact and cuts what it can't prove\n3. It writes code that builds the whole scene\n4. It checks its own frames and fixes what's weak\n5. Your computer renders it\n\nThis video was made the same way, voices aside. Sam, Claude and the flat are 246 lines of code. I counted.\n\nShould Claude fix my nose? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claudecode #aivideo #remotion #claudecheats",
-    "trial": "performance",
-    "style": "SITCOM"
-  },
-  {
-    "at": "2026-12-05T15:00:00Z",
-    "note": "[FACELESS] CODE 2D - 3 Claudes run your coding interview. STUDY keyword template (26 Oct read: STUDY 3D 2,015 views / 61 comments / 50 saves; student exam/interview topics win, plugin + career-adjacent topics flop). Comment CODE -> dm/CODE.md.",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/code.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/code_9x16.jpg",
-    "ytCover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/code_16x9.jpg",
-    "ytTitle": "3 Claudes Grill You Before Your Coding Interview",
-    "caption": "💬 Comment CODE and I'll DM you the exact prompt. Follow so the DM lands 📩\n\nI built a coding interview where 3 Claudes grill you before the real one does 💻\n\n👇 The panel:\n1. The Interviewer gives you a problem and waits while you think out loud\n2. The Senior Dev asks why your solution is so slow\n3. The Hiring Manager makes you explain it like they've never coded\n\nSo the real interview feels like the easy round.\n\n📌 Save this for your next interview.\nFollow @claude.cheats for more.\n\n#codinginterview #leetcode #softwareengineer #cs #techjobs #claudeai #aitools #claudecheats",
-    "trial": "performance",
-    "style": "FACELESS"
-  },
-  {
     "note": "[SITCOM] FORMULA: '400 rows copied by hand' - describe the job in plain English, ask for the formula explained; one line: Excel or Sheets and name the columns (XLOOKUP). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword FORMULA -> dm/FORMULA.md. End card included. videos/formula/",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/formula.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/formula_9x16.jpg",
     "caption": "💬 Comment FORMULA and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI copied 400 rows between two spreadsheets. By hand 💀\r\n\r\nI'd been at it since nine. I was doing a lookup with my eyes because I don't know formulas.\r\n\r\nThe fix: describe the job to Claude in plain English, then say:\r\n\r\nWrite the formula and explain each part. This is Excel, not Google Sheets. The IDs are in column A and the prices are in column C.\r\n\r\nYou get one formula to paste into the first row and drag down. 400 rows, about two seconds.\r\n\r\nThe catch: Claude can't see your sheet. Test the formula on three rows where you already know the answer before you trust the rest.\r\n\r\nWhat do you still do by hand at work? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #excel #exceltips #productivity #claudecheats",
     "style": "SITCOM",
     "at": "2026-12-05T18:00:00Z"
-  },
-  {
-    "at": "2026-12-06T12:00:00Z",
-    "note": "[FACELESS] PANEL - plug-strip style (power3 engine), our take on nocodealex latest reel DeC3-Geybey (Claude as a tough investor panel). Original investors, no show branding/real people. videos/panel/render.py.",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/panel.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/panel_9x16.jpg",
-    "ytCover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/panel_16x9.jpg",
-    "ytTitle": "Claude Says Your Idea Is Great. Make It a Panel of Tough Investors",
-    "caption": "Ask Claude about your app idea and it'll usually tell you it's great. That's not the feedback you need.\n\nMake it a panel of four tough investors instead. Each one asks a single hard question:\n1. Who exactly pays for this?\n2. What does it cost you to win one customer?\n3. What stops a bigger company copying it?\n4. How do your first 100 users even find you?\n\nPaste this:\n\"Be a panel of 4 sceptical investors. Each asks ONE question about my idea: who exactly pays for this, what one customer costs to win, what stops it being copied, how the first 100 users find it. Push back on weak answers. Then each says IN or OUT, with the reason. Don't be nice.\"\n\nEvery OUT comes with a reason. Fix one reason, pitch again. The day one of them says IN, you've got something.\n\nFollow @claude.cheats for more.\n\n#claudecode #claudeai #claude #startup #indiehacker #vibecoding #aitools #claudecheats",
-    "trial": "performance",
-    "style": "FACELESS"
-  },
-  {
-    "at": "2026-12-06T15:00:00Z",
-    "note": "[FACELESS] AGENTS - single-topic misbehaving format, cream-stage bots, Harrison ElevenLabs, built 2026-10-05.",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/agents.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/agents_9x16.jpg",
-    "ytCover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/agents_16x9.jpg",
-    "ytTitle": "Stop Explaining the Same Checklist to Claude. Use Subagents",
-    "caption": "Every pull request, you explain the same security checklist to Claude. Again.\n\nClaude has no specialist on staff, so you've become the specialist.\n\nAnthropic's own Claude Code docs: define specialised subagents in .claude/agents/ that Claude can delegate to. They run in their own context with their own tools.\n\nThe fix:\n1. Create .claude/agents/security-reviewer.md\n2. Give it a name, a description, the tools it can use, and your checklist.\n3. Claude hands the review off to it.\n\nWrite the checklist once.\n\nFollow @claude.cheats for more.\n\n#claudecode #claudeai #claude #aitools #developertools #vibecoding #productivity #claudecheats",
-    "trial": "performance",
-    "style": "FACELESS"
   },
   {
     "note": "[SITCOM] HOUR: 'interview at OpenAI in 1 hour' - job post + CV -> 5 likely questions, 30 s stories, the push-back answer. Honest take on the live-answer-app reel. Comment HOUR -> dm/HOUR.md",
@@ -2165,7 +2063,6 @@
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/robot_9x16.jpg",
     "caption": "💬 Comment ROBOT and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\n50 jobs. 50 rejections. One came back in 4 minutes 💀\r\n\r\nNobody reads that fast. A robot read it: hiring software turned my fancy two-column CV into soup.\r\n\r\nThe cheat: paste your CV into Claude and ask:\r\n\r\nRead this CV exactly like hiring software would. What can't you read? Then rebuild it in one column, plain text, same facts.\r\n\r\nEvery word readable, so the robot finally passes you to a human.\r\n\r\nThe catch: check every date yourself. Claude fixes the layout, not the facts.\r\n\r\nHow many applications before your first reply? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #jobsearch #cvtips #resume #ai #claudecheats",
     "style": "SITCOM",
-    "trial": "performance",
     "at": "2026-12-13T18:00:00Z"
   },
   {
@@ -2174,7 +2071,6 @@
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ghost_9x16.jpg",
     "caption": "💬 Comment GHOST and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nFinal interview 2 weeks ago. 'We'll be in touch.' Nothing 💀\r\n\r\nI refreshed my inbox 400 times instead of following up. Silence usually means busy, not no.\r\n\r\nThe cheat: tell Claude the job, the date and who you met, and ask:\r\n\r\nWrite a 3-line follow-up: thank them, mention one thing we talked about, ask about timing. If there's no reply in a week, draft the second one.\r\n\r\nTwo short, polite emails, ready to send. And you can stop refreshing.\r\n\r\nThe catch: don't send it at 3am. Weekday, 9am.\r\n\r\nLongest you've ever waited after an interview? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #jobsearch #interviewtips #ghosted #ai #claudecheats",
     "style": "SITCOM",
-    "trial": "performance",
     "at": "2026-12-14T18:00:00Z"
   },
   {
@@ -2183,7 +2079,6 @@
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/offer_9x16.jpg",
     "caption": "💬 Comment OFFER and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nThey offered £28k. I said yes before they finished the sentence 💀\r\n\r\nMost first offers have room, and they expect you to ask.\r\n\r\nThe cheat: turn on web search and ask Claude:\r\n\r\nWhat does a [job] in [city] with my experience pay? Give me a range. Then write a friendly email asking for more.\r\n\r\nA range with sources and a short, polite email. One email could be thousands a year.\r\n\r\nThe catch: pay data online goes stale. Check two sites before you ask, and ask before you sign.\r\n\r\nHave you ever asked for more money? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #salary #jobsearch #negotiation #ai #claudecheats",
     "style": "SITCOM",
-    "trial": "performance",
     "at": "2026-12-15T18:00:00Z"
   },
   {
@@ -2192,7 +2087,6 @@
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/proof_9x16.jpg",
     "caption": "💬 Comment PROOF and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\n'Entry level.' 5 years experience required 💀\r\n\r\nI have 5 months. And a houseplant I kept alive. A CV says you can. A small project proves it, and almost nobody sends one.\r\n\r\nThe cheat: paste the job ad into Claude and ask:\r\n\r\nTurn every requirement in this ad into a small weekend project. Then write the note that links each project to the ad.\r\n\r\nOne page of proof that answers every line of the job ad.\r\n\r\nThe catch: build them yourself. If Claude builds them, you can't explain them in the interview.\r\n\r\nWorst 'entry level' job ad you've seen? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #jobsearch #entrylevel #portfolio #ai #claudecheats",
     "style": "SITCOM",
-    "trial": "performance",
     "at": "2026-12-16T18:00:00Z"
   },
   {
@@ -2201,7 +2095,6 @@
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/direct_9x16.jpg",
     "caption": "💬 Comment DIRECT and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\n300 Easy Applies this month. 0 replies 💀\r\n\r\nEasy Apply drops you in a pile of a thousand. One message to the person who decides skips the pile.\r\n\r\nThe cheat: paste the job ad into Claude and ask:\r\n\r\nWho does this role report to? Write a 3-line message to them: who I am, one result, one question.\r\n\r\nStraight to the person who decides, in 3 lines instead of 2 pages.\r\n\r\nThe catch: keep it short and polite. One message, one follow-up, then leave them alone.\r\n\r\nHow many Easy Applies did you send this month? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #jobsearch #jobhunting #linkedin #ai #claudecheats",
     "style": "SITCOM",
-    "trial": "performance",
     "at": "2026-12-17T18:00:00Z"
   },
   {
