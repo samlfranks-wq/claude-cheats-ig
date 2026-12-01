@@ -1940,7 +1940,10 @@
     "ytTitle": "Claude Got Dumber Halfway Through. Here's Why",
     "caption": "Halfway through the session, Claude got noticeably worse. Forgetting your rules, repeating old mistakes.\n\nThe context was nearly full, and nothing on screen told you.\n\nAnthropic's own Claude Code docs: track context usage continuously with a custom status line.\n\nThe fix:\n1. Type /statusline and ask for a context meter.\n2. Meter climbing? /compact\n3. Starting something new? /clear\n\nWatch the meter, not the vibes.\n\nFollow @claude.cheats for more.\n\n#claudecode #claudeai #claude #aitools #developertools #vibecoding #productivity #claudecheats",
     "trial": "performance",
-    "style": "FACELESS"
+    "style": "FACELESS",
+    "posted": "2026-12-01T12:35:28.811Z",
+    "fb": "2026-12-01T12:35:39.539Z",
+    "yt": "2026-12-01T12:35:44.502Z"
   },
   {
     "note": "[SITCOM] HOUR: 'interview at OpenAI in 1 hour' - job post + CV -> 5 likely questions, 30 s stories, the push-back answer. Honest take on the live-answer-app reel. Comment HOUR -> dm/HOUR.md",
