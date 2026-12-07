@@ -38,6 +38,16 @@ const now = new Date();
 const confirm = process.argv.includes('--confirm');
 const save = () => writeFileSync(QUEUE, JSON.stringify(items, null, 2) + '\n');
 
+// 7 Dec: the workflow job has timeout-minutes: 5 and the Commit step only runs if this step finishes, so
+// every thumbnail wait is capped by a deadline (setup ~30 s is already spent; JOB_BUDGET_S counts from here).
+process.env.YT_JOB_DEADLINE_MS = String(Date.now() + Number(process.env.JOB_BUDGET_S || 240) * 1000);
+
+// Self-heal recent Shorts whose 9:16 cover did not take. Read-only on queue.json; can never throw into the publisher.
+if (confirm) {
+  try { await (await import('./yt-thumb-sweep.js')).sweep(); }
+  catch (e) { console.log(`::warning::thumb sweep error: ${e.message}`); }
+}
+
 // --- Facebook cross-post (API route, OPT-IN) ---------------------------------
 // Primary route is Instagram's own "Automatically share to Facebook" toggle
 // (Sam, 2026-09-07: "you can crosspost from insta") — one post, both surfaces.
@@ -103,10 +113,22 @@ function crossPostYT(it) {
   // overrides it if an item ever needs a different thumbnail.
   const ytThumb = it.ytCover || it.cover;
   if (ytThumb) args.push('--cover', ytThumb);
-  if (confirm) args.push('--confirm');
-  const r = spawnSync(process.execPath, args, {cwd: HERE, stdio: 'inherit'});
+  if (confirm) args.push('--confirm', '--no-thumb');
+  // stdout is piped (and echoed) so the new video id can be recorded the moment the upload returns.
+  const r = spawnSync(process.execPath, args, {cwd: HERE, stdio: ['inherit', 'pipe', 'inherit'], encoding: 'utf8', maxBuffer: 1 << 24});
+  if (r.stdout) process.stdout.write(r.stdout);
   if (!confirm) return 'dry';
-  if (r.status === 0) { it.yt = new Date().toISOString(); delete it.ytError; return 'ok'; }
+  if (r.status === 0) {
+    it.yt = new Date().toISOString(); delete it.ytError;
+    const id = /^YT_VIDEO_ID=([\w-]{6,})$/m.exec(r.stdout || '')?.[1];
+    if (id) it.ytId = id;
+    save();   // record the upload FIRST: the thumbnail wait takes up to ~1-2 min and must never risk a double upload
+    if (id && ytThumb) {
+      try { spawnSync(process.execPath, ['post-youtube.js', '--thumb-only', id, '--cover', ytThumb], {cwd: HERE, stdio: 'inherit'}); }
+      catch (e) { console.log(`::warning::shorts thumbnail NOT confirmed ${id} (${e.message})`); }
+    }
+    return 'ok';
+  }
   it.ytAttempts = (it.ytAttempts || 0) + 1; it.ytError = 'exit ' + r.status + ' at ' + new Date().toISOString();
   if (it.ytAttempts >= 3) { it.ytSkip = true; console.error('  YT: given up after 3 attempts - marked ytSkip.'); }
   return 'fail';

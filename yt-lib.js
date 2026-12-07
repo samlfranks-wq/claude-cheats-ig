@@ -11,7 +11,7 @@ import {dirname, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-export const ENV_PATH = join(HERE, '.env');
+export const ENV_PATH = process.env.YT_ENV_FILE || join(HERE, '.env');   // YT_ENV_FILE: local testing against another folder's .env
 
 export class Abort extends Error {}
 
@@ -169,6 +169,111 @@ export async function setThumbnail({token, videoId, url}) {
   });
   if (!up.ok) return {skipped: `${up.status} ${(await up.text()).slice(0, 160)}`};
   return {ok: true};
+}
+
+// ---- Shorts thumbnail: only AFTER processing, then verify (7 Dec 2026) ----------------
+// thumbnails.set on a Short only applies the 9:16 cover to the Shorts tab if it is called
+// AFTER processingDetails.processingStatus == "succeeded". Applied = videos.list
+// snippet.thumbnails.shortsAspectRatio exists. Quota: videos.list 1 unit, thumbnails.set 50.
+// Ported from lost-empires-yt/lib.js. The workflow job has a 5 min timeout, so every wait is
+// capped by YT_JOB_DEADLINE_MS (set by queue.js) as well as its own default.
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+export async function getVideoInfo(token, videoId) {
+  const r = await fetch(
+    `https://www.googleapis.com/youtube/v3/videos?part=snippet,processingDetails&id=${videoId}`,
+    {headers: {Authorization: `Bearer ${token}`}}
+  );
+  if (!r.ok) return {error: `videos.list ${r.status} ${(await r.text()).slice(0, 160)}`};
+  const v = (await r.json()).items?.[0];
+  if (!v) return {error: 'video not found'};
+  return {
+    processing: v.processingDetails?.processingStatus,
+    shortsUrl: v.snippet?.thumbnails?.shortsAspectRatio?.url || null,
+  };
+}
+
+// Milliseconds left before the job-level deadline, minus a reserve (default 30 s for set + verify).
+function budgetMs(reserveMs = 30000) {
+  const d = Number(process.env.YT_JOB_DEADLINE_MS || 0);
+  return d ? d - Date.now() - reserveMs : Infinity;
+}
+
+export async function waitForProcessing(token, videoId, {
+  everyMs = Number(process.env.THUMB_PROC_POLL_S || 15) * 1000,
+  maxMs = Math.min(Number(process.env.THUMB_PROC_MAX_S || 75) * 1000, budgetMs()),
+} = {}) {
+  const end = Date.now() + Math.max(0, maxMs);
+  for (;;) {
+    const i = await getVideoInfo(token, videoId);
+    if (i.processing === 'succeeded') return {ok: true, info: i};
+    if (i.processing === 'failed' || i.processing === 'terminated') return {ok: false, reason: `processing ${i.processing}`};
+    if (Date.now() + everyMs > end) return {ok: false, reason: `processing not finished in time (last: ${i.error || i.processing || 'unknown'})`};
+    await sleep(everyMs);
+  }
+}
+
+export async function confirmShortsThumb(token, videoId, {
+  everyMs = 5000,
+  maxMs = Math.min(Number(process.env.THUMB_VERIFY_MAX_S || 20) * 1000, Math.max(0, budgetMs(5000))),
+} = {}) {
+  const end = Date.now() + maxMs;
+  for (;;) {
+    const i = await getVideoInfo(token, videoId);
+    if (i.shortsUrl) return i.shortsUrl;
+    if (Date.now() + everyMs > end) return null;
+    await sleep(everyMs);
+  }
+}
+
+// Width/height from a PNG or JPEG header: tells portrait from landscape with no image library.
+export function imageSize(b) {
+  if (b.length > 24 && b.readUInt32BE(0) === 0x89504e47) return {w: b.readUInt32BE(16), h: b.readUInt32BE(20)};
+  if (b.length > 4 && b[0] === 0xff && b[1] === 0xd8) {
+    let i = 2;
+    while (i + 9 < b.length) {
+      if (b[i] !== 0xff) { i++; continue; }
+      const m = b[i + 1];
+      if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) return {h: b.readUInt16BE(i + 5), w: b.readUInt16BE(i + 7)};
+      i += 2 + b.readUInt16BE(i + 2);
+    }
+  }
+  return null;
+}
+
+/** Load a cover (URL or repo-relative path) and report whether it is a usable portrait. */
+export async function coverShape(url) {
+  let bytes;
+  if (/^https?:\/\//i.test(url)) {
+    const res = await fetch(url);
+    if (!res.ok) return {ok: false, note: `cover fetch ${res.status}`};
+    bytes = Buffer.from(await res.arrayBuffer());
+  } else {
+    const p = existsSync(url) ? url : join(HERE, url);
+    if (!existsSync(p)) return {ok: false, note: `cover file not found: ${url}`};
+    bytes = readFileSync(p);
+  }
+  const dim = imageSize(bytes);
+  return {ok: true, portrait: !!dim && dim.h > dim.w, note: dim ? `cover ${dim.w}x${dim.h}` : 'cover ok'};
+}
+
+// Never throws and never fails the run: the upload already succeeded and is recorded.
+// `cover` = the item's ytCover || cover (existing precedence, resolved by the caller).
+export async function applyShortThumbnailAfterProcessing({token, videoId, cover}) {
+  try {
+    if (!cover) { console.log(`::warning::shorts thumbnail NOT confirmed ${videoId} (item has no cover)`); return {ok: false}; }
+    const w = await waitForProcessing(token, videoId);
+    if (!w.ok) { console.log(`::warning::shorts thumbnail NOT confirmed ${videoId} (${w.reason}; sweep will retry)`); return {ok: false}; }
+    const t = await setThumbnail({token, videoId, url: cover});
+    if (!t.ok) { console.log(`::warning::shorts thumbnail NOT confirmed ${videoId} (set failed: ${t.skipped})`); return {ok: false}; }
+    const url = await confirmShortsThumb(token, videoId);
+    if (!url) { console.log(`::warning::shorts thumbnail NOT confirmed ${videoId} (set ok but no shortsAspectRatio yet; sweep will retry)`); return {ok: false}; }
+    console.log(`shorts thumbnail APPLIED ${videoId} ${url}`);
+    return {ok: true, url};
+  } catch (e) {
+    console.log(`::warning::shorts thumbnail NOT confirmed ${videoId} (${e.message})`);
+    return {ok: false};
+  }
 }
 
 // A YouTube title is a headline, not the opening line of an Instagram caption —

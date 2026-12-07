@@ -1,13 +1,17 @@
 // Upload one video to the Claude Cheats YOUTUBE channel as a Short.
 //
 //   node post-youtube.js --check
-//   node post-youtube.js --url <video-url> --caption "..." [--title "..."] [--cover <jpg>] [--confirm]
+//   node post-youtube.js --url <video-url> --caption "..." [--title "..."] [--cover <jpg>] [--no-thumb] [--confirm]
+//   node post-youtube.js --thumb-only <videoId> --cover <jpg>     (wait for processing, set 9:16 cover, verify)
+//
+// --no-thumb: upload only; queue.js records the upload to queue.json first, then runs --thumb-only.
+// Prints a machine-readable `YT_VIDEO_ID=<id>` line right after the upload.
 //
 // Without --confirm this is a dry run: it shows exactly what would be sent and
 // uploads nothing — the same safety rule as the Instagram and Facebook posters.
 
 import {readFileSync} from 'node:fs';
-import {loadYtEnv, getAccessToken, fetchVideo, uploadVideo, setThumbnail, buildSnippet, fail, Abort} from './yt-lib.js';
+import {loadYtEnv, getAccessToken, fetchVideo, uploadVideo, applyShortThumbnailAfterProcessing, buildSnippet, fail, Abort} from './yt-lib.js';
 
 const argv = process.argv.slice(2);
 const arg = (n) => { const i = argv.indexOf(`--${n}`); return i === -1 ? null : argv[i + 1]; };
@@ -62,6 +66,13 @@ async function main() {
     return;
   }
 
+  // --thumb-only: the post-upload step on its own. Never fails the run.
+  if (arg('thumb-only')) {
+    const token = await getAccessToken(env);
+    await applyShortThumbnailAfterProcessing({token, videoId: arg('thumb-only'), cover: arg('cover')});
+    return;
+  }
+
   const url = arg('url');
   const captionFile = arg('caption-file');
   const caption = captionFile ? readFileSync(captionFile, 'utf8') : (arg('caption') || '');
@@ -105,11 +116,11 @@ async function main() {
 
   const video = await uploadVideo({token, bytes, snippet, status});
   console.log(`\n✔ PUBLISHED — https://youtube.com/watch?v=${video.id}`);
+  console.log(`YT_VIDEO_ID=${video.id}`);
 
-  if (cover) {
-    const t = await setThumbnail({token, videoId: video.id, url: cover});
-    console.log(t.ok ? '  thumbnail set' : `  thumbnail skipped: ${t.skipped}`);
-  }
+  // Standalone use waits for processing here. Under queue.js (--no-thumb) the caller records the
+  // upload first and runs --thumb-only afterwards, so a job timeout can never cause a double upload.
+  if (cover && !argv.includes('--no-thumb')) await applyShortThumbnailAfterProcessing({token, videoId: video.id, cover});
 
   const actual = video.status?.privacyStatus;
   if (actual && actual !== env.YT_PRIVACY) {
