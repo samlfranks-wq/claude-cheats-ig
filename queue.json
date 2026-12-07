@@ -2068,7 +2068,10 @@
     "ytTitle": "Claude Says Your Site Works. It Never Opened It",
     "caption": "💬 Comment PLUGINS and I'll DM you my 5 favourite Claude plugins. Follow so the DM lands 📩\n\nClaude says your site works. It never even opened it.\n\nSo you click around yourself, and the sign-up button does nothing. Here's the problem: Claude can write the code, but it can't see the page.\n\nThe fix:\n1. Install the Playwright plugin from Microsoft. In Claude Code, type /plugin, search \"playwright\", install.\n2. Then say: \"Open my site, sign up, and screenshot every step.\"\n3. It clicks the buttons and fills the forms itself.\n\nThe catch: use a test account, never your real logins.\n\nWant Claude doing whole jobs like this? My Chat to Agent course is the link in my bio.\n\nSend this to someone who says \"it works on my machine\".\n\n#claudecode #claudeai #webdev #testing #aitools #vibecoding #playwright #claudecheats",
     "trial": "performance",
-    "style": "FACELESS"
+    "style": "FACELESS",
+    "posted": "2026-12-07T12:35:03.733Z",
+    "fb": "2026-12-07T12:35:16.744Z",
+    "yt": "2026-12-07T12:35:21.980Z"
   },
   {
     "note": "[SITCOM] OFFER: 'said yes to 28k in 0.4s' - pay range search + counter email. Comment OFFER -> dm/OFFER.md (28 Nov JOB-HUNT batch: competitor read, CTA line 1, TRIAL per Sam)",
