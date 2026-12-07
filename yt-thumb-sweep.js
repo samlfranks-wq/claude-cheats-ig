@@ -7,7 +7,7 @@
 // Candidates: queue items uploaded to YouTube in the last SWEEP_DAYS (default 3) with a `ytId` and a
 // portrait cover (ytCover || cover). If processing has succeeded and snippet.thumbnails.shortsAspectRatio
 // is absent, the Short is showing YouTube's auto frame: call thumbnails.set again and quick-verify (<=20 s).
-// Max SWEEP_MAX_SETS (default 2) sets per tick. Read-only on queue.json. Never throws: problems are ::warning::.
+// Max SWEEP_MAX_SETS (default 1) set per tick. Read-only on queue.json. Never throws: problems are ::warning::.
 // Quota: one batched videos.list = 1 unit, thumbnails.set = 50 each. Items uploaded before 7 Dec have no
 // `ytId` in queue.json, so they are not swept.
 
@@ -19,7 +19,7 @@ import {loadYtEnv, getAccessToken, coverShape, setThumbnail, confirmShortsThumb}
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DRY = process.argv.includes('--dry');
 const DAYS = Number(process.env.SWEEP_DAYS || 3);
-const MAX_SETS = Number(process.env.SWEEP_MAX_SETS || 2);
+const MAX_SETS = Number(process.env.SWEEP_MAX_SETS || 1);   // 1 per tick: the job has a 5 min limit and Instagram publishes in the same run
 
 export async function sweep() {
   try {
@@ -54,7 +54,7 @@ export async function sweep() {
       if (DRY) { console.log(`  WOULD set ${tag}: processed, no shortsAspectRatio, ${shape.note}`); continue; }
       const t = await setThumbnail({token, videoId: it.ytId, url: cover});
       if (!t.ok) { console.log(`::warning::shorts thumbnail NOT confirmed ${it.ytId} (sweep set failed: ${t.skipped})`); continue; }
-      const url = await confirmShortsThumb(token, it.ytId, {everyMs: 5000, maxMs: 20000});
+      const url = await confirmShortsThumb(token, it.ytId, {everyMs: 4000, maxMs: 8000});
       console.log(url ? `shorts thumbnail APPLIED ${it.ytId} ${url} (sweep)`
                       : `::warning::shorts thumbnail NOT confirmed ${it.ytId} (sweep: set ok, no shortsAspectRatio yet; next tick re-checks)`);
     }
