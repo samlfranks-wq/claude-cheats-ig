@@ -2284,11 +2284,31 @@
   },
   {
     "at": "2026-12-19T18:00:00Z",
+    "style": "ONESHOT",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/oneshot_limit.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/oneshot_limit_9x16.jpg",
+    "ytTitle": "Why your Claude limit runs out (it's not your prompts)",
+    "note": "[ONE-SHOT EXPLAINER TEST] LIMIT: 'Why your Claude limit runs out' - one Fraser VO take, one continuous 3D camera move, an event on every key word, word-by-word caption (one-shot-explainer skill; reference @koen_salo DfIPGM4gDhT). Cover on frame 0, follow end card, follow CTA (no keyword). TRIAL, queued per Sam 8 Dec ('queue both across all platforms'). videos/oneshot_limit/",
+    "caption": "Follow for more Claude cheats 👆\n\nYour Claude limit isn't dying because your prompts are long. It's dying because your chat is.\n\nClaude keeps no memory between messages. Every time you hit send, it reads the whole conversation again, from the top. Message one costs a little. By message thirty it's re-reading all twenty-nine before it.\n\nThe fix:\n1. New task, new chat.\n2. Ask for a summary of the old chat.\n3. Paste it into the new one and carry on.\n\nSave this for the next time you hit the wall.\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claude #anthropic #aitips #aitools #chatgpt #productivity #promptengineering",
+    "trial": "performance"
+  },
+  {
+    "at": "2026-12-19T18:00:00Z",
     "note": "[SITCOM] SIXVIEWS: sitcom ep 9, how Claude makes video with code. Comment VIDEO -> dm/VIDEO.md. videos/sixviews/. IG-only trial at Sam request. | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/sixviews.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/sixviews_9x16.jpg",
     "caption": "💬 Comment VIDEO and I'll DM you the exact prompt 📩 Follow so the DM lands.\n\nMy last video got 6 views. 5 were my mum. One Claude made got 227,000, with no camera and no editor.\n\nHow it makes them, with no camera and no editor:\n\n1. Give it one line\n2. It sources every fact and cuts what it can't prove\n3. It writes code that builds the whole scene\n4. It checks its own frames and fixes what's weak\n5. Your computer renders it\n\nThis video was made the same way, voices aside. Sam, Claude and the flat are 246 lines of code. I counted.\n\nShould Claude fix my nose? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claudecode #aivideo #remotion #claudecheats",
     "style": "SITCOM",
+    "trial": "performance"
+  },
+  {
+    "at": "2026-12-20T18:00:00Z",
+    "style": "BLENDER",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/blender_street.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/blender_street_9x16.jpg",
+    "ytTitle": "Claude built this street in Blender. Every layer is code.",
+    "note": "[BLENDER BUILD TEST] STREET: London high street at dusk in rain, built in Blender by one Python file, revealed in 8 layers (Model, Colour, Texture, Materials, Sky, Lights, Air, Rain); reference @elasthic.motion DgsO-qHhhG7. No VO, music + SFX. Cover on frame 0, follow end card, follow CTA (no keyword). TRIAL, queued per Sam 8 Dec ('queue both across all platforms'). videos/street/ ; blender/street/street.py",
+    "caption": "Follow for more Claude builds 👆\n\nClaude built this street in Blender. Every layer is code.\n\n74,924 parts. 451K triangles. 68 materials. 489 shader nodes. 127 lights. 10,000 raindrops.\n\n8 layers, one Python file. No scans, no downloaded textures, no AI video.\n\nWhat should Claude build next? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #blender #b3d #claudecode #ai #aitools #3dart #motiondesign",
     "trial": "performance"
   },
   {
