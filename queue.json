@@ -2260,13 +2260,14 @@
     "style": "CARTOON"
   },
   {
-    "note": "[SITCOM] REFUND: '5 hours late, paid in sandwich' - airline, route, delay, write my claim; one line: name the rule and say what I'm owed (UK261, up to 520 pounds). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword REFUND -> dm/REFUND.md. End card included. videos/refund/ | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund_9x16.jpg",
-    "caption": "💬 Comment REFUND and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nMy flight landed 5 hours late. The airline gave me a sandwich. I was owed up to £520.\r\n\r\nI said thank you. Turns out on a UK or EU flight, arriving 3+ hours late can mean real money, not a meal deal.\r\n\r\nThe fix: give Claude the airline, the route and the delay, then say:\r\n\r\nWrite my compensation claim for this flight. Name the rule that applies and say exactly what I'm owed.\r\n\r\nOn my route it named UK261 and a claim of up to £520, with the letter written and the rule quoted.\r\n\r\nThe catch: the rules change by country, and things like bad weather can void a claim. Check the rule Claude names before you send anything.\r\n\r\nWhat's your worst flight delay? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #flightdelay #traveltips #moneysaving #claudecheats",
-    "style": "SITCOM",
     "at": "2026-12-15T18:00:00Z",
-    "trial": "performance"
+    "style": "CARDS",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_mcp.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_mcp_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "6 MCP servers that give Claude hands",
+    "note": "[CARDS LIST] MCP: named-tools list after SKILLS (13 Dec) hit 32 saves/17 shares. Every name verified in Anthropic/MCP repos 14 Dec. Keyword HANDS (dm/HANDS.md). TRIAL, built per Sam 14 Dec. videos/cards_mcp/",
+    "caption": "Comment HANDS and I'll send you the setup 📩 Follow so the DM lands.\n\n6 MCP servers that give Claude hands. Save this one 🔖\n\n1. Playwright: drives a real browser\n2. GitHub: reads code, opens pull requests\n3. Filesystem: reads + writes your files\n4. Fetch: pulls any web page into the chat\n5. Memory: remembers you between chats\n6. Context7: today's docs, not old ones\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #mcp #aitools #aiagents #productivity #coding #devtools #ai"
   },
   {
     "at": "2026-12-16T18:00:00Z",
@@ -2278,13 +2279,14 @@
     "style": "CARTOON"
   },
   {
-    "note": "[SITCOM] NOTES: 'exam tomorrow, 9 hours of lectures' - yt-dlp subtitles only -> notes + questions + exam hints. Comment NOTES -> dm/NOTES.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/notes.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/notes_9x16.jpg",
-    "caption": "💬 Comment NOTES and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nExam tomorrow. 9 hours of lectures I never watched. Claude read all of them in 1 minute.\n\r\nDouble speed, fell asleep twice. Don't watch them: your lectures have subtitles, and Claude reads nine hours of them in a minute.\r\n\r\nThe cheat: install yt-dlp (free, open source) and tell Claude Code:\r\n\r\nGet only the subtitles for my 6 lectures. Write notes and 20 practice questions. List every time he says it's on the exam.\r\n\r\nNotes with timestamps, practice questions, and every exam hint, from nine hours of lectures.\r\n\r\nThe catch: auto subtitles get names and formulas wrong. Check them against the slides.\r\n\r\nHow many lectures are you behind on? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #studytips #university #revision #ai #claudecheats",
-    "style": "SITCOM",
     "at": "2026-12-16T18:00:00Z",
-    "trial": "performance"
+    "style": "CARDS",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_files.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_files_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "5 free Claude skills from Anthropic most people skip",
+    "note": "[CARDS LIST] FILES: named-tools list after SKILLS (13 Dec) hit 32 saves/17 shares. Every name verified in Anthropic/MCP repos 14 Dec. Keyword FILES (dm/FILES.md). TRIAL, built per Sam 14 Dec. videos/cards_files/",
+    "caption": "Comment FILES and I'll send you the install line 📩 Follow so the DM lands.\n\nAnthropic gives away 5 skills most people never switch on. Save this 🔖\n\n1. .docx: real Word documents\n2. .pptx: a real slide deck\n3. .xlsx: formulas that actually work\n4. .pdf: merge, split, fill, read\n5. skill-creator: Claude builds new skills for you\n\nFree, in Anthropic's skills repo.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudeskills #aitools #productivity #excel #powerpoint #ai #worksmarter #claudecode"
   },
   {
     "at": "2026-12-17T18:00:00Z",
@@ -2296,13 +2298,14 @@
     "style": "CARTOON"
   },
   {
-    "note": "[SITCOM] TAX: 'receipts in a shoebox' - bank statement -> self-assessment expense categories, flags. Comment TAX -> dm/TAX.md (28 Nov batch of 5: money/life pain, ~45 s, keyword in first 12 s, NORMAL reel)",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/taxbox.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/taxbox_9x16.jpg",
-    "caption": "💬 Comment TAX and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nTax return due. 400 receipts in a shoebox. Claude sorted the lot.\n\r\n400 of them. Sorting by hand takes days, and every expense you miss costs you money.\r\n\r\nThe cheat: download your bank statement and ask Claude:\r\n\r\nSort every payment into self-assessment expense categories, total each one, and flag anything that might not count.\r\n\r\nOne sheet, every category totalled, ready for your tax return.\r\n\r\nThe catch: Claude isn't an accountant. Check what counts on gov.uk before you claim.\r\n\r\nWhen do you start your tax return? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #selfassessment #taxreturn #selfemployed #ai #claudecheats",
-    "style": "SITCOM",
     "at": "2026-12-17T18:00:00Z",
-    "trial": "performance"
+    "style": "CARDS",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_plugins.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_plugins_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "5 Claude Code plugins I'd install on day one",
+    "note": "[CARDS LIST] PLUGINS: named-tools list after SKILLS (13 Dec) hit 32 saves/17 shares. Every name verified in Anthropic/MCP repos 14 Dec. Keyword INSTALL (dm/INSTALL.md). TRIAL, built per Sam 14 Dec. videos/cards_plugins/",
+    "caption": "Comment INSTALL and I'll send you the commands 📩 Follow so the DM lands.\n\n5 Claude Code plugins I'd install on day one. Save this for your next project 🔖\n\n1. code-review: agents review your changes\n2. frontend-design: no more template look\n3. commit-commands: commit, push, PR in one go\n4. security-guidance: flags unsafe code\n5. hookify: blocks the mistake Claude keeps making\n\nAll free, from Anthropic's official plugin store.\n\nFollow @claude.cheats for more.\n\n#claudecode #claude #claudeai #aitools #coding #webdev #devtools #programming #ai #productivity"
   },
   {
     "at": "2026-12-18T18:00:00Z",
@@ -2315,12 +2318,13 @@
   },
   {
     "at": "2026-12-18T18:00:00Z",
-    "note": "[SITCOM] ASK: sitcom, learning-first + non-technical (ask me questions first, best man speech), keyword ASK | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ask.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ask_9x16.jpg",
-    "caption": "💬 Comment ASK and I'll DM you the exact prompt 📩 Follow so the DM lands.\n\nI asked Claude for a best man speech. It called my mate Gaz \"a wonderful person\". It has never met Gaz.\n\nThe 4 words that fix every Claude answer:\n\n1. End your prompt with \"ask me questions first\".\n2. Add \"one at a time\" so it doesn't fire 10 questions at you.\n3. Answer them. Claude now knows the stuff it was guessing.\n\nWorks on CVs, cover letters, emails, speeches, anything personal.\n\nThe catch: it WILL use your answers. All of them 😅\n\nSave this for the next thing you ask Claude to write 📌\n\nShould Sam give the speech? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claude #chatgpt #aitips #claudecheats",
-    "style": "SITCOM",
-    "trial": "performance"
+    "style": "CARDS",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_design.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_design_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "4 skills that make Claude design like a pro",
+    "note": "[CARDS LIST] DESIGN: named-tools list after SKILLS (13 Dec) hit 32 saves/17 shares. Every name verified in Anthropic/MCP repos 14 Dec. Keyword DESIGN (dm/DESIGN.md). TRIAL, built per Sam 14 Dec. videos/cards_design/",
+    "caption": "Comment DESIGN and I'll send you the install line 📩 Follow so the DM lands.\n\n4 skills that make Claude design like a pro. Save this before your next website 🔖\n\n1. frontend-design: no purple gradients, no generic cards\n2. theme-factory: 10 ready-made themes\n3. canvas-design: posters + art as PNG or PDF\n4. algorithmic-art: generative art from code\n\nAll free, in Anthropic's skills repo.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudeskills #webdesign #design #aitools #uidesign #frontend #ai #claudecode"
   },
   {
     "at": "2026-12-19T18:00:00Z",
@@ -2418,43 +2422,39 @@
     "trial": "performance"
   },
   {
+    "note": "[SITCOM] REFUND: '5 hours late, paid in sandwich' - airline, route, delay, write my claim; one line: name the rule and say what I'm owed (UK261, up to 520 pounds). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword REFUND -> dm/REFUND.md. End card included. videos/refund/ | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund_9x16.jpg",
+    "caption": "💬 Comment REFUND and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nMy flight landed 5 hours late. The airline gave me a sandwich. I was owed up to £520.\r\n\r\nI said thank you. Turns out on a UK or EU flight, arriving 3+ hours late can mean real money, not a meal deal.\r\n\r\nThe fix: give Claude the airline, the route and the delay, then say:\r\n\r\nWrite my compensation claim for this flight. Name the rule that applies and say exactly what I'm owed.\r\n\r\nOn my route it named UK261 and a claim of up to £520, with the letter written and the rule quoted.\r\n\r\nThe catch: the rules change by country, and things like bad weather can void a claim. Check the rule Claude names before you send anything.\r\n\r\nWhat's your worst flight delay? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #flightdelay #traveltips #moneysaving #claudecheats",
+    "style": "SITCOM",
     "at": "2026-12-24T18:00:00Z",
-    "style": "CARDS",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_mcp.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_mcp_9x16.jpg",
-    "trial": "performance",
-    "ytTitle": "6 MCP servers that give Claude hands",
-    "note": "[CARDS LIST] MCP: named-tools list after SKILLS (13 Dec) hit 32 saves/17 shares. Every name verified in Anthropic/MCP repos 14 Dec. Keyword HANDS (dm/HANDS.md). TRIAL, built per Sam 14 Dec. videos/cards_mcp/",
-    "caption": "Comment HANDS and I'll send you the setup 📩 Follow so the DM lands.\n\n6 MCP servers that give Claude hands. Save this one 🔖\n\n1. Playwright: drives a real browser\n2. GitHub: reads code, opens pull requests\n3. Filesystem: reads + writes your files\n4. Fetch: pulls any web page into the chat\n5. Memory: remembers you between chats\n6. Context7: today's docs, not old ones\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #mcp #aitools #aiagents #productivity #coding #devtools #ai"
+    "trial": "performance"
   },
   {
+    "note": "[SITCOM] NOTES: 'exam tomorrow, 9 hours of lectures' - yt-dlp subtitles only -> notes + questions + exam hints. Comment NOTES -> dm/NOTES.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/notes.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/notes_9x16.jpg",
+    "caption": "💬 Comment NOTES and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nExam tomorrow. 9 hours of lectures I never watched. Claude read all of them in 1 minute.\n\r\nDouble speed, fell asleep twice. Don't watch them: your lectures have subtitles, and Claude reads nine hours of them in a minute.\r\n\r\nThe cheat: install yt-dlp (free, open source) and tell Claude Code:\r\n\r\nGet only the subtitles for my 6 lectures. Write notes and 20 practice questions. List every time he says it's on the exam.\r\n\r\nNotes with timestamps, practice questions, and every exam hint, from nine hours of lectures.\r\n\r\nThe catch: auto subtitles get names and formulas wrong. Check them against the slides.\r\n\r\nHow many lectures are you behind on? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #studytips #university #revision #ai #claudecheats",
+    "style": "SITCOM",
     "at": "2026-12-25T18:00:00Z",
-    "style": "CARDS",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_files.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_files_9x16.jpg",
-    "trial": "performance",
-    "ytTitle": "5 free Claude skills from Anthropic most people skip",
-    "note": "[CARDS LIST] FILES: named-tools list after SKILLS (13 Dec) hit 32 saves/17 shares. Every name verified in Anthropic/MCP repos 14 Dec. Keyword FILES (dm/FILES.md). TRIAL, built per Sam 14 Dec. videos/cards_files/",
-    "caption": "Comment FILES and I'll send you the install line 📩 Follow so the DM lands.\n\nAnthropic gives away 5 skills most people never switch on. Save this 🔖\n\n1. .docx: real Word documents\n2. .pptx: a real slide deck\n3. .xlsx: formulas that actually work\n4. .pdf: merge, split, fill, read\n5. skill-creator: Claude builds new skills for you\n\nFree, in Anthropic's skills repo.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudeskills #aitools #productivity #excel #powerpoint #ai #worksmarter #claudecode"
+    "trial": "performance"
   },
   {
+    "note": "[SITCOM] TAX: 'receipts in a shoebox' - bank statement -> self-assessment expense categories, flags. Comment TAX -> dm/TAX.md (28 Nov batch of 5: money/life pain, ~45 s, keyword in first 12 s, NORMAL reel)",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/taxbox.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/taxbox_9x16.jpg",
+    "caption": "💬 Comment TAX and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nTax return due. 400 receipts in a shoebox. Claude sorted the lot.\n\r\n400 of them. Sorting by hand takes days, and every expense you miss costs you money.\r\n\r\nThe cheat: download your bank statement and ask Claude:\r\n\r\nSort every payment into self-assessment expense categories, total each one, and flag anything that might not count.\r\n\r\nOne sheet, every category totalled, ready for your tax return.\r\n\r\nThe catch: Claude isn't an accountant. Check what counts on gov.uk before you claim.\r\n\r\nWhen do you start your tax return? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #selfassessment #taxreturn #selfemployed #ai #claudecheats",
+    "style": "SITCOM",
     "at": "2026-12-26T18:00:00Z",
-    "style": "CARDS",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_plugins.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_plugins_9x16.jpg",
-    "trial": "performance",
-    "ytTitle": "5 Claude Code plugins I'd install on day one",
-    "note": "[CARDS LIST] PLUGINS: named-tools list after SKILLS (13 Dec) hit 32 saves/17 shares. Every name verified in Anthropic/MCP repos 14 Dec. Keyword INSTALL (dm/INSTALL.md). TRIAL, built per Sam 14 Dec. videos/cards_plugins/",
-    "caption": "Comment INSTALL and I'll send you the commands 📩 Follow so the DM lands.\n\n5 Claude Code plugins I'd install on day one. Save this for your next project 🔖\n\n1. code-review: agents review your changes\n2. frontend-design: no more template look\n3. commit-commands: commit, push, PR in one go\n4. security-guidance: flags unsafe code\n5. hookify: blocks the mistake Claude keeps making\n\nAll free, from Anthropic's official plugin store.\n\nFollow @claude.cheats for more.\n\n#claudecode #claude #claudeai #aitools #coding #webdev #devtools #programming #ai #productivity"
+    "trial": "performance"
   },
   {
     "at": "2026-12-27T18:00:00Z",
-    "style": "CARDS",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_design.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_design_9x16.jpg",
-    "trial": "performance",
-    "ytTitle": "4 skills that make Claude design like a pro",
-    "note": "[CARDS LIST] DESIGN: named-tools list after SKILLS (13 Dec) hit 32 saves/17 shares. Every name verified in Anthropic/MCP repos 14 Dec. Keyword DESIGN (dm/DESIGN.md). TRIAL, built per Sam 14 Dec. videos/cards_design/",
-    "caption": "Comment DESIGN and I'll send you the install line 📩 Follow so the DM lands.\n\n4 skills that make Claude design like a pro. Save this before your next website 🔖\n\n1. frontend-design: no purple gradients, no generic cards\n2. theme-factory: 10 ready-made themes\n3. canvas-design: posters + art as PNG or PDF\n4. algorithmic-art: generative art from code\n\nAll free, in Anthropic's skills repo.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudeskills #webdesign #design #aitools #uidesign #frontend #ai #claudecode"
+    "note": "[SITCOM] ASK: sitcom, learning-first + non-technical (ask me questions first, best man speech), keyword ASK | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ask.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ask_9x16.jpg",
+    "caption": "💬 Comment ASK and I'll DM you the exact prompt 📩 Follow so the DM lands.\n\nI asked Claude for a best man speech. It called my mate Gaz \"a wonderful person\". It has never met Gaz.\n\nThe 4 words that fix every Claude answer:\n\n1. End your prompt with \"ask me questions first\".\n2. Add \"one at a time\" so it doesn't fire 10 questions at you.\n3. Answer them. Claude now knows the stuff it was guessing.\n\nWorks on CVs, cover letters, emails, speeches, anything personal.\n\nThe catch: it WILL use your answers. All of them 😅\n\nSave this for the next thing you ask Claude to write 📌\n\nShould Sam give the speech? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claude #chatgpt #aitips #claudecheats",
+    "style": "SITCOM",
+    "trial": "performance"
   }
 ]
