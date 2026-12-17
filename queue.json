@@ -2314,6 +2314,15 @@
   },
   {
     "at": "2026-12-17T18:00:00Z",
+    "note": "[SITCOM] SIXVIEWS: sitcom ep 9, how Claude makes video with code. Comment VIDEO -> dm/VIDEO.md. videos/sixviews/. IG-only trial at Sam request. | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/sixviews.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/sixviews_9x16.jpg",
+    "caption": "💬 Comment VIDEO and I'll DM you the exact prompt 📩 Follow so the DM lands.\n\nMy last video got 6 views. 5 were my mum. One Claude made got 227,000, with no camera and no editor.\n\nHow it makes them, with no camera and no editor:\n\n1. Give it one line\n2. It sources every fact and cuts what it can't prove\n3. It writes code that builds the whole scene\n4. It checks its own frames and fixes what's weak\n5. Your computer renders it\n\nThis video was made the same way, voices aside. Sam, Claude and the flat are 246 lines of code. I counted.\n\nShould Claude fix my nose? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claudecode #aivideo #remotion #claudecheats",
+    "style": "SITCOM",
+    "trial": "performance"
+  },
+  {
+    "at": "2026-12-17T21:00:00Z",
     "note": "[CARTOON FORMAT TEST] WIPE: 'An AI deleted a company's database, then lied about it' - true AI story as a code-drawn cartoon (thick outline, flat colour, close-ups; format from the @razvanpb carousel DgXuDrakVfQ). Fraser VO, cover on frame 0, follow end card, follow CTA (no keyword). TRIAL, queued per Sam 8 Dec ('make a batch using this format'), ahead of that day's sitcom. videos/toon_wipe/",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_wipe.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_wipe_9x16.jpg",
@@ -2322,17 +2331,16 @@
     "style": "CARTOON"
   },
   {
-    "at": "2026-12-17T18:00:00Z",
-    "style": "CARDS",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_plugins.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_plugins_9x16.jpg",
-    "trial": "performance",
-    "ytTitle": "5 Claude Code plugins I'd install on day one",
-    "note": "[CARDS LIST] PLUGINS: named-tools list after SKILLS (13 Dec) hit 32 saves/17 shares. Every name verified in Anthropic/MCP repos 14 Dec. Keyword INSTALL (dm/INSTALL.md). TRIAL, built per Sam 14 Dec. videos/cards_plugins/",
-    "caption": "Comment INSTALL and I'll send you the commands 📩 Follow so the DM lands.\n\n5 Claude Code plugins I'd install on day one. Save this for your next project 🔖\n\n1. code-review: agents review your changes\n2. frontend-design: no more template look\n3. commit-commands: commit, push, PR in one go\n4. security-guidance: flags unsafe code\n5. hookify: blocks the mistake Claude keeps making\n\nAll free, from Anthropic's official plugin store.\n\nFollow @claude.cheats for more.\n\n#claudecode #claude #claudeai #aitools #coding #webdev #devtools #programming #ai #productivity"
+    "note": "[SITCOM] WORD: 'pasted into Word, every heading broke' - Pandoc + reference doc -> real .docx. Comment WORD -> dm/WORD.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/pandoc.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/pandoc_9x16.jpg",
+    "caption": "💬 Comment WORD and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI pasted Claude's report into Word and every heading broke. My boss wanted it by 5.\n\r\nTwo hours fixing it, the tables in one long column, and my boss wanted it by 5. Pasting moves the text, not the styles.\r\n\r\nThe cheat: install Pandoc (free, open source) and tell Claude Code:\r\n\r\nSave the report as report.md, then run pandoc report.md -o report.docx. Use my company template for the styles.\r\n\r\nA real Word file with your fonts, real tables and a contents page, in ten seconds.\r\n\r\nThe catch: fancy layouts like text boxes won't survive. Keep it simple and check the tables.\r\n\r\nHow long do you spend fixing formatting? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #microsoftword #productivity #ai #claudecheats",
+    "style": "SITCOM",
+    "at": "2026-12-18T18:00:00Z",
+    "trial": "performance"
   },
   {
-    "at": "2026-12-18T18:00:00Z",
+    "at": "2026-12-18T21:00:00Z",
     "note": "[CARTOON FORMAT TEST] POEM: 'A delivery company's chatbot wrote a poem about how useless it is' - true AI story as a code-drawn cartoon (thick outline, flat colour, close-ups; format from the @razvanpb carousel DgXuDrakVfQ). Fraser VO, cover on frame 0, follow end card, follow CTA (no keyword). TRIAL, queued per Sam 8 Dec ('make a batch using this format'), ahead of that day's sitcom. videos/toon_poem/",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_poem.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_poem_9x16.jpg",
@@ -2341,17 +2349,16 @@
     "style": "CARTOON"
   },
   {
-    "at": "2026-12-18T18:00:00Z",
-    "style": "CARDS",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_design.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_design_9x16.jpg",
-    "trial": "performance",
-    "ytTitle": "4 skills that make Claude design like a pro",
-    "note": "[CARDS LIST] DESIGN: named-tools list after SKILLS (13 Dec) hit 32 saves/17 shares. Every name verified in Anthropic/MCP repos 14 Dec. Keyword DESIGN (dm/DESIGN.md). TRIAL, built per Sam 14 Dec. videos/cards_design/",
-    "caption": "Comment DESIGN and I'll send you the install line 📩 Follow so the DM lands.\n\n4 skills that make Claude design like a pro. Save this before your next website 🔖\n\n1. frontend-design: no purple gradients, no generic cards\n2. theme-factory: 10 ready-made themes\n3. canvas-design: posters + art as PNG or PDF\n4. algorithmic-art: generative art from code\n\nAll free, in Anthropic's skills repo.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudeskills #webdesign #design #aitools #uidesign #frontend #ai #claudecode"
+    "note": "[SITCOM] FORMULA: '400 rows copied by hand' - describe the job in plain English, ask for the formula explained; one line: Excel or Sheets and name the columns (XLOOKUP). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword FORMULA -> dm/FORMULA.md. End card included. videos/formula/",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/formula.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/formula_9x16.jpg",
+    "caption": "💬 Comment FORMULA and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI spent all day copying 400 rows between two spreadsheets. By hand. One formula does it in a second.\n\r\nI'd been at it since nine. I was doing a lookup with my eyes because I don't know formulas.\r\n\r\nThe fix: describe the job to Claude in plain English, then say:\r\n\r\nWrite the formula and explain each part. This is Excel, not Google Sheets. The IDs are in column A and the prices are in column C.\r\n\r\nYou get one formula to paste into the first row and drag down. 400 rows, about two seconds.\r\n\r\nThe catch: Claude can't see your sheet. Test the formula on three rows where you already know the answer before you trust the rest.\r\n\r\nWhat do you still do by hand at work? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #excel #exceltips #productivity #claudecheats",
+    "style": "SITCOM",
+    "at": "2026-12-19T18:00:00Z",
+    "trial": "performance"
   },
   {
-    "at": "2026-12-19T18:00:00Z",
+    "at": "2026-12-19T21:00:00Z",
     "style": "ONESHOT",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/oneshot_limit.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/oneshot_limit_9x16.jpg",
@@ -2361,16 +2368,16 @@
     "trial": "performance"
   },
   {
-    "at": "2026-12-19T18:00:00Z",
-    "note": "[SITCOM] SIXVIEWS: sitcom ep 9, how Claude makes video with code. Comment VIDEO -> dm/VIDEO.md. videos/sixviews/. IG-only trial at Sam request. | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/sixviews.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/sixviews_9x16.jpg",
-    "caption": "💬 Comment VIDEO and I'll DM you the exact prompt 📩 Follow so the DM lands.\n\nMy last video got 6 views. 5 were my mum. One Claude made got 227,000, with no camera and no editor.\n\nHow it makes them, with no camera and no editor:\n\n1. Give it one line\n2. It sources every fact and cuts what it can't prove\n3. It writes code that builds the whole scene\n4. It checks its own frames and fixes what's weak\n5. Your computer renders it\n\nThis video was made the same way, voices aside. Sam, Claude and the flat are 246 lines of code. I counted.\n\nShould Claude fix my nose? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claudecode #aivideo #remotion #claudecheats",
+    "note": "[SITCOM] PING: 'watched the terminal 40 minutes' - ntfy (Apache-2.0) + Stop/Notification hooks ping your phone. Comment PING -> dm/PING.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy_9x16.jpg",
+    "caption": "💬 Comment PING and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI watched the terminal for 40 minutes. Claude had finished in 4.\n\r\nSix teas later, still staring. Walk away, and let Claude ping your phone when it's done.\r\n\r\nThe cheat: get the ntfy app (free, open source) and tell Claude Code:\r\n\r\nAdd a Stop hook that sends 'Claude is done' to my ntfy topic. Ping me when you need an answer too.\r\n\r\nYour phone buzzes when Claude finishes or gets stuck. You never stare at the terminal again.\r\n\r\nThe catch: anyone who guesses your topic name can read your pings. Make it long and random.\r\n\r\nHow long do you stare at the terminal? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #productivity #vibecoding #ai #claudecheats",
     "style": "SITCOM",
+    "at": "2026-12-20T18:00:00Z",
     "trial": "performance"
   },
   {
-    "at": "2026-12-20T18:00:00Z",
+    "at": "2026-12-20T21:00:00Z",
     "style": "BLENDER",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/blender_street.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/blender_street_9x16.jpg",
@@ -2380,16 +2387,16 @@
     "trial": "performance"
   },
   {
-    "note": "[SITCOM] WORD: 'pasted into Word, every heading broke' - Pandoc + reference doc -> real .docx. Comment WORD -> dm/WORD.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/pandoc.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/pandoc_9x16.jpg",
-    "caption": "💬 Comment WORD and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI pasted Claude's report into Word and every heading broke. My boss wanted it by 5.\n\r\nTwo hours fixing it, the tables in one long column, and my boss wanted it by 5. Pasting moves the text, not the styles.\r\n\r\nThe cheat: install Pandoc (free, open source) and tell Claude Code:\r\n\r\nSave the report as report.md, then run pandoc report.md -o report.docx. Use my company template for the styles.\r\n\r\nA real Word file with your fonts, real tables and a contents page, in ten seconds.\r\n\r\nThe catch: fancy layouts like text boxes won't survive. Keep it simple and check the tables.\r\n\r\nHow long do you spend fixing formatting? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #microsoftword #productivity #ai #claudecheats",
+    "note": "[SITCOM] MAPLINE: 'six hours in the editor for eight seconds of map' - ask for the code, not the video: one sentence to the map-video skill; real Iraq footage + view counter in the result screen. MADEUP-shape episode. Keyword MAP -> dm/MAP.md. End card included. videos/mapline/",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/mapline.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/mapline_9x16.jpg",
+    "caption": "💬 Comment MAP and I'll DM you the skill 📩 Follow so the DM lands.\n\nSix hours in an editor for eight seconds of map. Now Claude writes the code instead.\n\nSo I stopped editing and asked for the code instead. Claude can't make video, but it can write the code that draws one.\n\nThe prompt in Claude Code:\n\"Use the map-video skill to make a video about Iraq.\"\n\nWhat the skill does for you:\n1. Real borders from historians' data, not Google Maps\n2. A camera flying over real satellite photos\n3. Voice, captions and sound, zero credits a video\n\nThat video got 150,000 views on @lostempiressss.\n\nThe catch: you need Claude Code, and it renders on your own computer.\n\nWhich empire would you map first? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claude #claudecode #history #maps #claudecheats",
     "style": "SITCOM",
-    "at": "2026-12-20T18:00:00Z",
+    "at": "2026-12-21T18:00:00Z",
     "trial": "performance"
   },
   {
-    "at": "2026-12-21T18:00:00Z",
+    "at": "2026-12-21T21:00:00Z",
     "style": "CARTOON",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_jensen.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_jensen_9x16.jpg",
@@ -2399,16 +2406,16 @@
     "caption": "Follow for a true AI story every day 👆\n\nA dishwasher started the company behind the AI boom. True story. 🍽️\n\nJensen Huang washed dishes at Denny's as a teenager. Years later he and two friends started Nvidia, in a booth at Denny's.\n\nA chip they were building for Sega didn't work and the money was running out. He told Sega the truth, then asked them to pay anyway. They did.\n\nIn 2012, researchers trained an AI on two of Nvidia's gaming chips and crushed every rival at recognising photos. Nvidia went all in.\n\nIn 2025 it became the first company ever worth $5 trillion.\n\nThe lesson: tell the truth early, and be ready when your moment comes.\n\nWhich part did you not know? 👇\n\nFollow @claude.cheats for a new true AI story and a Claude cheat every day.\n\n#claudeai #ai #nvidia #jensenhuang #aichips #truestory #cartoon #animation"
   },
   {
-    "note": "[SITCOM] FORMULA: '400 rows copied by hand' - describe the job in plain English, ask for the formula explained; one line: Excel or Sheets and name the columns (XLOOKUP). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword FORMULA -> dm/FORMULA.md. End card included. videos/formula/",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/formula.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/formula_9x16.jpg",
-    "caption": "💬 Comment FORMULA and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI spent all day copying 400 rows between two spreadsheets. By hand. One formula does it in a second.\n\r\nI'd been at it since nine. I was doing a lookup with my eyes because I don't know formulas.\r\n\r\nThe fix: describe the job to Claude in plain English, then say:\r\n\r\nWrite the formula and explain each part. This is Excel, not Google Sheets. The IDs are in column A and the prices are in column C.\r\n\r\nYou get one formula to paste into the first row and drag down. 400 rows, about two seconds.\r\n\r\nThe catch: Claude can't see your sheet. Test the formula on three rows where you already know the answer before you trust the rest.\r\n\r\nWhat do you still do by hand at work? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #excel #exceltips #productivity #claudecheats",
+    "note": "[SITCOM] REFUND: '5 hours late, paid in sandwich' - airline, route, delay, write my claim; one line: name the rule and say what I'm owed (UK261, up to 520 pounds). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword REFUND -> dm/REFUND.md. End card included. videos/refund/ | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund_9x16.jpg",
+    "caption": "💬 Comment REFUND and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nMy flight landed 5 hours late. The airline gave me a sandwich. I was owed up to £520.\r\n\r\nI said thank you. Turns out on a UK or EU flight, arriving 3+ hours late can mean real money, not a meal deal.\r\n\r\nThe fix: give Claude the airline, the route and the delay, then say:\r\n\r\nWrite my compensation claim for this flight. Name the rule that applies and say exactly what I'm owed.\r\n\r\nOn my route it named UK261 and a claim of up to £520, with the letter written and the rule quoted.\r\n\r\nThe catch: the rules change by country, and things like bad weather can void a claim. Check the rule Claude names before you send anything.\r\n\r\nWhat's your worst flight delay? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #flightdelay #traveltips #moneysaving #claudecheats",
     "style": "SITCOM",
-    "at": "2026-12-21T18:00:00Z",
+    "at": "2026-12-22T18:00:00Z",
     "trial": "performance"
   },
   {
-    "at": "2026-12-22T18:00:00Z",
+    "at": "2026-12-22T21:00:00Z",
     "style": "CARDS",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_tcg.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cards_tcg_9x16.jpg",
@@ -2418,16 +2425,16 @@
     "caption": "Comment PACK and I'll send you the card-hunter skills 📩 Follow so the DM lands.\n\nClaude just made Pokémon card hunting unfair. 🃏\n\nOne skill pack, four jobs:\n1. Scouts every upcoming drop, with dates and prices\n2. Checks which shops near you list it in stock\n3. Reads sold listings, so you know what a card is really worth\n4. Flags anything listed under market value\n\nIt won't buy for you. It gives you a watchlist with dates, prices and links, so you're never late again. Turn web search on first.\n\n#claudeai #pokemoncards #pokemontcg #claudeskills #aitools #tcgcollector #cardcollecting #claude #aitips #pokemoncommunity"
   },
   {
-    "note": "[SITCOM] PING: 'watched the terminal 40 minutes' - ntfy (Apache-2.0) + Stop/Notification hooks ping your phone. Comment PING -> dm/PING.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy_9x16.jpg",
-    "caption": "💬 Comment PING and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI watched the terminal for 40 minutes. Claude had finished in 4.\n\r\nSix teas later, still staring. Walk away, and let Claude ping your phone when it's done.\r\n\r\nThe cheat: get the ntfy app (free, open source) and tell Claude Code:\r\n\r\nAdd a Stop hook that sends 'Claude is done' to my ntfy topic. Ping me when you need an answer too.\r\n\r\nYour phone buzzes when Claude finishes or gets stuck. You never stare at the terminal again.\r\n\r\nThe catch: anyone who guesses your topic name can read your pings. Make it long and random.\r\n\r\nHow long do you stare at the terminal? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #productivity #vibecoding #ai #claudecheats",
+    "note": "[SITCOM] NOTES: 'exam tomorrow, 9 hours of lectures' - yt-dlp subtitles only -> notes + questions + exam hints. Comment NOTES -> dm/NOTES.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/notes.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/notes_9x16.jpg",
+    "caption": "💬 Comment NOTES and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nExam tomorrow. 9 hours of lectures I never watched. Claude read all of them in 1 minute.\n\r\nDouble speed, fell asleep twice. Don't watch them: your lectures have subtitles, and Claude reads nine hours of them in a minute.\r\n\r\nThe cheat: install yt-dlp (free, open source) and tell Claude Code:\r\n\r\nGet only the subtitles for my 6 lectures. Write notes and 20 practice questions. List every time he says it's on the exam.\r\n\r\nNotes with timestamps, practice questions, and every exam hint, from nine hours of lectures.\r\n\r\nThe catch: auto subtitles get names and formulas wrong. Check them against the slides.\r\n\r\nHow many lectures are you behind on? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #studytips #university #revision #ai #claudecheats",
     "style": "SITCOM",
-    "at": "2026-12-22T18:00:00Z",
+    "at": "2026-12-23T18:00:00Z",
     "trial": "performance"
   },
   {
-    "at": "2026-12-23T18:00:00Z",
+    "at": "2026-12-23T21:00:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_plane.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_plane_9x16.jpg",
@@ -2437,16 +2444,25 @@
     "caption": "Comment PILOT and I'll send you the setup 📩 Follow so the DM lands.\n\nThe pilot passed out. One passenger had a laptop and Claude.\n\n\"Land the plane. Make no mistakes.\"\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #ai #aitools #aiagents #productivity #coding #tech #funny"
   },
   {
-    "note": "[SITCOM] MAPLINE: 'six hours in the editor for eight seconds of map' - ask for the code, not the video: one sentence to the map-video skill; real Iraq footage + view counter in the result screen. MADEUP-shape episode. Keyword MAP -> dm/MAP.md. End card included. videos/mapline/",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/mapline.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/mapline_9x16.jpg",
-    "caption": "💬 Comment MAP and I'll DM you the skill 📩 Follow so the DM lands.\n\nSix hours in an editor for eight seconds of map. Now Claude writes the code instead.\n\nSo I stopped editing and asked for the code instead. Claude can't make video, but it can write the code that draws one.\n\nThe prompt in Claude Code:\n\"Use the map-video skill to make a video about Iraq.\"\n\nWhat the skill does for you:\n1. Real borders from historians' data, not Google Maps\n2. A camera flying over real satellite photos\n3. Voice, captions and sound, zero credits a video\n\nThat video got 150,000 views on @lostempiressss.\n\nThe catch: you need Claude Code, and it renders on your own computer.\n\nWhich empire would you map first? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claude #claudecode #history #maps #claudecheats",
+    "note": "[SITCOM] TAX: 'receipts in a shoebox' - bank statement -> self-assessment expense categories, flags. Comment TAX -> dm/TAX.md (28 Nov batch of 5: money/life pain, ~45 s, keyword in first 12 s, NORMAL reel)",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/taxbox.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/taxbox_9x16.jpg",
+    "caption": "💬 Comment TAX and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nTax return due. 400 receipts in a shoebox. Claude sorted the lot.\n\r\n400 of them. Sorting by hand takes days, and every expense you miss costs you money.\r\n\r\nThe cheat: download your bank statement and ask Claude:\r\n\r\nSort every payment into self-assessment expense categories, total each one, and flag anything that might not count.\r\n\r\nOne sheet, every category totalled, ready for your tax return.\r\n\r\nThe catch: Claude isn't an accountant. Check what counts on gov.uk before you claim.\r\n\r\nWhen do you start your tax return? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #selfassessment #taxreturn #selfemployed #ai #claudecheats",
     "style": "SITCOM",
-    "at": "2026-12-23T18:00:00Z",
+    "at": "2026-12-24T18:00:00Z",
     "trial": "performance"
   },
   {
-    "at": "2026-12-24T18:00:00Z",
+    "at": "2026-12-25T18:00:00Z",
+    "note": "[SITCOM] ASK: sitcom, learning-first + non-technical (ask me questions first, best man speech), keyword ASK | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ask.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ask_9x16.jpg",
+    "caption": "💬 Comment ASK and I'll DM you the exact prompt 📩 Follow so the DM lands.\n\nI asked Claude for a best man speech. It called my mate Gaz \"a wonderful person\". It has never met Gaz.\n\nThe 4 words that fix every Claude answer:\n\n1. End your prompt with \"ask me questions first\".\n2. Add \"one at a time\" so it doesn't fire 10 questions at you.\n3. Answer them. Claude now knows the stuff it was guessing.\n\nWorks on CVs, cover letters, emails, speeches, anything personal.\n\nThe catch: it WILL use your answers. All of them 😅\n\nSave this for the next thing you ask Claude to write 📌\n\nShould Sam give the speech? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claude #chatgpt #aitips #claudecheats",
+    "style": "SITCOM",
+    "trial": "performance"
+  },
+  {
+    "at": "2026-12-26T18:00:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_road.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_road_9x16.jpg",
@@ -2454,33 +2470,6 @@
     "ytTitle": "Claude, fix my car. Make no mistakes.",
     "note": "[3D] ROAD 'Claude, fix my car' (Blender + Poly Haven sky/road/grass/tree/radio/laptop): send Claude a photo instead of describing the problem. v2 15 Dec: re-cut (no roll-away/STOP gag), hiss removed, before/after labels + 3-step card. ~17 s +end card joke-first format after the 13 Dec competitor check (make-no-mistakes reels 1-2M at 7-13 s). Keyword PHOTO (dm/PHOTO.md). TRIAL, queued per Sam 14 Dec. videos/road/",
     "caption": "Comment PHOTO and I'll send you the full prompt 📸 Follow so the DM lands.\n\nSame question. One photo. Completely different answer.\n\nThe photo trick:\n1. Tap + in the Claude app and snap the actual problem\n2. Say what it's doing\n3. Say what you've already tried\n\nWorks for cars, boilers, error screens, washing machine codes, anything.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudetips #ai #aitools #makenomistakes #funny #cars #productivity #tech"
-  },
-  {
-    "note": "[SITCOM] REFUND: '5 hours late, paid in sandwich' - airline, route, delay, write my claim; one line: name the rule and say what I'm owed (UK261, up to 520 pounds). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword REFUND -> dm/REFUND.md. End card included. videos/refund/ | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund_9x16.jpg",
-    "caption": "💬 Comment REFUND and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nMy flight landed 5 hours late. The airline gave me a sandwich. I was owed up to £520.\r\n\r\nI said thank you. Turns out on a UK or EU flight, arriving 3+ hours late can mean real money, not a meal deal.\r\n\r\nThe fix: give Claude the airline, the route and the delay, then say:\r\n\r\nWrite my compensation claim for this flight. Name the rule that applies and say exactly what I'm owed.\r\n\r\nOn my route it named UK261 and a claim of up to £520, with the letter written and the rule quoted.\r\n\r\nThe catch: the rules change by country, and things like bad weather can void a claim. Check the rule Claude names before you send anything.\r\n\r\nWhat's your worst flight delay? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #flightdelay #traveltips #moneysaving #claudecheats",
-    "style": "SITCOM",
-    "at": "2026-12-24T18:00:00Z",
-    "trial": "performance"
-  },
-  {
-    "note": "[SITCOM] NOTES: 'exam tomorrow, 9 hours of lectures' - yt-dlp subtitles only -> notes + questions + exam hints. Comment NOTES -> dm/NOTES.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/notes.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/notes_9x16.jpg",
-    "caption": "💬 Comment NOTES and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nExam tomorrow. 9 hours of lectures I never watched. Claude read all of them in 1 minute.\n\r\nDouble speed, fell asleep twice. Don't watch them: your lectures have subtitles, and Claude reads nine hours of them in a minute.\r\n\r\nThe cheat: install yt-dlp (free, open source) and tell Claude Code:\r\n\r\nGet only the subtitles for my 6 lectures. Write notes and 20 practice questions. List every time he says it's on the exam.\r\n\r\nNotes with timestamps, practice questions, and every exam hint, from nine hours of lectures.\r\n\r\nThe catch: auto subtitles get names and formulas wrong. Check them against the slides.\r\n\r\nHow many lectures are you behind on? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #studytips #university #revision #ai #claudecheats",
-    "style": "SITCOM",
-    "at": "2026-12-25T18:00:00Z",
-    "trial": "performance"
-  },
-  {
-    "note": "[SITCOM] TAX: 'receipts in a shoebox' - bank statement -> self-assessment expense categories, flags. Comment TAX -> dm/TAX.md (28 Nov batch of 5: money/life pain, ~45 s, keyword in first 12 s, NORMAL reel)",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/taxbox.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/taxbox_9x16.jpg",
-    "caption": "💬 Comment TAX and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nTax return due. 400 receipts in a shoebox. Claude sorted the lot.\n\r\n400 of them. Sorting by hand takes days, and every expense you miss costs you money.\r\n\r\nThe cheat: download your bank statement and ask Claude:\r\n\r\nSort every payment into self-assessment expense categories, total each one, and flag anything that might not count.\r\n\r\nOne sheet, every category totalled, ready for your tax return.\r\n\r\nThe catch: Claude isn't an accountant. Check what counts on gov.uk before you claim.\r\n\r\nWhen do you start your tax return? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #selfassessment #taxreturn #selfemployed #ai #claudecheats",
-    "style": "SITCOM",
-    "at": "2026-12-26T18:00:00Z",
-    "trial": "performance"
   },
   {
     "at": "2026-12-27T18:00:00Z",
@@ -2491,14 +2480,5 @@
     "ytTitle": "This free plugin turns Claude into your whole office",
     "note": "[3D] OFFICE (Blender cutaway office + clay Sam presenter): Anthropic's free Small Business plugin, 44 skills, 4 demoed. Keyword OFFICE (dm/OFFICE.md). TRIAL, queued per Sam 16 Dec. videos/office/",
     "caption": "Comment OFFICE and I'll send you the link and the exact steps. Follow so the DM lands.\n\nThis free plugin turns Claude into your whole office. It's called Small Business, it's made by Anthropic, and it comes with 44 skills.\n\nFour to try first:\n• invoice-chase: finds who owes you money and drafts the reminder\n• plan-payroll: tells you if you can make payroll\n• contract-review: flags the risky clauses before you sign\n• inbox-manager: pulls out the emails that matter\n\nYou don't need to learn them. Type what you want and Claude picks the skill. It asks before anything gets sent, posted or paid.\n\nCheck the numbers yourself before you act on them.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudetips #smallbusiness #ai #aitools #entrepreneur #productivity #invoicing #businesstips"
-  },
-  {
-    "at": "2026-12-27T18:00:00Z",
-    "note": "[SITCOM] ASK: sitcom, learning-first + non-technical (ask me questions first, best man speech), keyword ASK | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ask.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ask_9x16.jpg",
-    "caption": "💬 Comment ASK and I'll DM you the exact prompt 📩 Follow so the DM lands.\n\nI asked Claude for a best man speech. It called my mate Gaz \"a wonderful person\". It has never met Gaz.\n\nThe 4 words that fix every Claude answer:\n\n1. End your prompt with \"ask me questions first\".\n2. Add \"one at a time\" so it doesn't fire 10 questions at you.\n3. Answer them. Claude now knows the stuff it was guessing.\n\nWorks on CVs, cover letters, emails, speeches, anything personal.\n\nThe catch: it WILL use your answers. All of them 😅\n\nSave this for the next thing you ask Claude to write 📌\n\nShould Sam give the speech? 👇\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claude #chatgpt #aitips #claudecheats",
-    "style": "SITCOM",
-    "trial": "performance"
   }
 ]
