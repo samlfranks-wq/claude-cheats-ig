@@ -2373,13 +2373,14 @@
     "trial": "performance"
   },
   {
-    "note": "[SITCOM] PING: 'watched the terminal 40 minutes' - ntfy (Apache-2.0) + Stop/Notification hooks ping your phone. Comment PING -> dm/PING.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy_9x16.jpg",
-    "caption": "💬 Comment PING and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI watched the terminal for 40 minutes. Claude had finished in 4.\n\r\nSix teas later, still staring. Walk away, and let Claude ping your phone when it's done.\r\n\r\nThe cheat: get the ntfy app (free, open source) and tell Claude Code:\r\n\r\nAdd a Stop hook that sends 'Claude is done' to my ntfy topic. Ping me when you need an answer too.\r\n\r\nYour phone buzzes when Claude finishes or gets stuck. You never stare at the terminal again.\r\n\r\nThe catch: anyone who guesses your topic name can read your pings. Make it long and random.\r\n\r\nHow long do you stare at the terminal? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #productivity #vibecoding #ai #claudecheats",
-    "style": "SITCOM",
     "at": "2026-12-20T18:00:00Z",
-    "trial": "performance"
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jarvis.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jarvis_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "How to get your own Jarvis for free",
+    "note": "[3D] JARVIS (Blender split screen: animated orb above, clay Sam + Claude below): OpenJarvis, free local assistant. Keyword JARVIS (dm/JARVIS.md). videos/jarvis/",
+    "caption": "Comment JARVIS and I'll send you the link and every step. Follow so the DM lands.\n\nYou can run your own Jarvis at home, and it costs nothing.\n\nIt's called OpenJarvis. It's free, it's open source, it came out of Stanford, and it runs on your own computer instead of someone else's.\n\nHow to get it:\n1. On Windows, install Microsoft's free C++ Build Tools first\n2. Copy the install line from the OpenJarvis GitHub page\n3. Paste it into Claude Code and say \"check this, then install it\"\n4. Type jarvis\n\nThen connect your email and calendar, and ask for a briefing every morning.\n\nBefore you go full Tony Stark: it struggles on 4 GB of memory, and its \"ask me first\" setting doesn't work yet. Keep it away from anything you can't undo.\n\nWhat would you ask yours to do first?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #jarvis #openjarvis #ai #aitools #aiassistant #opensource #claudetips"
   },
   {
     "at": "2026-12-20T21:00:00Z",
@@ -2483,6 +2484,15 @@
     "caption": "💬 Comment FORMULA and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI spent all day copying 400 rows between two spreadsheets. By hand. One formula does it in a second.\n\r\nI'd been at it since nine. I was doing a lookup with my eyes because I don't know formulas.\r\n\r\nThe fix: describe the job to Claude in plain English, then say:\r\n\r\nWrite the formula and explain each part. This is Excel, not Google Sheets. The IDs are in column A and the prices are in column C.\r\n\r\nYou get one formula to paste into the first row and drag down. 400 rows, about two seconds.\r\n\r\nThe catch: Claude can't see your sheet. Test the formula on three rows where you already know the answer before you trust the rest.\r\n\r\nWhat do you still do by hand at work? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #excel #exceltips #productivity #claudecheats",
     "style": "SITCOM",
     "at": "2026-12-27T18:00:00Z",
+    "trial": "performance"
+  },
+  {
+    "note": "[SITCOM] PING: 'watched the terminal 40 minutes' - ntfy (Apache-2.0) + Stop/Notification hooks ping your phone. Comment PING -> dm/PING.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy_9x16.jpg",
+    "caption": "💬 Comment PING and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI watched the terminal for 40 minutes. Claude had finished in 4.\n\r\nSix teas later, still staring. Walk away, and let Claude ping your phone when it's done.\r\n\r\nThe cheat: get the ntfy app (free, open source) and tell Claude Code:\r\n\r\nAdd a Stop hook that sends 'Claude is done' to my ntfy topic. Ping me when you need an answer too.\r\n\r\nYour phone buzzes when Claude finishes or gets stuck. You never stare at the terminal again.\r\n\r\nThe catch: anyone who guesses your topic name can read your pings. Make it long and random.\r\n\r\nHow long do you stare at the terminal? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #productivity #vibecoding #ai #claudecheats",
+    "style": "SITCOM",
+    "at": "2026-12-29T18:00:00Z",
     "trial": "performance"
   }
 ]
