@@ -2345,7 +2345,11 @@
     "caption": "💬 Comment WORD and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI pasted Claude's report into Word and every heading broke. My boss wanted it by 5.\n\r\nTwo hours fixing it, the tables in one long column, and my boss wanted it by 5. Pasting moves the text, not the styles.\r\n\r\nThe cheat: install Pandoc (free, open source) and tell Claude Code:\r\n\r\nSave the report as report.md, then run pandoc report.md -o report.docx. Use my company template for the styles.\r\n\r\nA real Word file with your fonts, real tables and a contents page, in ten seconds.\r\n\r\nThe catch: fancy layouts like text boxes won't survive. Keep it simple and check the tables.\r\n\r\nHow long do you spend fixing formatting? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #microsoftword #productivity #ai #claudecheats",
     "style": "SITCOM",
     "at": "2026-12-18T18:00:00Z",
-    "trial": "performance"
+    "trial": "performance",
+    "posted": "2026-12-18T18:36:31.836Z",
+    "fb": "2026-12-18T18:36:47.599Z",
+    "yt": "2026-12-18T18:36:52.023Z",
+    "ytId": "-VZhug0RZE4"
   },
   {
     "at": "2026-12-18T21:00:00Z",
