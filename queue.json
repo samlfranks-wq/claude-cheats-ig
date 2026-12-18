@@ -2492,6 +2492,16 @@
     "trial": "performance"
   },
   {
+    "at": "2026-12-28T18:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "I built a job-hunting team of 4 Claudes",
+    "note": "[3D] JOBS TEAM (Blender split screen): four Claude Code subagents job hunting. Keyword HIRED (dm/HIRED.md). videos/jobs/",
+    "caption": "Comment HIRED and I'll send you the prompt. Follow so the DM lands.\n\nI'm job hunting, so I built a team of four Claudes. Each one has one job.\n\n1. Scout finds the jobs every morning\n2. Scorer scores each one against your CV\n3. Tailor rewrites your CV for the top three\n4. Coach writes your interview questions\n\nYou still press apply. Always.\n\nHow to build it:\n1. Tell Claude Code to split the job between four subagents\n2. Name each one and give it one job\n3. Make each one report what it changed\n\nRead every line before you send. Never let it invent experience.\n\nWhat would you hand to your fourth Claude?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #jobsearch #careers #ai #aitools #subagents #productivity"
+  },
+  {
     "note": "[SITCOM] PING: 'watched the terminal 40 minutes' - ntfy (Apache-2.0) + Stop/Notification hooks ping your phone. Comment PING -> dm/PING.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy_9x16.jpg",
