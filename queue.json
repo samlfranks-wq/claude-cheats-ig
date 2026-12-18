@@ -2416,13 +2416,14 @@
     "caption": "Follow for a true AI story every day 👆\n\nA dishwasher started the company behind the AI boom. True story. 🍽️\n\nJensen Huang washed dishes at Denny's as a teenager. Years later he and two friends started Nvidia, in a booth at Denny's.\n\nA chip they were building for Sega didn't work and the money was running out. He told Sega the truth, then asked them to pay anyway. They did.\n\nIn 2012, researchers trained an AI on two of Nvidia's gaming chips and crushed every rival at recognising photos. Nvidia went all in.\n\nIn 2025 it became the first company ever worth $5 trillion.\n\nThe lesson: tell the truth early, and be ready when your moment comes.\n\nWhich part did you not know? 👇\n\nFollow @claude.cheats for a new true AI story and a Claude cheat every day.\n\n#claudeai #ai #nvidia #jensenhuang #aichips #truestory #cartoon #animation"
   },
   {
-    "note": "[SITCOM] REFUND: '5 hours late, paid in sandwich' - airline, route, delay, write my claim; one line: name the rule and say what I'm owed (UK261, up to 520 pounds). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword REFUND -> dm/REFUND.md. End card included. videos/refund/ | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund_9x16.jpg",
-    "caption": "💬 Comment REFUND and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nMy flight landed 5 hours late. The airline gave me a sandwich. I was owed up to £520.\r\n\r\nI said thank you. Turns out on a UK or EU flight, arriving 3+ hours late can mean real money, not a meal deal.\r\n\r\nThe fix: give Claude the airline, the route and the delay, then say:\r\n\r\nWrite my compensation claim for this flight. Name the rule that applies and say exactly what I'm owed.\r\n\r\nOn my route it named UK261 and a claim of up to £520, with the letter written and the rule quoted.\r\n\r\nThe catch: the rules change by country, and things like bad weather can void a claim. Check the rule Claude names before you send anything.\r\n\r\nWhat's your worst flight delay? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #flightdelay #traveltips #moneysaving #claudecheats",
-    "style": "SITCOM",
     "at": "2026-12-22T18:00:00Z",
-    "trial": "performance"
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xmas.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xmas_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "Close your laptop. Claude keeps working.",
+    "note": "[3D] XMAS (Blender split screen): Claude Code on the web + /schedule keeps working with the laptop shut. Keyword AWAY (dm/AWAY.md). videos/xmas/",
+    "caption": "Comment AWAY and I'll send you every step. Follow so the DM lands.\n\nGoing home for Christmas with work still running? Claude Code keeps going in the cloud with your laptop shut.\n\nHow:\n1. Open claude.ai/code and connect your GitHub repo\n2. Describe the job and start it\n3. Close the laptop. It keeps working on Anthropic's servers\n4. Want it daily? Type /schedule and say what and when\n5. Read what it changed before you merge it. Always.\n\nYou need a Pro, Max or Team plan, and /schedule is still a research preview, so limits can change.\n\nWhat would you leave running over Christmas?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #ai #aitools #christmas #coding #productivity #automation"
   },
   {
     "at": "2026-12-22T21:00:00Z",
@@ -2497,6 +2498,15 @@
     "caption": "💬 Comment PING and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI watched the terminal for 40 minutes. Claude had finished in 4.\n\r\nSix teas later, still staring. Walk away, and let Claude ping your phone when it's done.\r\n\r\nThe cheat: get the ntfy app (free, open source) and tell Claude Code:\r\n\r\nAdd a Stop hook that sends 'Claude is done' to my ntfy topic. Ping me when you need an answer too.\r\n\r\nYour phone buzzes when Claude finishes or gets stuck. You never stare at the terminal again.\r\n\r\nThe catch: anyone who guesses your topic name can read your pings. Make it long and random.\r\n\r\nHow long do you stare at the terminal? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #productivity #vibecoding #ai #claudecheats",
     "style": "SITCOM",
     "at": "2026-12-29T18:00:00Z",
+    "trial": "performance"
+  },
+  {
+    "note": "[SITCOM] REFUND: '5 hours late, paid in sandwich' - airline, route, delay, write my claim; one line: name the rule and say what I'm owed (UK261, up to 520 pounds). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword REFUND -> dm/REFUND.md. End card included. videos/refund/ | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund_9x16.jpg",
+    "caption": "💬 Comment REFUND and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nMy flight landed 5 hours late. The airline gave me a sandwich. I was owed up to £520.\r\n\r\nI said thank you. Turns out on a UK or EU flight, arriving 3+ hours late can mean real money, not a meal deal.\r\n\r\nThe fix: give Claude the airline, the route and the delay, then say:\r\n\r\nWrite my compensation claim for this flight. Name the rule that applies and say exactly what I'm owed.\r\n\r\nOn my route it named UK261 and a claim of up to £520, with the letter written and the rule quoted.\r\n\r\nThe catch: the rules change by country, and things like bad weather can void a claim. Check the rule Claude names before you send anything.\r\n\r\nWhat's your worst flight delay? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #flightdelay #traveltips #moneysaving #claudecheats",
+    "style": "SITCOM",
+    "at": "2026-12-31T18:00:00Z",
     "trial": "performance"
   }
 ]
