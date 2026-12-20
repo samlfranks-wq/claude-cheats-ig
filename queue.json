@@ -2437,7 +2437,7 @@
     "caption": "Save this to learn how to write rules for your AI agents. Comment RULES and I'll send you the lines to paste. Follow so the DM lands.\n\nA man ordered 18,000 cups of water at a drive-thru and the AI took the order. Then the system crashed.\n\nIt wasn't being dumb. It was being agreeable. Claude does the same thing unless you write the limits down.\n\nPut a CLAUDE.md file in your project folder and add three lines:\n1. If it's stupid, say so first.\n2. Never say done without running it.\n3. Ask before deleting anything.\n\nWhat's the first rule you'd add?\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #claudeai #aifail #ai #aitools #promptengineering #automation #productivity"
   },
   {
-    "at": "2026-12-22T18:00:00Z",
+    "at": "2026-12-22T12:00:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xmas.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xmas_9x16.jpg",
@@ -2445,6 +2445,16 @@
     "ytTitle": "Close your laptop. Claude keeps working.",
     "note": "[3D] XMAS (Blender split screen): Claude Code on the web + /schedule keeps working with the laptop shut. Keyword AWAY (dm/AWAY.md). videos/xmas/",
     "caption": "Comment AWAY and I'll send you every step. Follow so the DM lands.\n\nGoing home for Christmas with work still running? Claude Code keeps going in the cloud with your laptop shut.\n\nHow:\n1. Open claude.ai/code and connect your GitHub repo\n2. Describe the job and start it\n3. Close the laptop. It keeps working on Anthropic's servers\n4. Want it daily? Type /schedule and say what and when\n5. Read what it changed before you merge it. Always.\n\nYou need a Pro, Max or Team plan, and /schedule is still a research preview, so limits can change.\n\nWhat would you leave running over Christmas?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #ai #aitools #christmas #coding #productivity #automation"
+  },
+  {
+    "at": "2026-12-22T18:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "Try not to say great idea for 20 seconds",
+    "note": "[3D] DARE (Blender split screen): dare on frame 0, Claude fails at 00:06, one CLAUDE.md rule fixes the yes-man habit. Keyword RULES (dm/RULES.md). lever: challenge/dare on frame 0 + do-this-now. lip-sync v2, captions above IG UI. videos/dare/",
+    "caption": "Try not to say \"great idea\" for 20 seconds. Claude lasted 14.\n\nAI agrees with you by default. Bad idea, good idea, it says yes. Then you ship it.\n\nFix it with one line in your CLAUDE.md file:\nIf it's stupid, say so first.\n\nSave this, paste the line in now. Comment RULES and I'll send you two more.\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #claudeai #aitools #ai #promptengineering #productivity #automation #aifail"
   },
   {
     "at": "2026-12-22T21:00:00Z",
@@ -2462,8 +2472,18 @@
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/notes_9x16.jpg",
     "caption": "💬 Comment NOTES and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nExam tomorrow. 9 hours of lectures I never watched. Claude read all of them in 1 minute.\n\r\nDouble speed, fell asleep twice. Don't watch them: your lectures have subtitles, and Claude reads nine hours of them in a minute.\r\n\r\nThe cheat: install yt-dlp (free, open source) and tell Claude Code:\r\n\r\nGet only the subtitles for my 6 lectures. Write notes and 20 practice questions. List every time he says it's on the exam.\r\n\r\nNotes with timestamps, practice questions, and every exam hint, from nine hours of lectures.\r\n\r\nThe catch: auto subtitles get names and formulas wrong. Check them against the slides.\r\n\r\nHow many lectures are you behind on? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #studytips #university #revision #ai #claudecheats",
     "style": "SITCOM",
-    "at": "2026-12-23T18:00:00Z",
+    "at": "2026-12-23T12:00:00Z",
     "trial": "performance"
+  },
+  {
+    "at": "2026-12-23T18:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_swarm.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_swarm_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "I prompted Claude like xQc",
+    "note": "[3D] SWARM (Blender split screen): xQc reenactment (not real footage), swarm subagents + slang in CLAUDE.md. Keyword SWARM (dm/SWARM.md). lever: named creator + trend. lip-sync v2. videos/swarm/",
+    "caption": "xQc builds games by telling his AI to \"swarm it\". So I tried it. (Reenactment, not real footage.)\n\nTwo things he got right:\n1. Swarming: Claude can split a big job across parallel subagents.\n2. Slang works: he made up \"mega cook\" and the AI learned it.\n\nThe catch: slang only lasts one chat. Put it in your CLAUDE.md and it sticks every session.\n\nComment SWARM and I'll send you the exact lines to paste.\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #xqc #vibecoding #aiagents #ai #aitools #promptengineering #gamedev"
   },
   {
     "at": "2026-12-23T21:00:00Z",
@@ -2481,8 +2501,18 @@
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/taxbox_9x16.jpg",
     "caption": "💬 Comment TAX and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nTax return due. 400 receipts in a shoebox. Claude sorted the lot.\n\r\n400 of them. Sorting by hand takes days, and every expense you miss costs you money.\r\n\r\nThe cheat: download your bank statement and ask Claude:\r\n\r\nSort every payment into self-assessment expense categories, total each one, and flag anything that might not count.\r\n\r\nOne sheet, every category totalled, ready for your tax return.\r\n\r\nThe catch: Claude isn't an accountant. Check what counts on gov.uk before you claim.\r\n\r\nWhen do you start your tax return? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #selfassessment #taxreturn #selfemployed #ai #claudecheats",
     "style": "SITCOM",
-    "at": "2026-12-24T18:00:00Z",
+    "at": "2026-12-24T12:00:00Z",
     "trial": "performance"
+  },
+  {
+    "at": "2026-12-24T18:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_fired.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_fired_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "I told my AI it was fired, like xQc",
+    "note": "[3D] FIRED (Blender split screen): xQc rage-prompt reenactment (not real footage), yelling fails, 3-line spec works. Keyword SPEC (dm/SPEC.md). lever: named creator + conflict. lip-sync v2. videos/fired/",
+    "caption": "xQc told his AI it was about to get fired. So I tried it. (Reenactment, not real footage.)\n\nThe yelling didn't fix anything. The detail did.\n\nGive Claude three lines:\nWhat's wrong.\nWhat good looks like.\nHow to check it.\n\nComment SPEC and I'll send you the template.\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #xqc #vibecoding #ai #aitools #promptengineering #aiagents #gamedev"
   },
   {
     "at": "2026-12-24T21:00:00Z",
