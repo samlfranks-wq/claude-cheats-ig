@@ -2415,7 +2415,11 @@
     "ytTitle": "Why your Claude limit runs out (it's not your prompts)",
     "note": "[ONE-SHOT EXPLAINER TEST] LIMIT: 'Why your Claude limit runs out' - one Fraser VO take, one continuous 3D camera move, an event on every key word, word-by-word caption (one-shot-explainer skill; reference @koen_salo DfIPGM4gDhT). Cover on frame 0, follow end card, follow CTA (no keyword). TRIAL, queued per Sam 8 Dec ('queue both across all platforms'). videos/oneshot_limit/",
     "caption": "Follow for more Claude cheats 👆\n\nYour Claude limit isn't dying because your prompts are long. It's dying because your chat is.\n\nClaude keeps no memory between messages. Every time you hit send, it reads the whole conversation again, from the top. Message one costs a little. By message thirty it's re-reading all twenty-nine before it.\n\nThe fix:\n1. New task, new chat.\n2. Ask for a summary of the old chat.\n3. Paste it into the new one and carry on.\n\nSave this for the next time you hit the wall.\n\nFollow @claude.cheats for a new Claude cheat every day.\n\n#claudeai #claude #anthropic #aitips #aitools #chatgpt #productivity #promptengineering",
-    "trial": "performance"
+    "trial": "performance",
+    "posted": "2026-12-21T12:35:37.606Z",
+    "fb": "2026-12-21T12:35:51.352Z",
+    "yt": "2026-12-21T12:35:55.456Z",
+    "ytId": "9xGrMa9zoLM"
   },
   {
     "note": "[SITCOM] MAPLINE: 'six hours in the editor for eight seconds of map' - ask for the code, not the video: one sentence to the map-video skill; real Iraq footage + view counter in the result screen. MADEUP-shape episode. Keyword MAP -> dm/MAP.md. End card included. videos/mapline/",
