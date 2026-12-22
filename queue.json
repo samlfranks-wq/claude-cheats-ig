@@ -2461,22 +2461,22 @@
   {
     "at": "2026-12-22T18:00:00Z",
     "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split_9x16.jpg",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_reset.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_reset_9x16.jpg",
     "trial": "performance",
-    "ytTitle": "Try not to say great idea for 20 seconds",
-    "note": "[3D] DARE (Blender split screen): dare on frame 0, Claude fails at 00:06, one CLAUDE.md rule fixes the yes-man habit. Keyword RULES (dm/RULES.md). lever: challenge/dare on frame 0 + do-this-now. lip-sync v2, captions above IG UI. videos/dare/",
-    "caption": "Try not to say \"great idea\" for 20 seconds. Claude lasted 14.\n\nAI agrees with you by default. Bad idea, good idea, it says yes. Then you ship it.\n\nFix it with one line in your CLAUDE.md file:\nIf it's stupid, say so first.\n\nSave this, paste the line in now. Comment RULES and I'll send you two more.\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #claudeai #aitools #ai #promptengineering #productivity #automation #aifail"
+    "ytTitle": "Claude gave you a free limit reset (ends 24 Dec)",
+    "caption": "Claude gave paid plans one free usage reset. If you don't use it, it's gone.\n\nWhat it does: clears your 5-hour limit AND your weekly limit, once.\n\nHow to use it:\n1. Use up your limit first. Don't waste it on a fresh week.\n2. Open Settings, then Usage.\n3. Press reset.\n\nDeadline: 24 December, 11:59pm Pacific. That's 7:59am on Christmas Day in the UK.\n\nWho gets it: paid plans that started before 21 December. Those plans also get up to double usage until 3 January, automatically.\n\nOn the free plan? No reset, but your default model is now Sonnet 5.6.\n\nComment RESET and I'll send you the checklist. Follow so the DM lands.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #ai #aitools #ainews #productivity #anthropic #aiupdates",
+    "note": "[3D] RESET (Blender split screen): one free limit reset for paid plans, expires 24 Dec 11:59pm PT; free plan gets Sonnet 5.6; 2x usage to 3 Jan. Source support.claude.com 19096155. MUST post before 24 Dec. Keyword RESET (dm/RESET.md). lever: loss + deadline. house cover, captions above IG UI. videos/reset/"
   },
   {
     "at": "2026-12-22T21:00:00Z",
     "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_case.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_case_9x16.jpg",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_made.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_made_9x16.jpg",
     "trial": "performance",
-    "ytTitle": "I asked Claude to investigate me",
-    "caption": "I asked Claude to investigate me like a private detective. It only used our chats. I feel personally attacked.\n\nTry it. Paste this into Claude:\n\"Act as a private investigator. Using only what you know about me from our chats, write my case file: who I am, my habits, what I keep avoiding, and one thing I don't realise about myself.\"\n\nThen ask: \"What should I fix first?\" It turns the roast into a plan.\n\nIt works best with memory on. Check what Claude remembers in Settings.\n\nComment CASE and I'll send you the follow-up prompts. Follow so the DM lands.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudetips #ai #aitools #chatgpt #promptengineering #productivity #aiprompts #selfimprovement",
-    "note": "[3D] CASE (Blender split screen): Claude version of the 730k 'private investigator' ChatGPT prompt trend (17 Dec). Case-file board, CASE CLOSED stamp, fix-first follow-up, memory in Settings. Keyword CASE (dm/CASE.md). lever: personal curiosity + roast, prompt you can run now. lip-sync v2, captions above IG UI. videos/case/"
+    "ytTitle": "Claude 5.6 animated this video about itself",
+    "caption": "Claude Opus 5.6 animated this video. Every object in the top half is code it wrote.\n\nAnthropic also tested it on an online jigsaw, using only a mouse. Opus 5.6 finished 5 out of 5. Opus 5.5 finished none.\n\nWhat you can do with it: 3D Builds. Paste this into Claude:\n\"Use 3D Builds to design a headphone hook that clips onto a 25 mm desk. I'll print it in PLA.\"\n\nIt builds the model and you download the file for your 3D printer.\n\nGood to know: it's in beta on Pro, Max and Ultra, and it uses more of your limit than a normal chat.\n\nComment PRINT and I'll send you the prompts. Follow so the DM lands.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudetips #ai #aitools #3dprinting #blender #3dmodeling #anthropic #aiupdates",
+    "note": "[3D] MADE (Blender split screen): Opus 5.6 coded its own reel; jigsaw 5/5 vs 0/5 (anthropic.com/news/claude-opus-5-6); 3D Builds headphone hook. Keyword PRINT (dm/PRINT.md). lever: proof / meta reveal. house cover, captions above IG UI. videos/made/"
   },
   {
     "note": "[SITCOM] NOTES: 'exam tomorrow, 9 hours of lectures' - yt-dlp subtitles only -> notes + questions + exam hints. Comment NOTES -> dm/NOTES.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
@@ -2584,6 +2584,16 @@
     "trial": "performance"
   },
   {
+    "at": "2026-12-27T21:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "Try not to say great idea for 20 seconds",
+    "note": "[3D] DARE (Blender split screen): dare on frame 0, Claude fails at 00:06, one CLAUDE.md rule fixes the yes-man habit. Keyword RULES (dm/RULES.md). lever: challenge/dare on frame 0 + do-this-now. lip-sync v2, captions above IG UI. videos/dare/",
+    "caption": "Try not to say \"great idea\" for 20 seconds. Claude lasted 14.\n\nAI agrees with you by default. Bad idea, good idea, it says yes. Then you ship it.\n\nFix it with one line in your CLAUDE.md file:\nIf it's stupid, say so first.\n\nSave this, paste the line in now. Comment RULES and I'll send you two more.\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #claudeai #aitools #ai #promptengineering #productivity #automation #aifail"
+  },
+  {
     "at": "2026-12-28T18:00:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam.mp4",
@@ -2592,6 +2602,16 @@
     "ytTitle": "I built a job-hunting team of 4 Claudes",
     "note": "[3D] JOBS TEAM (Blender split screen): four Claude Code subagents job hunting. Keyword HIRED (dm/HIRED.md). videos/jobs/",
     "caption": "Comment HIRED and I'll send you the prompt. Follow so the DM lands.\n\nI'm job hunting, so I built a team of four Claudes. Each one has one job.\n\n1. Scout finds the jobs every morning\n2. Scorer scores each one against your CV\n3. Tailor rewrites your CV for the top three\n4. Coach writes your interview questions\n\nYou still press apply. Always.\n\nHow to build it:\n1. Tell Claude Code to split the job between four subagents\n2. Name each one and give it one job\n3. Make each one report what it changed\n\nRead every line before you send. Never let it invent experience.\n\nWhat would you hand to your fourth Claude?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #jobsearch #careers #ai #aitools #subagents #productivity"
+  },
+  {
+    "at": "2026-12-28T21:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_case.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_case_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "I asked Claude to investigate me",
+    "caption": "I asked Claude to investigate me like a private detective. It only used our chats. I feel personally attacked.\n\nTry it. Paste this into Claude:\n\"Act as a private investigator. Using only what you know about me from our chats, write my case file: who I am, my habits, what I keep avoiding, and one thing I don't realise about myself.\"\n\nThen ask: \"What should I fix first?\" It turns the roast into a plan.\n\nIt works best with memory on. Check what Claude remembers in Settings.\n\nComment CASE and I'll send you the follow-up prompts. Follow so the DM lands.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudetips #ai #aitools #chatgpt #promptengineering #productivity #aiprompts #selfimprovement",
+    "note": "[3D] CASE (Blender split screen): Claude version of the 730k 'private investigator' ChatGPT prompt trend (17 Dec). Case-file board, CASE CLOSED stamp, fix-first follow-up, memory in Settings. Keyword CASE (dm/CASE.md). lever: personal curiosity + roast, prompt you can run now. lip-sync v2, captions above IG UI. videos/case/"
   },
   {
     "note": "[SITCOM] PING: 'watched the terminal 40 minutes' - ntfy (Apache-2.0) + Stop/Notification hooks ping your phone. Comment PING -> dm/PING.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
