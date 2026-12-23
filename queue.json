@@ -2643,6 +2643,16 @@
     "trial": "performance"
   },
   {
+    "at": "2026-12-29T21:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_owed.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_owed_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "You could be owed £520. Check your inbox.",
+    "caption": "You could be owed £520, and the proof is sitting in your inbox. Save this, then send it to whoever was on that flight.\n\nConnect Gmail to Claude (Settings > Connectors, works on the free plan) and paste:\n\n\"Search my Gmail for money I could be owed: delayed or cancelled flights, refunds promised but never paid, gift cards I haven't used, free trials now charging me. For each one, show me the email, the amount, and how to claim or cancel it. Don't send anything.\"\n\nWhat a late flight can be worth, per person (UK rules):\n✈️ Under 1,500 km: £220\n✈️ 1,500 to 3,500 km: £350\n✈️ Over 3,500 km, 4+ hours late: £520 (£260 if 3 to 4 hours)\n\nIt counts if you landed 3+ hours late and it was the airline's fault, like a technical problem. Bad weather doesn't count. It covers flights leaving the UK or EU on any airline, and flights into the UK on a UK or EU airline. EU rules pay in euros.\n\nYou claim from the airline directly, and it's free. Always check what Claude finds before you claim.\n\nComment OWED and I'll send you the prompt ready to paste. Follow so the DM lands.\n\nEmails shown are examples. Source: Citizens Advice, MoneySavingExpert.\n\n#claude #ai #moneysaving",
+    "note": "[3D] OWED (Blender vault wall): one Claude prompt searches Gmail for money you're owed. UK261 amounts from Citizens Advice. Keyword OWED (dm/OWED.md). Keep apart from REFUND 31 Dec. lever: money + share with whoever flew. house cover, captions above IG UI. videos/owed/"
+  },
+  {
     "note": "[SITCOM] REFUND: '5 hours late, paid in sandwich' - airline, route, delay, write my claim; one line: name the rule and say what I'm owed (UK261, up to 520 pounds). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword REFUND -> dm/REFUND.md. End card included. videos/refund/ | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/refund_9x16.jpg",
