@@ -2602,13 +2602,13 @@
   },
   {
     "at": "2026-12-26T21:00:00Z",
-    "style": "CARTOON",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_jensen.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_jensen_9x16.jpg",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_words.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_words_9x16.jpg",
     "trial": "performance",
-    "ytTitle": "A dishwasher started the company behind the AI boom",
-    "note": "[CARTOON FORMAT TEST] JENSEN: 'A dishwasher built the AI boom' - Jensen Huang / Nvidia true story as a code-drawn cartoon. Fraser VO, cover on frame 0, follow end card, follow CTA (no keyword). TRIAL, queued per Sam 10 Dec. videos/toon_jensen/",
-    "caption": "Follow for a true AI story every day 👆\n\nA dishwasher started the company behind the AI boom. True story. 🍽️\n\nJensen Huang washed dishes at Denny's as a teenager. Years later he and two friends started Nvidia, in a booth at Denny's.\n\nA chip they were building for Sega didn't work and the money was running out. He told Sega the truth, then asked them to pay anyway. They did.\n\nIn 2012, researchers trained an AI on two of Nvidia's gaming chips and crushed every rival at recognising photos. Nvidia went all in.\n\nIn 2025 it became the first company ever worth $5 trillion.\n\nThe lesson: tell the truth early, and be ready when your moment comes.\n\nWhich part did you not know? 👇\n\nFollow @claude.cheats for a new true AI story and a Claude cheat every day.\n\n#claudeai #ai #nvidia #jensenhuang #aichips #truestory #cartoon #animation"
+    "ytTitle": "xQc said it, Claude built it in Blender",
+    "caption": "xQc read 13 game dev terms into his AI on stream. So I had Claude build a robot in Blender, one step for every term.\n\nSave this for the next time you prompt a game or a 3D scene:\n\n1. Screen space reflections: the floor mirrors your scene\n2. Shadow maps: light casts a shadow\n3. Virtual shadow maps: the same shadow, razor sharp\n4. Skeletal animation: hidden bones move the body\n5. Control rig: handles to grab and pose it\n6. Full body IK: pull one hand, the rest follows\n7. Particle system: sparks, dust, embers\n8. GPU particles: the same, but thousands\n9. Soft particles: smoke with no hard edges\n10. Fracture: it breaks into real pieces\n11. Soft body: it squashes like jelly\n12. Bindless rendering: every texture ready at once\n13. Memory streaming: the world loads as you need it\n\nWhich one should Claude build next?\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #blender #xqc #gamedev #ai",
+    "note": "[3D] WORDS (split screen): xQc's REAL stream clip below (bleeped, labelled fan-made parody), robot built in Blender term by term above. Follow CTA, no keyword. TRIAL, queued per Sam 25 Dec; toon_jensen moved to 31 Dec 21:00Z for it. videos/words/"
   },
   {
     "note": "[SITCOM] FORMULA: '400 rows copied by hand' - describe the job in plain English, ask for the formula explained; one line: Excel or Sheets and name the columns (XLOOKUP). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword FORMULA -> dm/FORMULA.md. End card included. videos/formula/",
@@ -2696,5 +2696,15 @@
     "style": "SITCOM",
     "at": "2026-12-31T18:00:00Z",
     "trial": "performance"
+  },
+  {
+    "at": "2026-12-31T21:00:00Z",
+    "style": "CARTOON",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_jensen.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_jensen_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "A dishwasher started the company behind the AI boom",
+    "note": "[CARTOON FORMAT TEST] JENSEN: 'A dishwasher built the AI boom' - Jensen Huang / Nvidia true story as a code-drawn cartoon. Fraser VO, cover on frame 0, follow end card, follow CTA (no keyword). TRIAL, queued per Sam 10 Dec. videos/toon_jensen/",
+    "caption": "Follow for a true AI story every day 👆\n\nA dishwasher started the company behind the AI boom. True story. 🍽️\n\nJensen Huang washed dishes at Denny's as a teenager. Years later he and two friends started Nvidia, in a booth at Denny's.\n\nA chip they were building for Sega didn't work and the money was running out. He told Sega the truth, then asked them to pay anyway. They did.\n\nIn 2012, researchers trained an AI on two of Nvidia's gaming chips and crushed every rival at recognising photos. Nvidia went all in.\n\nIn 2025 it became the first company ever worth $5 trillion.\n\nThe lesson: tell the truth early, and be ready when your moment comes.\n\nWhich part did you not know? 👇\n\nFollow @claude.cheats for a new true AI story and a Claude cheat every day.\n\n#claudeai #ai #nvidia #jensenhuang #aichips #truestory #cartoon #animation"
   }
 ]
