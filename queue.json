@@ -2714,5 +2714,14 @@
     "ytTitle": "A dishwasher started the company behind the AI boom",
     "note": "[CARTOON FORMAT TEST] JENSEN: 'A dishwasher built the AI boom' - Jensen Huang / Nvidia true story as a code-drawn cartoon. Fraser VO, cover on frame 0, follow end card, follow CTA (no keyword). TRIAL, queued per Sam 10 Dec. videos/toon_jensen/",
     "caption": "Follow for a true AI story every day 👆\n\nA dishwasher started the company behind the AI boom. True story. 🍽️\n\nJensen Huang washed dishes at Denny's as a teenager. Years later he and two friends started Nvidia, in a booth at Denny's.\n\nA chip they were building for Sega didn't work and the money was running out. He told Sega the truth, then asked them to pay anyway. They did.\n\nIn 2012, researchers trained an AI on two of Nvidia's gaming chips and crushed every rival at recognising photos. Nvidia went all in.\n\nIn 2025 it became the first company ever worth $5 trillion.\n\nThe lesson: tell the truth early, and be ready when your moment comes.\n\nWhich part did you not know? 👇\n\nFollow @claude.cheats for a new true AI story and a Claude cheat every day.\n\n#claudeai #ai #nvidia #jensenhuang #aichips #truestory #cartoon #animation"
+  },
+  {
+    "at": "2027-01-01T18:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_cab.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_cab_9x16.jpg",
+    "ytTitle": "Claude made both of these games. The difference is 6 phrases",
+    "caption": "\"Make it look realistic\" gives Claude nothing to work with. These six phrases do 👇\n\n1. Instanced meshes: thousands of copies, so the street fills up\n2. PBR textures: brick looks like brick, metal looks like metal\n3. Planar reflections: the wet road turns into a mirror\n4. Emissive bloom: signs and windows light up\n5. Volumetric light: you can see the beams in the rain\n6. Colour grading: it looks like a film\n\nSame cab, same street, all three.js running in a browser. Add them one at a time so you can see what each one does.\n\nSave this for your next build, and send it to someone making a game with Claude.\n\nComment CAB and I'll send you all six as prompts, ready to paste.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #threejs #gamedev #vibecoding #indiedev #aitools",
+    "note": "[3D] CAB: one three.js driving game wiped from toy to film look by six technical phrases. Keyword CAB (dm/CAB.md). Queued per Sam 26 Dec. videos/cab/"
   }
 ]
