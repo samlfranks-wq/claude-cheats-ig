@@ -2638,12 +2638,12 @@
   {
     "at": "2026-12-27T21:00:00Z",
     "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split_9x16.jpg",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_fish.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_fish_9x16.jpg",
     "trial": "performance",
-    "ytTitle": "Try not to say great idea for 20 seconds",
-    "note": "[3D] DARE (Blender split screen): dare on frame 0, Claude fails at 00:06, one CLAUDE.md rule fixes the yes-man habit. Keyword RULES (dm/RULES.md). lever: challenge/dare on frame 0 + do-this-now. lip-sync v2, captions above IG UI. videos/dare/",
-    "caption": "Try not to say \"great idea\" for 20 seconds. Claude lasted 14.\n\nAI agrees with you by default. Bad idea, good idea, it says yes. Then you ship it.\n\nFix it with one line in your CLAUDE.md file:\nIf it's stupid, say so first.\n\nSave this, paste the line in now. Comment RULES and I'll send you two more.\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #claudeai #aitools #ai #promptengineering #productivity #automation #aifail"
+    "ytTitle": "8 things to put in every AI game prompt",
+    "caption": "xQc told his AI to \"fix the fish\", then spent the next minute saying what that means. So I had Claude build every note in Blender.\n\nSave these 8 things for your next AI game prompt:\n\n1. A price: feeding the fish costs money\n2. A mood: they're not always hungry\n3. A mechanic: pellets sink slowly, so you line them up\n4. A way to fail: if it hits the ground, it disappears\n5. An art style: stylized realism (he tried clay first)\n6. Sound: \"I want the fish to go gulp\"\n7. Physics: make the water watery\n8. Scale: swarm it\n\n\"Fix the fish\" on its own tells AI nothing. The 8 notes after it are the prompt.\n\nWhich one do you always forget?\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #blender #xqc #gamedev #ai",
+    "note": "[3D] xQc real clip, split screen (fish): his REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_fish/"
   },
   {
     "at": "2026-12-28T18:00:00Z",
@@ -2658,12 +2658,12 @@
   {
     "at": "2026-12-28T21:00:00Z",
     "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_case.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_case_9x16.jpg",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_rac.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_rac_9x16.jpg",
     "trial": "performance",
-    "ytTitle": "I asked Claude to investigate me",
-    "caption": "I asked Claude to investigate me like a private detective. It only used our chats. I feel personally attacked.\n\nTry it. Paste this into Claude:\n\"Act as a private investigator. Using only what you know about me from our chats, write my case file: who I am, my habits, what I keep avoiding, and one thing I don't realise about myself.\"\n\nThen ask: \"What should I fix first?\" It turns the roast into a plan.\n\nIt works best with memory on. Check what Claude remembers in Settings.\n\nComment CASE and I'll send you the follow-up prompts. Follow so the DM lands.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudetips #ai #aitools #chatgpt #promptengineering #productivity #aiprompts #selfimprovement",
-    "note": "[3D] CASE (Blender split screen): Claude version of the 730k 'private investigator' ChatGPT prompt trend (17 Dec). Case-file board, CASE CLOSED stamp, fix-first follow-up, memory in Settings. Keyword CASE (dm/CASE.md). lever: personal curiosity + roast, prompt you can run now. lip-sync v2, captions above IG UI. videos/case/"
+    "ytTitle": "xQc's one rule before AI builds anything",
+    "caption": "xQc gave his AI one rule before it built anything: only three waves. So I had Claude build his raccoon game scene in Blender.\n\nSave this for the next time you ask AI to build something:\n\n1. Say how small it is first: \"the game is going to be simple\"\n2. Name the type: tower defence\n3. List exactly what goes in: cockroaches, rats, raccoons\n4. Set a hard limit: \"only three waves\"\n5. Then ask for helpers: sub-agents are extra AIs that split up the work\n6. Make up a word for full power. His is \"zerg it\", and it means ten times the helpers\n\nSmall plan first, then full power. Without the limit, AI keeps adding things you never asked for.\n\nWhat would your third wave be?\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #blender #xqc #gamedev #ai",
+    "note": "[3D] xQc real clip, split screen (rac): his REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_rac/"
   },
   {
     "note": "[SITCOM] PING: 'watched the terminal 40 minutes' - ntfy (Apache-2.0) + Stop/Notification hooks ping your phone. Comment PING -> dm/PING.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
@@ -2677,12 +2677,12 @@
   {
     "at": "2026-12-29T21:00:00Z",
     "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_owed.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_owed_9x16.jpg",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_snow.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_snow_9x16.jpg",
     "trial": "performance",
-    "ytTitle": "You could be owed £520. Check your inbox.",
-    "caption": "You could be owed £520, and the proof is sitting in your inbox. Save this, then send it to whoever was on that flight.\n\nConnect Gmail to Claude (Settings > Connectors, works on the free plan) and paste:\n\n\"Search my Gmail for money I could be owed: delayed or cancelled flights, refunds promised but never paid, gift cards I haven't used, free trials now charging me. For each one, show me the email, the amount, and how to claim or cancel it. Don't send anything.\"\n\nWhat a late flight can be worth, per person (UK rules):\n✈️ Under 1,500 km: £220\n✈️ 1,500 to 3,500 km: £350\n✈️ Over 3,500 km, 4+ hours late: £520 (£260 if 3 to 4 hours)\n\nIt counts if you landed 3+ hours late and it was the airline's fault, like a technical problem. Bad weather doesn't count. It covers flights leaving the UK or EU on any airline, and flights into the UK on a UK or EU airline. EU rules pay in euros.\n\nYou claim from the airline directly, and it's free. Always check what Claude finds before you claim.\n\nComment OWED and I'll send you the prompt ready to paste. Follow so the DM lands.\n\nEmails shown are examples. Source: Citizens Advice, MoneySavingExpert.\n\n#claude #ai #moneysaving",
-    "note": "[3D] OWED (Blender vault wall): one Claude prompt searches Gmail for money you're owed. UK261 amounts from Citizens Advice. Keyword OWED (dm/OWED.md). Keep apart from REFUND 31 Dec. lever: money + share with whoever flew. house cover, captions above IG UI. videos/owed/"
+    "ytTitle": "The one line that makes AI build way more",
+    "caption": "xQc didn't list every snowboard trick. He told his AI to go and find them all, then build them all. So I had Claude build the run in Blender.\n\nSave this one, it works for anything with a long list:\n\n\"Go to the internet and find out all the possible moves that you can do on a snowboard, and code them all to the game.\"\n\nTwo steps:\n1. Make the AI research the full list first\n2. Tell it to build every single one\n\nYou don't need to know the names. He gave a few (backflip, frontflip, cork, rodeo, McTwist) and left the rest to the AI.\n\nSwap snowboard tricks for chess openings, yoga poses or pasta shapes.\n\nWhat list would you give it?\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #blender #xqc #snowboarding #ai",
+    "note": "[3D] xQc real clip, split screen (snow): his REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_snow/"
   },
   {
     "at": "2026-12-30T18:00:00Z",
@@ -2732,5 +2732,35 @@
     "caption": "\"Make it look realistic\" gives Claude nothing to work with. These six phrases do 👇\n\n1. Instanced meshes: thousands of copies, so the street fills up\n2. PBR textures: brick looks like brick, metal looks like metal\n3. Planar reflections: the wet road turns into a mirror\n4. Emissive bloom: signs and windows light up\n5. Volumetric light: you can see the beams in the rain\n6. Colour grading: it looks like a film\n\nSame cab, same street, all three.js running in a browser. Add them one at a time so you can see what each one does.\n\nSave this for your next build, and send it to someone making a game with Claude.\n\nComment CAB and I'll send you all six as prompts, ready to paste.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #threejs #gamedev #vibecoding #indiedev #aitools",
     "note": "[3D] CAB: one three.js driving game wiped from toy to film look by six technical phrases. Keyword CAB (dm/CAB.md). Queued per Sam 26 Dec. videos/cab/",
     "trial": "performance"
+  },
+  {
+    "at": "2027-01-01T21:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "Try not to say great idea for 20 seconds",
+    "note": "[3D] DARE (Blender split screen): dare on frame 0, Claude fails at 00:06, one CLAUDE.md rule fixes the yes-man habit. Keyword RULES (dm/RULES.md). lever: challenge/dare on frame 0 + do-this-now. lip-sync v2, captions above IG UI. videos/dare/",
+    "caption": "Try not to say \"great idea\" for 20 seconds. Claude lasted 14.\n\nAI agrees with you by default. Bad idea, good idea, it says yes. Then you ship it.\n\nFix it with one line in your CLAUDE.md file:\nIf it's stupid, say so first.\n\nSave this, paste the line in now. Comment RULES and I'll send you two more.\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #claudeai #aitools #ai #promptengineering #productivity #automation #aifail"
+  },
+  {
+    "at": "2027-01-02T18:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_case.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_case_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "I asked Claude to investigate me",
+    "caption": "I asked Claude to investigate me like a private detective. It only used our chats. I feel personally attacked.\n\nTry it. Paste this into Claude:\n\"Act as a private investigator. Using only what you know about me from our chats, write my case file: who I am, my habits, what I keep avoiding, and one thing I don't realise about myself.\"\n\nThen ask: \"What should I fix first?\" It turns the roast into a plan.\n\nIt works best with memory on. Check what Claude remembers in Settings.\n\nComment CASE and I'll send you the follow-up prompts. Follow so the DM lands.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudetips #ai #aitools #chatgpt #promptengineering #productivity #aiprompts #selfimprovement",
+    "note": "[3D] CASE (Blender split screen): Claude version of the 730k 'private investigator' ChatGPT prompt trend (17 Dec). Case-file board, CASE CLOSED stamp, fix-first follow-up, memory in Settings. Keyword CASE (dm/CASE.md). lever: personal curiosity + roast, prompt you can run now. lip-sync v2, captions above IG UI. videos/case/"
+  },
+  {
+    "at": "2027-01-02T21:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_owed.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_owed_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "You could be owed £520. Check your inbox.",
+    "caption": "You could be owed £520, and the proof is sitting in your inbox. Save this, then send it to whoever was on that flight.\n\nConnect Gmail to Claude (Settings > Connectors, works on the free plan) and paste:\n\n\"Search my Gmail for money I could be owed: delayed or cancelled flights, refunds promised but never paid, gift cards I haven't used, free trials now charging me. For each one, show me the email, the amount, and how to claim or cancel it. Don't send anything.\"\n\nWhat a late flight can be worth, per person (UK rules):\n✈️ Under 1,500 km: £220\n✈️ 1,500 to 3,500 km: £350\n✈️ Over 3,500 km, 4+ hours late: £520 (£260 if 3 to 4 hours)\n\nIt counts if you landed 3+ hours late and it was the airline's fault, like a technical problem. Bad weather doesn't count. It covers flights leaving the UK or EU on any airline, and flights into the UK on a UK or EU airline. EU rules pay in euros.\n\nYou claim from the airline directly, and it's free. Always check what Claude finds before you claim.\n\nComment OWED and I'll send you the prompt ready to paste. Follow so the DM lands.\n\nEmails shown are examples. Source: Citizens Advice, MoneySavingExpert.\n\n#claude #ai #moneysaving",
+    "note": "[3D] OWED (Blender vault wall): one Claude prompt searches Gmail for money you're owed. UK261 amounts from Citizens Advice. Keyword OWED (dm/OWED.md). Keep apart from REFUND 31 Dec. lever: money + share with whoever flew. house cover, captions above IG UI. videos/owed/"
   }
 ]
