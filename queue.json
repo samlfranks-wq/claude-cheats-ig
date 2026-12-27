@@ -2688,13 +2688,13 @@
   },
   {
     "at": "2026-12-29T21:00:00Z",
-    "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam_9x16.jpg",
+    "style": "CLONE",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_cloneA.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_cloneA_9x16.jpg",
     "trial": "performance",
-    "ytTitle": "I built a job-hunting team of 4 Claudes",
-    "note": "[3D] JOBS TEAM (Blender split screen): four Claude Code subagents job hunting. Keyword HIRED (dm/HIRED.md). videos/jobs/",
-    "caption": "Comment HIRED and I'll send you the prompt. Follow so the DM lands.\n\nI'm job hunting, so I built a team of four Claudes. Each one has one job.\n\n1. Scout finds the jobs every morning\n2. Scorer scores each one against your CV\n3. Tailor rewrites your CV for the top three\n4. Coach writes your interview questions\n\nYou still press apply. Always.\n\nHow to build it:\n1. Tell Claude Code to split the job between four subagents\n2. Name each one and give it one job\n3. Make each one report what it changed\n\nRead every line before you send. Never let it invent experience.\n\nWhat would you hand to your fourth Claude?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #jobsearch #careers #ai #aitools #subagents #productivity"
+    "ytTitle": "This is an AI clone of me. Can you tell?",
+    "caption": "I never said a word of this. It's an AI clone of me, made on my own laptop with free tools 👇\n\n1. Qwen3-TTS copies the voice from a few seconds of speech\n2. MuseTalk 1.5 redraws the mouth on a real clip\n3. GFPGAN sharpens the lips and teeth\n4. Claude Code installed them, ran them and checked the results\n\nYou need an NVIDIA graphics card (mine has 8 GB) and about 20 GB of free space.\n\nIt still slips around the mouth, so that's the place to look if a video feels off. And if someone you know ever asks for money on video, ring them on a number you already have.\n\nSend this to someone who'd fall for it.\n\nComment CLONE and I'll send you the setup prompt. Only clone yourself, and say so when you do.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #aiclone #deepfake #aitools #scamawareness",
+    "note": "[CLONE] AI clone of Sam (green-room clip A, sharpened), labelled AI CLONE on screen. Keyword CLONE (dm/CLONE.md). TRIAL, Sam 27 Dec. videos/cloneA/"
   },
   {
     "at": "2026-12-30T18:00:00Z",
@@ -2772,5 +2772,15 @@
     "ytTitle": "You could be owed £520. Check your inbox.",
     "caption": "You could be owed £520, and the proof is sitting in your inbox. Save this, then send it to whoever was on that flight.\n\nConnect Gmail to Claude (Settings > Connectors, works on the free plan) and paste:\n\n\"Search my Gmail for money I could be owed: delayed or cancelled flights, refunds promised but never paid, gift cards I haven't used, free trials now charging me. For each one, show me the email, the amount, and how to claim or cancel it. Don't send anything.\"\n\nWhat a late flight can be worth, per person (UK rules):\n✈️ Under 1,500 km: £220\n✈️ 1,500 to 3,500 km: £350\n✈️ Over 3,500 km, 4+ hours late: £520 (£260 if 3 to 4 hours)\n\nIt counts if you landed 3+ hours late and it was the airline's fault, like a technical problem. Bad weather doesn't count. It covers flights leaving the UK or EU on any airline, and flights into the UK on a UK or EU airline. EU rules pay in euros.\n\nYou claim from the airline directly, and it's free. Always check what Claude finds before you claim.\n\nComment OWED and I'll send you the prompt ready to paste. Follow so the DM lands.\n\nEmails shown are examples. Source: Citizens Advice, MoneySavingExpert.\n\n#claude #ai #moneysaving",
     "note": "[3D] OWED (Blender vault wall): one Claude prompt searches Gmail for money you're owed. UK261 amounts from Citizens Advice. Keyword OWED (dm/OWED.md). Keep apart from REFUND 31 Dec. lever: money + share with whoever flew. house cover, captions above IG UI. videos/owed/"
+  },
+  {
+    "at": "2027-01-03T18:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "I built a job-hunting team of 4 Claudes",
+    "note": "[3D] JOBS TEAM (Blender split screen): four Claude Code subagents job hunting. Keyword HIRED (dm/HIRED.md). videos/jobs/",
+    "caption": "Comment HIRED and I'll send you the prompt. Follow so the DM lands.\n\nI'm job hunting, so I built a team of four Claudes. Each one has one job.\n\n1. Scout finds the jobs every morning\n2. Scorer scores each one against your CV\n3. Tailor rewrites your CV for the top three\n4. Coach writes your interview questions\n\nYou still press apply. Always.\n\nHow to build it:\n1. Tell Claude Code to split the job between four subagents\n2. Name each one and give it one job\n3. Make each one report what it changed\n\nRead every line before you send. Never let it invent experience.\n\nWhat would you hand to your fourth Claude?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #jobsearch #careers #ai #aitools #subagents #productivity"
   }
 ]
