@@ -2782,5 +2782,15 @@
     "ytTitle": "I built a job-hunting team of 4 Claudes",
     "note": "[3D] JOBS TEAM (Blender split screen): four Claude Code subagents job hunting. Keyword HIRED (dm/HIRED.md). videos/jobs/",
     "caption": "Comment HIRED and I'll send you the prompt. Follow so the DM lands.\n\nI'm job hunting, so I built a team of four Claudes. Each one has one job.\n\n1. Scout finds the jobs every morning\n2. Scorer scores each one against your CV\n3. Tailor rewrites your CV for the top three\n4. Coach writes your interview questions\n\nYou still press apply. Always.\n\nHow to build it:\n1. Tell Claude Code to split the job between four subagents\n2. Name each one and give it one job\n3. Make each one report what it changed\n\nRead every line before you send. Never let it invent experience.\n\nWhat would you hand to your fourth Claude?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #jobsearch #careers #ai #aitools #subagents #productivity"
+  },
+  {
+    "at": "2027-01-03T21:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_asm.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_asm_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "Asmongold reads out a full game prompt. Steal it",
+    "caption": "Someone sent Asmongold a prompt for a full game, and they read it out live. We built the Blender version of what it asks for.\n\nSave this and paste it into Claude (or any AI that writes code):\n\n\"Build and launch a polished browser game where I defend my room from waves of cockroaches. Make it a top-down survival game with WASD movement, mouse aiming, shooting, a dash, upgrades, and a giant cockroach boss. Add punchy sound effects, particles, and screen shake. Use procedural graphics and minimal setup. Prioritize getting a playable version running in a few minutes, then open it so I can play.\"\n\nWhy it's a good prompt: it names a place, an enemy, the camera, the controls, a boss, how a hit should feel, what to keep simple, and a time limit. Swap the room and the roaches for your own idea and keep the rest.\n\nSend it to the friend who keeps saying they'll make a game.\n\nFollow @claude.cheats for more.\n\nClip: Asmongold's stream. Fan-made parody, not affiliated with Asmongold.\n\n#claude #asmongold #gamedev #blender #ai",
+    "note": "[3D] Asmongold real clip, half and half (asm): their REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_asm/"
   }
 ]
