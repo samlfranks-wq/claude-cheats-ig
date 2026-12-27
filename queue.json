@@ -2792,5 +2792,15 @@
     "ytTitle": "Asmongold reads out a full game prompt. Steal it",
     "caption": "Someone sent Asmongold a prompt for a full game, and they read it out live. We built the Blender version of what it asks for.\n\nSave this and paste it into Claude (or any AI that writes code):\n\n\"Build and launch a polished browser game where I defend my room from waves of cockroaches. Make it a top-down survival game with WASD movement, mouse aiming, shooting, a dash, upgrades, and a giant cockroach boss. Add punchy sound effects, particles, and screen shake. Use procedural graphics and minimal setup. Prioritize getting a playable version running in a few minutes, then open it so I can play.\"\n\nWhy it's a good prompt: it names a place, an enemy, the camera, the controls, a boss, how a hit should feel, what to keep simple, and a time limit. Swap the room and the roaches for your own idea and keep the rest.\n\nSend it to the friend who keeps saying they'll make a game.\n\nFollow @claude.cheats for more.\n\nClip: Asmongold's stream. Fan-made parody, not affiliated with Asmongold.\n\n#claude #asmongold #gamedev #blender #ai",
     "note": "[3D] Asmongold real clip, half and half (asm): their REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_asm/"
+  },
+  {
+    "at": "2027-01-04T18:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_pong.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_pong_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "xQc acts out a game in a bodysuit. AI builds it",
+    "caption": "xQc wanted a ping pong game, so they put on a black bodysuit with green dots, picked up a hairbrush and acted out every shot for the AI. We rebuilt it in Blender: the robot copies xQc's real movements, tracked from the clip.\n\nYou can do this with a phone:\n\n1. Film yourself, full body in frame, one room, good light.\n2. Say the name of each move out loud, then do it. \"Backhand.\" Swing. \"Slice.\" Swing.\n3. Say what your prop stands for. \"This hairbrush is my paddle.\"\n4. If you can't describe it, show it.\n5. Give the AI the video and this:\n\n\"Here is a video of me acting out the moves for a game. I name each move, then do it. List every move with its start and end time, then animate the character to match how my body moves in each one. Build a small playable version first and tell me which moves you are unsure about.\"\n\nNot every AI can watch video. If yours can't, send it screenshots of each move in order.\n\nSend it to a friend who'd wear the bodysuit.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #xqc #gamedev #blender #ai",
+    "note": "[3D] xQc ping pong mocap, half and half (pong): xQc's REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_pong/"
   }
 ]
