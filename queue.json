@@ -2808,6 +2808,36 @@
     "caption": "Follow for a true AI story every day 👆\n\nA dishwasher started the company behind the AI boom. True story. 🍽️\n\nJensen Huang washed dishes at Denny's as a teenager. Years later he and two friends started Nvidia, in a booth at Denny's.\n\nA chip they were building for Sega didn't work and the money was running out. He told Sega the truth, then asked them to pay anyway. They did.\n\nIn 2012, researchers trained an AI on two of Nvidia's gaming chips and crushed every rival at recognising photos. Nvidia went all in.\n\nIn 2025 it became the first company ever worth $5 trillion.\n\nThe lesson: tell the truth early, and be ready when your moment comes.\n\nWhich part did you not know? 👇\n\nFollow @claude.cheats for a new true AI story and a Claude cheat every day.\n\n#claudeai #ai #nvidia #jensenhuang #aichips #truestory #cartoon #animation"
   },
   {
+    "at": "2027-01-04T21:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_git.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_git_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "Say this before AI changes your project",
+    "caption": "Git is an undo button for your whole project. A \"commit\" is one save point.\n\nxQc kept telling the AI to save to git before a huge change. It kept typing \"get\". So I had Claude build the pile of GETs in Blender.\n\nDo this every time you ask AI for something big:\n\n1. SAVE\n\"Commit everything as it is now, with the message: working version before the redesign.\"\n\n2. CHANGE\n\"Now make the change. Keep to the files you need.\"\n\n3. CHECK\nOpen it and try it yourself.\n\n4. KEEP OR UNDO\nWorks? \"Commit this.\"\nBroken? \"Show me what would be lost, then take me back to the last commit.\"\n\nNever used git? Ask: \"Set up git in this folder and make the first commit. Explain each step in plain English.\"\n\nTalking instead of typing? Short words get misheard. \"Commit my work\" is much harder to mishear than \"git\".\n\nSave this for your next big change.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #git #xqc #vibecoding #ai",
+    "note": "[3D] xQc real stream clip + Blender parody (git). No keyword. TRIAL, Sam 27 Dec. videos/xqc_git/"
+  },
+  {
+    "at": "2027-01-05T18:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_cue.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_cue_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "The Claude prompt that makes games feel better",
+    "caption": "\"Make it feel better\" gives AI nothing to work with. xQc's prompt to Claude does, because it has 4 parts.\n\nCopy it and fill in the brackets:\n\n\"Remove the [jump meter].\nPeople should still know [how hard they will jump].\nShow it as a visual difference on [the character].\nAt the start it looks like [a small crouch]. At full charge it looks like [a deep crouch with a glow].\"\n\nWhy each part matters:\n1. Remove: Claude knows what has to go\n2. Know: it keeps the information, not the bar\n3. Where: it puts the hint where people are already looking\n4. Start and end: two clear looks, so nothing is left to guess\n\nThe same prompt for a website:\n\"Remove the 'uploading' text. People should still know how far along it is. Show it on the button. At the start it is empty. At the end it is full, with a tick.\"\n\nTest it: hide every label and ask a friend what is happening. If they can tell, it works.\n\nSave this for the next thing you build.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #gamedev #xqc #prompts #ai",
+    "note": "[3D] xQc real stream clip + Blender parody (cue). No keyword. TRIAL, Sam 27 Dec. videos/xqc_cue/"
+  },
+  {
+    "at": "2027-01-05T21:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_acc.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_acc_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "Why your AI runs out of tokens so fast",
+    "caption": "Tokens are the small chunks of text an AI reads and writes. Your usage limit is counted in them.\n\nxQc wanted a 3D room. The AI started tracking token usage instead. So I had Claude build the accountant in Blender.\n\nWhat eats your tokens:\n1. Extra helpers. Each one reads and writes on its own\n2. Long chats. The AI goes back over what was said before\n3. Vague asks. You pay for every wrong version\n\nPaste this before a big job:\n\n\"Use at most 3 helpers. First give me a short plan and tell me which part is the biggest. Wait for my OK. Then build it, without usage reports along the way.\"\n\nThree habits that save more:\n1. Start a new chat for each new job\n2. Point to the exact file, not the whole project\n3. Ask for one small test version before the full thing\n\nSave this for before your next big build.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #aitokens #xqc #aitips #ai",
+    "note": "[3D] xQc real stream clip + Blender parody (acc). No keyword. TRIAL, Sam 27 Dec. videos/xqc_acc/"
+  },
+  {
     "at": "2027-01-08T18:00:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/rally.mp4",
