@@ -2638,6 +2638,16 @@
   {
     "at": "2026-12-27T21:00:00Z",
     "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "Try not to say great idea for 20 seconds",
+    "note": "[3D] DARE (Blender split screen): dare on frame 0, Claude fails at 00:06, one CLAUDE.md rule fixes the yes-man habit. Keyword RULES (dm/RULES.md). lever: challenge/dare on frame 0 + do-this-now. lip-sync v2, captions above IG UI. videos/dare/",
+    "caption": "Try not to say \"great idea\" for 20 seconds. Claude lasted 14.\n\nAI agrees with you by default. Bad idea, good idea, it says yes. Then you ship it.\n\nFix it with one line in your CLAUDE.md file:\nIf it's stupid, say so first.\n\nSave this, paste the line in now. Comment RULES and I'll send you two more.\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #claudeai #aitools #ai #promptengineering #productivity #automation #aifail"
+  },
+  {
+    "at": "2026-12-28T18:00:00Z",
+    "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_fish.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_fish_9x16.jpg",
     "trial": "performance",
@@ -2646,17 +2656,7 @@
     "note": "[3D] xQc real clip, split screen (fish): his REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_fish/"
   },
   {
-    "at": "2026-12-28T18:00:00Z",
-    "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam_9x16.jpg",
-    "trial": "performance",
-    "ytTitle": "I built a job-hunting team of 4 Claudes",
-    "note": "[3D] JOBS TEAM (Blender split screen): four Claude Code subagents job hunting. Keyword HIRED (dm/HIRED.md). videos/jobs/",
-    "caption": "Comment HIRED and I'll send you the prompt. Follow so the DM lands.\n\nI'm job hunting, so I built a team of four Claudes. Each one has one job.\n\n1. Scout finds the jobs every morning\n2. Scorer scores each one against your CV\n3. Tailor rewrites your CV for the top three\n4. Coach writes your interview questions\n\nYou still press apply. Always.\n\nHow to build it:\n1. Tell Claude Code to split the job between four subagents\n2. Name each one and give it one job\n3. Make each one report what it changed\n\nRead every line before you send. Never let it invent experience.\n\nWhat would you hand to your fourth Claude?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #jobsearch #careers #ai #aitools #subagents #productivity"
-  },
-  {
-    "at": "2026-12-28T21:00:00Z",
+    "at": "2026-12-28T19:30:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_rac.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_rac_9x16.jpg",
@@ -2664,6 +2664,16 @@
     "ytTitle": "xQc's one rule before AI builds anything",
     "caption": "xQc gave his AI one rule before it built anything: only three waves. So I had Claude build his raccoon game scene in Blender.\n\nSave this for the next time you ask AI to build something:\n\n1. Say how small it is first: \"the game is going to be simple\"\n2. Name the type: tower defence\n3. List exactly what goes in: cockroaches, rats, raccoons\n4. Set a hard limit: \"only three waves\"\n5. Then ask for helpers: sub-agents are extra AIs that split up the work\n6. Make up a word for full power. His is \"zerg it\", and it means ten times the helpers\n\nSmall plan first, then full power. Without the limit, AI keeps adding things you never asked for.\n\nWhat would your third wave be?\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #blender #xqc #gamedev #ai",
     "note": "[3D] xQc real clip, split screen (rac): his REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_rac/"
+  },
+  {
+    "at": "2026-12-28T21:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_snow.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_snow_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "The one line that makes AI build way more",
+    "caption": "xQc didn't list every snowboard trick. He told his AI to go and find them all, then build them all. So I had Claude build the run in Blender.\n\nSave this one, it works for anything with a long list:\n\n\"Go to the internet and find out all the possible moves that you can do on a snowboard, and code them all to the game.\"\n\nTwo steps:\n1. Make the AI research the full list first\n2. Tell it to build every single one\n\nYou don't need to know the names. He gave a few (backflip, frontflip, cork, rodeo, McTwist) and left the rest to the AI.\n\nSwap snowboard tricks for chess openings, yoga poses or pasta shapes.\n\nWhat list would you give it?\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #blender #xqc #snowboarding #ai",
+    "note": "[3D] xQc real clip, split screen (snow): his REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_snow/"
   },
   {
     "note": "[SITCOM] PING: 'watched the terminal 40 minutes' - ntfy (Apache-2.0) + Stop/Notification hooks ping your phone. Comment PING -> dm/PING.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
@@ -2677,12 +2687,12 @@
   {
     "at": "2026-12-29T21:00:00Z",
     "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_snow.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_snow_9x16.jpg",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam_9x16.jpg",
     "trial": "performance",
-    "ytTitle": "The one line that makes AI build way more",
-    "caption": "xQc didn't list every snowboard trick. He told his AI to go and find them all, then build them all. So I had Claude build the run in Blender.\n\nSave this one, it works for anything with a long list:\n\n\"Go to the internet and find out all the possible moves that you can do on a snowboard, and code them all to the game.\"\n\nTwo steps:\n1. Make the AI research the full list first\n2. Tell it to build every single one\n\nYou don't need to know the names. He gave a few (backflip, frontflip, cork, rodeo, McTwist) and left the rest to the AI.\n\nSwap snowboard tricks for chess openings, yoga poses or pasta shapes.\n\nWhat list would you give it?\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #blender #xqc #snowboarding #ai",
-    "note": "[3D] xQc real clip, split screen (snow): his REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_snow/"
+    "ytTitle": "I built a job-hunting team of 4 Claudes",
+    "note": "[3D] JOBS TEAM (Blender split screen): four Claude Code subagents job hunting. Keyword HIRED (dm/HIRED.md). videos/jobs/",
+    "caption": "Comment HIRED and I'll send you the prompt. Follow so the DM lands.\n\nI'm job hunting, so I built a team of four Claudes. Each one has one job.\n\n1. Scout finds the jobs every morning\n2. Scorer scores each one against your CV\n3. Tailor rewrites your CV for the top three\n4. Coach writes your interview questions\n\nYou still press apply. Always.\n\nHow to build it:\n1. Tell Claude Code to split the job between four subagents\n2. Name each one and give it one job\n3. Make each one report what it changed\n\nRead every line before you send. Never let it invent experience.\n\nWhat would you hand to your fourth Claude?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #jobsearch #careers #ai #aitools #subagents #productivity"
   },
   {
     "at": "2026-12-30T18:00:00Z",
@@ -2732,16 +2742,6 @@
     "caption": "\"Make it look realistic\" gives Claude nothing to work with. These six phrases do 👇\n\n1. Instanced meshes: thousands of copies, so the street fills up\n2. PBR textures: brick looks like brick, metal looks like metal\n3. Planar reflections: the wet road turns into a mirror\n4. Emissive bloom: signs and windows light up\n5. Volumetric light: you can see the beams in the rain\n6. Colour grading: it looks like a film\n\nSame cab, same street, all three.js running in a browser. Add them one at a time so you can see what each one does.\n\nSave this for your next build, and send it to someone making a game with Claude.\n\nComment CAB and I'll send you all six as prompts, ready to paste.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #threejs #gamedev #vibecoding #indiedev #aitools",
     "note": "[3D] CAB: one three.js driving game wiped from toy to film look by six technical phrases. Keyword CAB (dm/CAB.md). Queued per Sam 26 Dec. videos/cab/",
     "trial": "performance"
-  },
-  {
-    "at": "2027-01-01T21:00:00Z",
-    "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/dare_split_9x16.jpg",
-    "trial": "performance",
-    "ytTitle": "Try not to say great idea for 20 seconds",
-    "note": "[3D] DARE (Blender split screen): dare on frame 0, Claude fails at 00:06, one CLAUDE.md rule fixes the yes-man habit. Keyword RULES (dm/RULES.md). lever: challenge/dare on frame 0 + do-this-now. lip-sync v2, captions above IG UI. videos/dare/",
-    "caption": "Try not to say \"great idea\" for 20 seconds. Claude lasted 14.\n\nAI agrees with you by default. Bad idea, good idea, it says yes. Then you ship it.\n\nFix it with one line in your CLAUDE.md file:\nIf it's stupid, say so first.\n\nSave this, paste the line in now. Comment RULES and I'll send you two more.\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #claudeai #aitools #ai #promptengineering #productivity #automation #aifail"
   },
   {
     "at": "2027-01-02T18:00:00Z",
