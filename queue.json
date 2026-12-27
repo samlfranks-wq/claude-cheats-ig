@@ -2627,13 +2627,14 @@
     "ytId": "4FKNQK6lP1o"
   },
   {
-    "note": "[SITCOM] FORMULA: '400 rows copied by hand' - describe the job in plain English, ask for the formula explained; one line: Excel or Sheets and name the columns (XLOOKUP). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword FORMULA -> dm/FORMULA.md. End card included. videos/formula/",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/formula.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/formula_9x16.jpg",
-    "caption": "💬 Comment FORMULA and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI spent all day copying 400 rows between two spreadsheets. By hand. One formula does it in a second.\n\r\nI'd been at it since nine. I was doing a lookup with my eyes because I don't know formulas.\r\n\r\nThe fix: describe the job to Claude in plain English, then say:\r\n\r\nWrite the formula and explain each part. This is Excel, not Google Sheets. The IDs are in column A and the prices are in column C.\r\n\r\nYou get one formula to paste into the first row and drag down. 400 rows, about two seconds.\r\n\r\nThe catch: Claude can't see your sheet. Test the formula on three rows where you already know the answer before you trust the rest.\r\n\r\nWhat do you still do by hand at work? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #excel #exceltips #productivity #claudecheats",
-    "style": "SITCOM",
     "at": "2026-12-27T18:00:00Z",
-    "trial": "performance"
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_aud.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_aud_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "xQc grades AI sound effects: bonk one, garbage",
+    "caption": "xQc had AI make sound effects for his Roblox game, then graded them one by one, live. Four bonks, all binned. Boom four got through. So I had Claude build the audition in Blender.\n\nSave this one, it works for logos, headlines, emails, anything you make with AI:\n\n1. Ask for 4 versions, not 1\n2. Grade every one: keep or bin\n3. Pick the closest\n4. Say exactly what's missing (\"a little bit more oomph\")\n5. Point at something it already knows, then say which part not to copy\n\nCopy this: \"Give me 4 different versions, numbered. I'll grade each one. Then make 4 more based on the one I pick and what I say is missing.\"\n\nSend it to someone who takes the first answer every time.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #blender #xqc #roblox #ai",
+    "note": "[3D] xQc real clip, split screen (aud): his REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_aud/"
   },
   {
     "at": "2026-12-27T21:00:00Z",
@@ -2676,13 +2677,14 @@
     "note": "[3D] xQc real clip, split screen (snow): his REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_snow/"
   },
   {
-    "note": "[SITCOM] PING: 'watched the terminal 40 minutes' - ntfy (Apache-2.0) + Stop/Notification hooks ping your phone. Comment PING -> dm/PING.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy_9x16.jpg",
-    "caption": "💬 Comment PING and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI watched the terminal for 40 minutes. Claude had finished in 4.\n\r\nSix teas later, still staring. Walk away, and let Claude ping your phone when it's done.\r\n\r\nThe cheat: get the ntfy app (free, open source) and tell Claude Code:\r\n\r\nAdd a Stop hook that sends 'Claude is done' to my ntfy topic. Ping me when you need an answer too.\r\n\r\nYour phone buzzes when Claude finishes or gets stuck. You never stare at the terminal again.\r\n\r\nThe catch: anyone who guesses your topic name can read your pings. Make it long and random.\r\n\r\nHow long do you stare at the terminal? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #productivity #vibecoding #ai #claudecheats",
-    "style": "SITCOM",
     "at": "2026-12-29T18:00:00Z",
-    "trial": "performance"
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_swarm_v2.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_swarm_v2_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "I prompted Claude like xQc",
+    "caption": "xQc builds games by telling his AI to \"swarm it\". So I tried it. (Reenactment, not real footage.)\n\nTwo things he got right:\n1. Swarming: Claude can split a big job across parallel subagents.\n2. Slang works: he made up \"mega cook\" and the AI learned it.\n\nThe catch: slang only lasts one chat. Put it in your CLAUDE.md and it sticks every session.\n\nComment SWARM and I'll send you the exact lines to paste.\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #xqc #vibecoding #aiagents #ai #aitools #promptengineering #gamedev",
+    "note": "[3D] SWARM (Blender split screen): xQc reenactment (not real footage), swarm subagents + slang in CLAUDE.md. Keyword SWARM (dm/SWARM.md). lever: named creator + trend. lip-sync v2. videos/swarm/ CORRECTED RE-POST: the 2026-12-23 post had FIRED's voiceover; right voice, true word times, cleaner layout, sync gate passed."
   },
   {
     "at": "2026-12-29T21:00:00Z",
@@ -2705,14 +2707,13 @@
     "note": "[3D] WATER (Blender split screen): Taco Bell AI drive-thru took 18,000 waters, three CLAUDE.md rules. Keyword RULES (dm/RULES.md). lever: discovery; HOOK TEST (frame 0 shows 18,000, impact on eighteen thousand, crash at 3s). videos/water/ CORRECTED RE-POST: the 2026-12-21 post had FIRED's voiceover; right voice, true word times, cleaner layout, sync gate passed."
   },
   {
+    "note": "[SITCOM] PING: 'watched the terminal 40 minutes' - ntfy (Apache-2.0) + Stop/Notification hooks ping your phone. Comment PING -> dm/PING.md (25 Nov batch of 5, split screen, free tool that saves limit/time)",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/ntfy_9x16.jpg",
+    "caption": "💬 Comment PING and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI watched the terminal for 40 minutes. Claude had finished in 4.\n\r\nSix teas later, still staring. Walk away, and let Claude ping your phone when it's done.\r\n\r\nThe cheat: get the ntfy app (free, open source) and tell Claude Code:\r\n\r\nAdd a Stop hook that sends 'Claude is done' to my ntfy topic. Ping me when you need an answer too.\r\n\r\nYour phone buzzes when Claude finishes or gets stuck. You never stare at the terminal again.\r\n\r\nThe catch: anyone who guesses your topic name can read your pings. Make it long and random.\r\n\r\nHow long do you stare at the terminal? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #productivity #vibecoding #ai #claudecheats",
+    "style": "SITCOM",
     "at": "2026-12-30T21:00:00Z",
-    "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_swarm_v2.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_swarm_v2_9x16.jpg",
-    "trial": "performance",
-    "ytTitle": "I prompted Claude like xQc",
-    "caption": "xQc builds games by telling his AI to \"swarm it\". So I tried it. (Reenactment, not real footage.)\n\nTwo things he got right:\n1. Swarming: Claude can split a big job across parallel subagents.\n2. Slang works: he made up \"mega cook\" and the AI learned it.\n\nThe catch: slang only lasts one chat. Put it in your CLAUDE.md and it sticks every session.\n\nComment SWARM and I'll send you the exact lines to paste.\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #xqc #vibecoding #aiagents #ai #aitools #promptengineering #gamedev",
-    "note": "[3D] SWARM (Blender split screen): xQc reenactment (not real footage), swarm subagents + slang in CLAUDE.md. Keyword SWARM (dm/SWARM.md). lever: named creator + trend. lip-sync v2. videos/swarm/ CORRECTED RE-POST: the 2026-12-23 post had FIRED's voiceover; right voice, true word times, cleaner layout, sync gate passed."
+    "trial": "performance"
   },
   {
     "note": "[SITCOM] REFUND: '5 hours late, paid in sandwich' - airline, route, delay, write my claim; one line: name the rule and say what I'm owed (UK261, up to 520 pounds). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword REFUND -> dm/REFUND.md. End card included. videos/refund/ | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
@@ -2741,6 +2742,15 @@
     "ytTitle": "Claude made both of these games. The difference is 6 phrases",
     "caption": "\"Make it look realistic\" gives Claude nothing to work with. These six phrases do 👇\n\n1. Instanced meshes: thousands of copies, so the street fills up\n2. PBR textures: brick looks like brick, metal looks like metal\n3. Planar reflections: the wet road turns into a mirror\n4. Emissive bloom: signs and windows light up\n5. Volumetric light: you can see the beams in the rain\n6. Colour grading: it looks like a film\n\nSame cab, same street, all three.js running in a browser. Add them one at a time so you can see what each one does.\n\nSave this for your next build, and send it to someone making a game with Claude.\n\nComment CAB and I'll send you all six as prompts, ready to paste.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #threejs #gamedev #vibecoding #indiedev #aitools",
     "note": "[3D] CAB: one three.js driving game wiped from toy to film look by six technical phrases. Keyword CAB (dm/CAB.md). Queued per Sam 26 Dec. videos/cab/",
+    "trial": "performance"
+  },
+  {
+    "note": "[SITCOM] FORMULA: '400 rows copied by hand' - describe the job in plain English, ask for the formula explained; one line: Excel or Sheets and name the columns (XLOOKUP). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword FORMULA -> dm/FORMULA.md. End card included. videos/formula/",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/formula.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/formula_9x16.jpg",
+    "caption": "💬 Comment FORMULA and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI spent all day copying 400 rows between two spreadsheets. By hand. One formula does it in a second.\n\r\nI'd been at it since nine. I was doing a lookup with my eyes because I don't know formulas.\r\n\r\nThe fix: describe the job to Claude in plain English, then say:\r\n\r\nWrite the formula and explain each part. This is Excel, not Google Sheets. The IDs are in column A and the prices are in column C.\r\n\r\nYou get one formula to paste into the first row and drag down. 400 rows, about two seconds.\r\n\r\nThe catch: Claude can't see your sheet. Test the formula on three rows where you already know the answer before you trust the rest.\r\n\r\nWhat do you still do by hand at work? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #excel #exceltips #productivity #claudecheats",
+    "style": "SITCOM",
+    "at": "2027-01-01T21:00:00Z",
     "trial": "performance"
   },
   {
