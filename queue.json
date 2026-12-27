@@ -2726,13 +2726,13 @@
   },
   {
     "at": "2026-12-31T21:00:00Z",
-    "style": "CARTOON",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_jensen.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_jensen_9x16.jpg",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_pong.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_pong_9x16.jpg",
     "trial": "performance",
-    "ytTitle": "A dishwasher started the company behind the AI boom",
-    "note": "[CARTOON FORMAT TEST] JENSEN: 'A dishwasher built the AI boom' - Jensen Huang / Nvidia true story as a code-drawn cartoon. Fraser VO, cover on frame 0, follow end card, follow CTA (no keyword). TRIAL, queued per Sam 10 Dec. videos/toon_jensen/",
-    "caption": "Follow for a true AI story every day 👆\n\nA dishwasher started the company behind the AI boom. True story. 🍽️\n\nJensen Huang washed dishes at Denny's as a teenager. Years later he and two friends started Nvidia, in a booth at Denny's.\n\nA chip they were building for Sega didn't work and the money was running out. He told Sega the truth, then asked them to pay anyway. They did.\n\nIn 2012, researchers trained an AI on two of Nvidia's gaming chips and crushed every rival at recognising photos. Nvidia went all in.\n\nIn 2025 it became the first company ever worth $5 trillion.\n\nThe lesson: tell the truth early, and be ready when your moment comes.\n\nWhich part did you not know? 👇\n\nFollow @claude.cheats for a new true AI story and a Claude cheat every day.\n\n#claudeai #ai #nvidia #jensenhuang #aichips #truestory #cartoon #animation"
+    "ytTitle": "xQc acts out a game in a bodysuit. AI builds it",
+    "caption": "xQc wanted a ping pong game, so they put on a black bodysuit with green dots, picked up a hairbrush and acted out every shot for the AI. We rebuilt it in Blender: the robot copies xQc's real movements, tracked from the clip.\n\nYou can do this with a phone:\n\n1. Film yourself, full body in frame, one room, good light.\n2. Say the name of each move out loud, then do it. \"Backhand.\" Swing. \"Slice.\" Swing.\n3. Say what your prop stands for. \"This hairbrush is my paddle.\"\n4. If you can't describe it, show it.\n5. Give the AI the video and this:\n\n\"Here is a video of me acting out the moves for a game. I name each move, then do it. List every move with its start and end time, then animate the character to match how my body moves in each one. Build a small playable version first and tell me which moves you are unsure about.\"\n\nNot every AI can watch video. If yours can't, send it screenshots of each move in order.\n\nSend it to a friend who'd wear the bodysuit.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #xqc #gamedev #blender #ai",
+    "note": "[3D] xQc ping pong mocap, half and half (pong): xQc's REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_pong/"
   },
   {
     "at": "2027-01-01T18:00:00Z",
@@ -2795,12 +2795,22 @@
   },
   {
     "at": "2027-01-04T18:00:00Z",
-    "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_pong.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_pong_9x16.jpg",
+    "style": "CARTOON",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_jensen.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_jensen_9x16.jpg",
     "trial": "performance",
-    "ytTitle": "xQc acts out a game in a bodysuit. AI builds it",
-    "caption": "xQc wanted a ping pong game, so they put on a black bodysuit with green dots, picked up a hairbrush and acted out every shot for the AI. We rebuilt it in Blender: the robot copies xQc's real movements, tracked from the clip.\n\nYou can do this with a phone:\n\n1. Film yourself, full body in frame, one room, good light.\n2. Say the name of each move out loud, then do it. \"Backhand.\" Swing. \"Slice.\" Swing.\n3. Say what your prop stands for. \"This hairbrush is my paddle.\"\n4. If you can't describe it, show it.\n5. Give the AI the video and this:\n\n\"Here is a video of me acting out the moves for a game. I name each move, then do it. List every move with its start and end time, then animate the character to match how my body moves in each one. Build a small playable version first and tell me which moves you are unsure about.\"\n\nNot every AI can watch video. If yours can't, send it screenshots of each move in order.\n\nSend it to a friend who'd wear the bodysuit.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #xqc #gamedev #blender #ai",
-    "note": "[3D] xQc ping pong mocap, half and half (pong): xQc's REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_pong/"
+    "ytTitle": "A dishwasher started the company behind the AI boom",
+    "note": "[CARTOON FORMAT TEST] JENSEN: 'A dishwasher built the AI boom' - Jensen Huang / Nvidia true story as a code-drawn cartoon. Fraser VO, cover on frame 0, follow end card, follow CTA (no keyword). TRIAL, queued per Sam 10 Dec. videos/toon_jensen/",
+    "caption": "Follow for a true AI story every day 👆\n\nA dishwasher started the company behind the AI boom. True story. 🍽️\n\nJensen Huang washed dishes at Denny's as a teenager. Years later he and two friends started Nvidia, in a booth at Denny's.\n\nA chip they were building for Sega didn't work and the money was running out. He told Sega the truth, then asked them to pay anyway. They did.\n\nIn 2012, researchers trained an AI on two of Nvidia's gaming chips and crushed every rival at recognising photos. Nvidia went all in.\n\nIn 2025 it became the first company ever worth $5 trillion.\n\nThe lesson: tell the truth early, and be ready when your moment comes.\n\nWhich part did you not know? 👇\n\nFollow @claude.cheats for a new true AI story and a Claude cheat every day.\n\n#claudeai #ai #nvidia #jensenhuang #aichips #truestory #cartoon #animation"
+  },
+  {
+    "at": "2027-01-08T18:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/rally.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/rally_9x16.jpg",
+    "trial": "performance",
+    "ytTitle": "12 phrases that turn a toy game into a film look",
+    "caption": "\"Make it realistic\" gives Claude nothing to work with. These twelve phrases do 👇\n\n1. Procedural noise: flat white turns into snow\n2. Normal maps: tyre tracks look pressed in\n3. Roughness maps: slick ice, dull snow\n4. Ambient occlusion: shade in every gap\n5. HDRI sky: a real sky lights the scene\n6. Soft shadows: pines stretch across the track\n7. Planar reflections: the frozen lake is a mirror\n8. Subsurface scattering: snowbanks glow in the sun\n9. Particles: every wheel throws powder\n10. Volumetric light: headlights get a beam\n11. Motion blur: now it feels fast\n12. Colour grading: it looks like a film\n\nSame car, same road, all three.js. Add them one at a time so you can see what each one does.\n\nSave this for your next build, and send it to someone making a game.\n\nComment RALLY and I'll send you all twelve as prompts, ready to paste.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #threejs #gamedev #vibecoding #indiedev #aitools",
+    "note": "[3D] RALLY: three.js snow rally wiped from toy to film look by twelve phrases. Keyword RALLY (dm/RALLY.md). TRIAL, Sam 27 Dec. videos/rally/"
   }
 ]
