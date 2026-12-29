@@ -2844,6 +2844,16 @@
     "note": "[3D] xQc real stream clip + Blender parody (cue). No keyword. TRIAL, Sam 27 Dec. videos/xqc_cue/ | 29 Dec: v2 hook text."
   },
   {
+    "at": "2027-01-05T21:00:00Z",
+    "style": "CAM12",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_cam12.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_cam12_9x16.jpg",
+    "trial": "manual",
+    "ytTitle": "12 camera moves for better AI video prompts",
+    "caption": "\"Make it cinematic\" tells an AI video model almost nothing. Naming one camera move tells it where the camera starts, where it goes and what to look at.\n\nThe 12, in plain words:\n1. Dolly in: camera moves closer\n2. Truck: slides sideways with the subject\n3. Pedestal: rises or drops, stays level\n4. Whip pan: snaps round fast\n5. Dutch tilt: tilted horizon, uneasy\n6. Crane shot: lifts up to reveal\n7. Dolly zoom: subject holds, background stretches\n8. Rack focus: sharpness jumps between two things\n9. Handheld: small shakes, feels live\n10. Orbit: circles the subject\n11. FPV flythrough: fast drone path through gaps\n12. Bullet time: action freezes, camera keeps moving\n\nCopy this:\n\n\"[Subject] in [place], [one action]. Camera: [one move], starting [wide / close / low], ending on [what we should see]. Speed: [slow / fast]. One continuous shot, no cuts.\"\n\nFilled in:\n\n\"A small orange robot on a wet city street at sunset, looking over its shoulder. Camera: crane shot, starting at chest height, ending high above the street to reveal a giant robot behind it. Speed: slow. One continuous shot, no cuts.\"\n\nWhy it works: the start and end points matter as much as the name. Without them the model guesses. Stick to one move per clip. Ask for three and they tend to blur together.\n\nSecond use: planning a real shoot? Paste your script into Claude and ask: \"Pick one camera move per scene from this list and tell me what each one makes the viewer feel.\"\n\nTest it: run the same prompt twice, once with \"cinematic\" and once with a named move. Keep the one where you can say what the camera did.\n\nBuilt in Blender with Claude. Every shot is the same robot on the same street.\n\nSave this for your next AI video. Which move would you use first?\n\n#claude #claudeai #aivideo #promptengineering #blender3d",
+    "note": "[CAM12] one robot, one street, 12 named camera moves. No keyword. videos/cam12/"
+  },
+  {
     "at": "2027-01-06T18:00:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_acc_v2.mp4",
