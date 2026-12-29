@@ -2854,6 +2854,16 @@
     "note": "[3D] xQc real stream clip + Blender parody (acc). No keyword. TRIAL, Sam 27 Dec. videos/xqc_acc/ | 29 Dec: v2 hook text."
   },
   {
+    "at": "2027-01-06T21:00:00Z",
+    "style": "CLONE",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_cloneH.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_cloneH_9x16.jpg",
+    "trial": "manual",
+    "ytTitle": "How I cloned myself for free",
+    "caption": "This isn't me. It's an AI clone running on my own laptop, and here's how to make yours 👇\n\n1. Film yourself facing a window. Sit still and keep your hands down, because hands near your face break the mouth.\n2. Cut about 10 seconds where you talk clearly, then type out exactly what you said. One wrong word can turn up in your clone's speech.\n3. Paste this into Claude Code:\n\n\"Build a clone of me that runs on this PC. I am the person in the clip. Check my graphics card and free disk space first. Install Qwen3-TTS for the voice and MuseTalk 1.5 for the mouth, and ask me before each download.\"\n\n4. Give it a new script, then compare the clone's mouth with your real clip. That's where it slips first.\n\nYou need an NVIDIA graphics card (mine has 8 GB) and about 20 GB of free space.\n\nHow to test yours: play it to someone who knows you and ask what looks off. Fix that before you post anything.\n\nSave this for when you try it, and send it to someone who'd believe it was you.\n\nComment CLONE for the full prompt. Only clone yourself, and say it's AI.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #aiclone #aitools #aivideo #aitips",
+    "note": "[CLONE] how-to: AI clone of Sam in front of the content, labelled AI CLONE. Keyword CLONE. Sam approved 29 Dec. videos/cloneH/"
+  },
+  {
     "at": "2027-01-08T18:00:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/rally.mp4",
