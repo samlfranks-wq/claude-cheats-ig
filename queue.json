@@ -2701,7 +2701,7 @@
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_swarm_v2.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_swarm_v2_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "I prompted Claude like xQc",
     "caption": "xQc builds games by telling his AI to \"swarm it\". So I tried it. (Reenactment, not real footage.)\n\nTwo things he got right:\n1. Swarming: Claude can split a big job across parallel subagents.\n2. Slang works: he made up \"mega cook\" and the AI learned it.\n\nThe catch: slang only lasts one chat. Put it in your CLAUDE.md and it sticks every session.\n\nComment SWARM and I'll send you the exact lines to paste.\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #xqc #vibecoding #aiagents #ai #aitools #promptengineering #gamedev",
     "note": "[3D] SWARM (Blender split screen): xQc reenactment (not real footage), swarm subagents + slang in CLAUDE.md. Keyword SWARM (dm/SWARM.md). lever: named creator + trend. lip-sync v2. videos/swarm/ CORRECTED RE-POST: the 2026-12-23 post had FIRED's voiceover; right voice, true word times, cleaner layout, sync gate passed."
@@ -2711,7 +2711,7 @@
     "style": "CLONE",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_cloneA.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_cloneA_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "This is an AI clone of me. Can you tell?",
     "caption": "I never said a word of this. It's an AI clone of me, made on my own laptop with free tools 👇\n\n1. Qwen3-TTS copies the voice from a few seconds of speech\n2. MuseTalk 1.5 redraws the mouth on a real clip\n3. GFPGAN sharpens the lips and teeth\n4. Claude Code installed them, ran them and checked the results\n\nYou need an NVIDIA graphics card (mine has 8 GB) and about 20 GB of free space.\n\nIt still slips around the mouth, so that's the place to look if a video feels off. And if someone you know ever asks for money on video, ring them on a number you already have.\n\nSend this to someone who'd fall for it.\n\nComment CLONE and I'll send you the setup prompt. Only clone yourself, and say so when you do.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #aiclone #deepfake #aitools #scamawareness",
     "note": "[CLONE] AI clone of Sam (green-room clip A, sharpened), labelled AI CLONE on screen. Keyword CLONE (dm/CLONE.md). TRIAL, Sam 27 Dec. videos/cloneA/"
@@ -2721,7 +2721,7 @@
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/waterorder_v2.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/waterorder_v2_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "An AI took an order for 18,000 waters",
     "caption": "Save this to learn how to write rules for your AI agents. Comment RULES and I'll send you the lines to paste. Follow so the DM lands.\n\nA man ordered 18,000 cups of water at a drive-thru and the AI took the order. Then the system crashed.\n\nIt wasn't being dumb. It was being agreeable. Claude does the same thing unless you write the limits down.\n\nPut a CLAUDE.md file in your project folder and add three lines:\n1. If it's stupid, say so first.\n2. Never say done without running it.\n3. Ask before deleting anything.\n\nWhat's the first rule you'd add?\n\nFollow @claude.cheats for more.\n\n#claude #claudecode #claudetips #claudeai #aifail #ai #aitools #promptengineering #automation #productivity",
     "note": "[3D] WATER (Blender split screen): Taco Bell AI drive-thru took 18,000 waters, three CLAUDE.md rules. Keyword RULES (dm/RULES.md). lever: discovery; HOOK TEST (frame 0 shows 18,000, impact on eighteen thousand, crash at 3s). videos/water/ CORRECTED RE-POST: the 2026-12-21 post had FIRED's voiceover; right voice, true word times, cleaner layout, sync gate passed."
@@ -2733,7 +2733,7 @@
     "caption": "💬 Comment PING and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI watched the terminal for 40 minutes. Claude had finished in 4.\n\r\nSix teas later, still staring. Walk away, and let Claude ping your phone when it's done.\r\n\r\nThe cheat: get the ntfy app (free, open source) and tell Claude Code:\r\n\r\nAdd a Stop hook that sends 'Claude is done' to my ntfy topic. Ping me when you need an answer too.\r\n\r\nYour phone buzzes when Claude finishes or gets stuck. You never stare at the terminal again.\r\n\r\nThe catch: anyone who guesses your topic name can read your pings. Make it long and random.\r\n\r\nHow long do you stare at the terminal? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claudecode #productivity #vibecoding #ai #claudecheats",
     "style": "SITCOM",
     "at": "2026-12-30T21:00:00Z",
-    "trial": "performance"
+    "trial": "manual"
   },
   {
     "note": "[SITCOM] REFUND: '5 hours late, paid in sandwich' - airline, route, delay, write my claim; one line: name the rule and say what I'm owed (UK261, up to 520 pounds). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword REFUND -> dm/REFUND.md. End card included. videos/refund/ | 30 Nov: hook fixed (v4 claim cover on frame 0, story caption line); old files in videos/<n>/qa_v1/",
@@ -2742,17 +2742,17 @@
     "caption": "💬 Comment REFUND and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nMy flight landed 5 hours late. The airline gave me a sandwich. I was owed up to £520.\r\n\r\nI said thank you. Turns out on a UK or EU flight, arriving 3+ hours late can mean real money, not a meal deal.\r\n\r\nThe fix: give Claude the airline, the route and the delay, then say:\r\n\r\nWrite my compensation claim for this flight. Name the rule that applies and say exactly what I'm owed.\r\n\r\nOn my route it named UK261 and a claim of up to £520, with the letter written and the rule quoted.\r\n\r\nThe catch: the rules change by country, and things like bad weather can void a claim. Check the rule Claude names before you send anything.\r\n\r\nWhat's your worst flight delay? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #flightdelay #traveltips #moneysaving #claudecheats",
     "style": "SITCOM",
     "at": "2026-12-31T18:00:00Z",
-    "trial": "performance"
+    "trial": "manual"
   },
   {
     "at": "2026-12-31T21:00:00Z",
     "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_pong.mp4",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_pong_v2.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_pong_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "xQc acts out a game in a bodysuit. AI builds it",
     "caption": "xQc wanted a ping pong game, so they put on a black bodysuit with green dots, picked up a hairbrush and acted out every shot for the AI. We rebuilt it in Blender: the robot copies xQc's real movements, tracked from the clip.\n\nYou can do this with a phone:\n\n1. Film yourself, full body in frame, one room, good light.\n2. Say the name of each move out loud, then do it. \"Backhand.\" Swing. \"Slice.\" Swing.\n3. Say what your prop stands for. \"This hairbrush is my paddle.\"\n4. If you can't describe it, show it.\n5. Give the AI the video and this:\n\n\"Here is a video of me acting out the moves for a game. I name each move, then do it. List every move with its start and end time, then animate the character to match how my body moves in each one. Build a small playable version first and tell me which moves you are unsure about.\"\n\nNot every AI can watch video. If yours can't, send it screenshots of each move in order.\n\nSend it to a friend who'd wear the bodysuit.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #xqc #gamedev #blender #ai",
-    "note": "[3D] xQc ping pong mocap, half and half (pong): xQc's REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_pong/"
+    "note": "[3D] xQc ping pong mocap, half and half (pong): xQc's REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_pong/ | 29 Dec: v2 hook text."
   },
   {
     "at": "2027-01-01T18:00:00Z",
@@ -2762,7 +2762,7 @@
     "ytTitle": "Claude made both of these games. The difference is 6 phrases",
     "caption": "\"Make it look realistic\" gives Claude nothing to work with. These six phrases do 👇\n\n1. Instanced meshes: thousands of copies, so the street fills up\n2. PBR textures: brick looks like brick, metal looks like metal\n3. Planar reflections: the wet road turns into a mirror\n4. Emissive bloom: signs and windows light up\n5. Volumetric light: you can see the beams in the rain\n6. Colour grading: it looks like a film\n\nSame cab, same street, all three.js running in a browser. Add them one at a time so you can see what each one does.\n\nSave this for your next build, and send it to someone making a game with Claude.\n\nComment CAB and I'll send you all six as prompts, ready to paste.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #threejs #gamedev #vibecoding #indiedev #aitools",
     "note": "[3D] CAB: one three.js driving game wiped from toy to film look by six technical phrases. Keyword CAB (dm/CAB.md). Queued per Sam 26 Dec. videos/cab/",
-    "trial": "performance"
+    "trial": "manual"
   },
   {
     "note": "[SITCOM] FORMULA: '400 rows copied by hand' - describe the job in plain English, ask for the formula explained; one line: Excel or Sheets and name the columns (XLOOKUP). MADEUP-shape episode (split screen, screen inserts, cover v3), universal-pain batch 13 Nov. Keyword FORMULA -> dm/FORMULA.md. End card included. videos/formula/",
@@ -2771,14 +2771,14 @@
     "caption": "💬 Comment FORMULA and I'll DM you the exact prompt 📩 Follow so the DM lands.\r\n\r\nI spent all day copying 400 rows between two spreadsheets. By hand. One formula does it in a second.\n\r\nI'd been at it since nine. I was doing a lookup with my eyes because I don't know formulas.\r\n\r\nThe fix: describe the job to Claude in plain English, then say:\r\n\r\nWrite the formula and explain each part. This is Excel, not Google Sheets. The IDs are in column A and the prices are in column C.\r\n\r\nYou get one formula to paste into the first row and drag down. 400 rows, about two seconds.\r\n\r\nThe catch: Claude can't see your sheet. Test the formula on three rows where you already know the answer before you trust the rest.\r\n\r\nWhat do you still do by hand at work? 👇\r\n\r\nFollow @claude.cheats for a new Claude cheat every day.\r\n\r\n#claudeai #claude #excel #exceltips #productivity #claudecheats",
     "style": "SITCOM",
     "at": "2027-01-01T21:00:00Z",
-    "trial": "performance"
+    "trial": "manual"
   },
   {
     "at": "2027-01-02T18:00:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_case.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_case_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "I asked Claude to investigate me",
     "caption": "I asked Claude to investigate me like a private detective. It only used our chats. I feel personally attacked.\n\nTry it. Paste this into Claude:\n\"Act as a private investigator. Using only what you know about me from our chats, write my case file: who I am, my habits, what I keep avoiding, and one thing I don't realise about myself.\"\n\nThen ask: \"What should I fix first?\" It turns the roast into a plan.\n\nIt works best with memory on. Check what Claude remembers in Settings.\n\nComment CASE and I'll send you the follow-up prompts. Follow so the DM lands.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudetips #ai #aitools #chatgpt #promptengineering #productivity #aiprompts #selfimprovement",
     "note": "[3D] CASE (Blender split screen): Claude version of the 730k 'private investigator' ChatGPT prompt trend (17 Dec). Case-file board, CASE CLOSED stamp, fix-first follow-up, memory in Settings. Keyword CASE (dm/CASE.md). lever: personal curiosity + roast, prompt you can run now. lip-sync v2, captions above IG UI. videos/case/"
@@ -2788,7 +2788,7 @@
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_owed.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_owed_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "You could be owed £520. Check your inbox.",
     "caption": "You could be owed £520, and the proof is sitting in your inbox. Save this, then send it to whoever was on that flight.\n\nConnect Gmail to Claude (Settings > Connectors, works on the free plan) and paste:\n\n\"Search my Gmail for money I could be owed: delayed or cancelled flights, refunds promised but never paid, gift cards I haven't used, free trials now charging me. For each one, show me the email, the amount, and how to claim or cancel it. Don't send anything.\"\n\nWhat a late flight can be worth, per person (UK rules):\n✈️ Under 1,500 km: £220\n✈️ 1,500 to 3,500 km: £350\n✈️ Over 3,500 km, 4+ hours late: £520 (£260 if 3 to 4 hours)\n\nIt counts if you landed 3+ hours late and it was the airline's fault, like a technical problem. Bad weather doesn't count. It covers flights leaving the UK or EU on any airline, and flights into the UK on a UK or EU airline. EU rules pay in euros.\n\nYou claim from the airline directly, and it's free. Always check what Claude finds before you claim.\n\nComment OWED and I'll send you the prompt ready to paste. Follow so the DM lands.\n\nEmails shown are examples. Source: Citizens Advice, MoneySavingExpert.\n\n#claude #ai #moneysaving",
     "note": "[3D] OWED (Blender vault wall): one Claude prompt searches Gmail for money you're owed. UK261 amounts from Citizens Advice. Keyword OWED (dm/OWED.md). Keep apart from REFUND 31 Dec. lever: money + share with whoever flew. house cover, captions above IG UI. videos/owed/"
@@ -2798,7 +2798,7 @@
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "I built a job-hunting team of 4 Claudes",
     "note": "[3D] JOBS TEAM (Blender split screen): four Claude Code subagents job hunting. Keyword HIRED (dm/HIRED.md). videos/jobs/",
     "caption": "Comment HIRED and I'll send you the prompt. Follow so the DM lands.\n\nI'm job hunting, so I built a team of four Claudes. Each one has one job.\n\n1. Scout finds the jobs every morning\n2. Scorer scores each one against your CV\n3. Tailor rewrites your CV for the top three\n4. Coach writes your interview questions\n\nYou still press apply. Always.\n\nHow to build it:\n1. Tell Claude Code to split the job between four subagents\n2. Name each one and give it one job\n3. Make each one report what it changed\n\nRead every line before you send. Never let it invent experience.\n\nWhat would you hand to your fourth Claude?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #jobsearch #careers #ai #aitools #subagents #productivity"
@@ -2808,7 +2808,7 @@
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_asm.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_asm_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "Asmongold reads out a full game prompt. Steal it",
     "caption": "Someone sent Asmongold a prompt for a full game, and they read it out live. We built the Blender version of what it asks for.\n\nSave this and paste it into Claude (or any AI that writes code):\n\n\"Build and launch a polished browser game where I defend my room from waves of cockroaches. Make it a top-down survival game with WASD movement, mouse aiming, shooting, a dash, upgrades, and a giant cockroach boss. Add punchy sound effects, particles, and screen shake. Use procedural graphics and minimal setup. Prioritize getting a playable version running in a few minutes, then open it so I can play.\"\n\nWhy it's a good prompt: it names a place, an enemy, the camera, the controls, a boss, how a hit should feel, what to keep simple, and a time limit. Swap the room and the roaches for your own idea and keep the rest.\n\nSend it to the friend who keeps saying they'll make a game.\n\nFollow @claude.cheats for more.\n\nClip: Asmongold's stream. Fan-made parody, not affiliated with Asmongold.\n\n#claude #asmongold #gamedev #blender #ai",
     "note": "[3D] Asmongold real clip, half and half (asm): their REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_asm/"
@@ -2818,7 +2818,7 @@
     "style": "CARTOON",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_jensen.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/toon_jensen_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "A dishwasher started the company behind the AI boom",
     "note": "[CARTOON FORMAT TEST] JENSEN: 'A dishwasher built the AI boom' - Jensen Huang / Nvidia true story as a code-drawn cartoon. Fraser VO, cover on frame 0, follow end card, follow CTA (no keyword). TRIAL, queued per Sam 10 Dec. videos/toon_jensen/",
     "caption": "Follow for a true AI story every day 👆\n\nA dishwasher started the company behind the AI boom. True story. 🍽️\n\nJensen Huang washed dishes at Denny's as a teenager. Years later he and two friends started Nvidia, in a booth at Denny's.\n\nA chip they were building for Sega didn't work and the money was running out. He told Sega the truth, then asked them to pay anyway. They did.\n\nIn 2012, researchers trained an AI on two of Nvidia's gaming chips and crushed every rival at recognising photos. Nvidia went all in.\n\nIn 2025 it became the first company ever worth $5 trillion.\n\nThe lesson: tell the truth early, and be ready when your moment comes.\n\nWhich part did you not know? 👇\n\nFollow @claude.cheats for a new true AI story and a Claude cheat every day.\n\n#claudeai #ai #nvidia #jensenhuang #aichips #truestory #cartoon #animation"
@@ -2826,39 +2826,39 @@
   {
     "at": "2027-01-04T21:00:00Z",
     "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_git.mp4",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_git_v2.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_git_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "Say this before AI changes your project",
     "caption": "Git is an undo button for your whole project. A \"commit\" is one save point.\n\nxQc kept telling the AI to save to git before a huge change. It kept typing \"get\". So I had Claude build the pile of GETs in Blender.\n\nDo this every time you ask AI for something big:\n\n1. SAVE\n\"Commit everything as it is now, with the message: working version before the redesign.\"\n\n2. CHANGE\n\"Now make the change. Keep to the files you need.\"\n\n3. CHECK\nOpen it and try it yourself.\n\n4. KEEP OR UNDO\nWorks? \"Commit this.\"\nBroken? \"Show me what would be lost, then take me back to the last commit.\"\n\nNever used git? Ask: \"Set up git in this folder and make the first commit. Explain each step in plain English.\"\n\nTalking instead of typing? Short words get misheard. \"Commit my work\" is much harder to mishear than \"git\".\n\nSave this for your next big change.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #git #xqc #vibecoding #ai",
-    "note": "[3D] xQc real stream clip + Blender parody (git). No keyword. TRIAL, Sam 27 Dec. videos/xqc_git/"
+    "note": "[3D] xQc real stream clip + Blender parody (git). No keyword. TRIAL, Sam 27 Dec. videos/xqc_git/ | 29 Dec: v2 hook text."
   },
   {
     "at": "2027-01-05T18:00:00Z",
     "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_cue.mp4",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_cue_v2.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_cue_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "The Claude prompt that makes games feel better",
     "caption": "\"Make it feel better\" gives AI nothing to work with. xQc's prompt to Claude does, because it has 4 parts.\n\nCopy it and fill in the brackets:\n\n\"Remove the [jump meter].\nPeople should still know [how hard they will jump].\nShow it as a visual difference on [the character].\nAt the start it looks like [a small crouch]. At full charge it looks like [a deep crouch with a glow].\"\n\nWhy each part matters:\n1. Remove: Claude knows what has to go\n2. Know: it keeps the information, not the bar\n3. Where: it puts the hint where people are already looking\n4. Start and end: two clear looks, so nothing is left to guess\n\nThe same prompt for a website:\n\"Remove the 'uploading' text. People should still know how far along it is. Show it on the button. At the start it is empty. At the end it is full, with a tick.\"\n\nTest it: hide every label and ask a friend what is happening. If they can tell, it works.\n\nSave this for the next thing you build.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #gamedev #xqc #prompts #ai",
-    "note": "[3D] xQc real stream clip + Blender parody (cue). No keyword. TRIAL, Sam 27 Dec. videos/xqc_cue/"
+    "note": "[3D] xQc real stream clip + Blender parody (cue). No keyword. TRIAL, Sam 27 Dec. videos/xqc_cue/ | 29 Dec: v2 hook text."
   },
   {
-    "at": "2027-01-05T21:00:00Z",
+    "at": "2027-01-06T18:00:00Z",
     "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_acc.mp4",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_acc_v2.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_acc_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "Why your AI runs out of tokens so fast",
     "caption": "Tokens are the small chunks of text an AI reads and writes. Your usage limit is counted in them.\n\nxQc wanted a 3D room. The AI started tracking token usage instead. So I had Claude build the accountant in Blender.\n\nWhat eats your tokens:\n1. Extra helpers. Each one reads and writes on its own\n2. Long chats. The AI goes back over what was said before\n3. Vague asks. You pay for every wrong version\n\nPaste this before a big job:\n\n\"Use at most 3 helpers. First give me a short plan and tell me which part is the biggest. Wait for my OK. Then build it, without usage reports along the way.\"\n\nThree habits that save more:\n1. Start a new chat for each new job\n2. Point to the exact file, not the whole project\n3. Ask for one small test version before the full thing\n\nSave this for before your next big build.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #aitokens #xqc #aitips #ai",
-    "note": "[3D] xQc real stream clip + Blender parody (acc). No keyword. TRIAL, Sam 27 Dec. videos/xqc_acc/"
+    "note": "[3D] xQc real stream clip + Blender parody (acc). No keyword. TRIAL, Sam 27 Dec. videos/xqc_acc/ | 29 Dec: v2 hook text."
   },
   {
     "at": "2027-01-08T18:00:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/rally.mp4",
     "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/rally_9x16.jpg",
-    "trial": "performance",
+    "trial": "manual",
     "ytTitle": "12 phrases that turn a toy game into a film look",
     "caption": "\"Make it realistic\" gives Claude nothing to work with. These twelve phrases do 👇\n\n1. Procedural noise: flat white turns into snow\n2. Normal maps: tyre tracks look pressed in\n3. Roughness maps: slick ice, dull snow\n4. Ambient occlusion: shade in every gap\n5. HDRI sky: a real sky lights the scene\n6. Soft shadows: pines stretch across the track\n7. Planar reflections: the frozen lake is a mirror\n8. Subsurface scattering: snowbanks glow in the sun\n9. Particles: every wheel throws powder\n10. Volumetric light: headlights get a beam\n11. Motion blur: now it feels fast\n12. Colour grading: it looks like a film\n\nSame car, same road, all three.js. Add them one at a time so you can see what each one does.\n\nSave this for your next build, and send it to someone making a game.\n\nComment RALLY and I'll send you all twelve as prompts, ready to paste.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #threejs #gamedev #vibecoding #indiedev #aitools",
     "note": "[3D] RALLY: three.js snow rally wiped from toy to film look by twelve phrases. Keyword RALLY (dm/RALLY.md). TRIAL, Sam 27 Dec. videos/rally/"
