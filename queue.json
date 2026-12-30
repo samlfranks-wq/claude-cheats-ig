@@ -2896,6 +2896,16 @@
     "note": "[FALLOW] Look, Play, Complain: how Fallowmarch was built. No keyword. videos/fallow/"
   },
   {
+    "at": "2027-01-07T21:00:00Z",
+    "style": "XQC_RAND",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_xqc_rand.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_xqc_rand_9x16.jpg",
+    "trial": "manual",
+    "ytTitle": "xQc's real prompt to fix a boring game (9 fixes to copy)",
+    "caption": "xQc told an AI his racing game was boring. Then he gave it 9 fixes in one go 🏎️ Save this for the next time you build a game.\n\nCopy this prompt:\n\n\"My game works but it feels boring. Save a copy of the project first. Then:\n1. Polish the models: rounder, smoother shapes\n2. Remove the generic AI look\n3. Make it cel-shaded\n4. Add an anime style\n5. Speed everything up by at least 3x\n6. Zoom the camera out a little\n7. Add anti-aliasing\n8. Put hyperpop music in\n9. Use PBR materials\nDo them one at a time and show me a screenshot after each.\"\n\nWhy it works: every line names one thing the AI can change.\n• Cel-shaded = flat colours with dark outlines\n• Anti-aliasing = no jagged edges\n• PBR = metal looks like metal, plastic looks like plastic\n• \"3x\" beats \"faster\", because a number can be checked\n\nPick one look first. Cel-shaded and PBR pull in different directions, so ask for a version of each and compare.\n\nStill boring? Ask for five silly versions of one level (his was a lasagna track with meatballs), then keep the one change that's fun.\n\nIt works on websites too: swap in \"bigger headline, more space, one accent colour, faster load\".\n\nHow to test it: play for 60 seconds before and after. If you don't want another go, undo it and try the next fix.\n\nAnd don't copy his last prompt. \"Don't test it, just launch it\" went exactly how you'd think 😂\n\nSave this, and follow @claude.cheats for more prompts you can copy.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc. Animation built in Blender by Claude.\n\n#claude #claudeai #xqc #gamedev #aitools #promptengineering #blender3d #vibecoding",
+    "note": "[XQC_RAND] real racing-game prompt, 9 fixes, lasagna track, randomise everything. Save CTA, no keyword. videos/xqc_rand/"
+  },
+  {
     "at": "2027-01-08T18:00:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/rally.mp4",
