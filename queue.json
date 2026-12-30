@@ -2914,5 +2914,15 @@
     "ytTitle": "12 phrases that turn a toy game into a film look",
     "caption": "\"Make it realistic\" gives Claude nothing to work with. These twelve phrases do 👇\n\n1. Procedural noise: flat white turns into snow\n2. Normal maps: tyre tracks look pressed in\n3. Roughness maps: slick ice, dull snow\n4. Ambient occlusion: shade in every gap\n5. HDRI sky: a real sky lights the scene\n6. Soft shadows: pines stretch across the track\n7. Planar reflections: the frozen lake is a mirror\n8. Subsurface scattering: snowbanks glow in the sun\n9. Particles: every wheel throws powder\n10. Volumetric light: headlights get a beam\n11. Motion blur: now it feels fast\n12. Colour grading: it looks like a film\n\nSame car, same road, all three.js. Add them one at a time so you can see what each one does.\n\nSave this for your next build, and send it to someone making a game.\n\nComment RALLY and I'll send you all twelve as prompts, ready to paste.\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #threejs #gamedev #vibecoding #indiedev #aitools",
     "note": "[3D] RALLY: three.js snow rally wiped from toy to film look by twelve phrases. Keyword RALLY (dm/RALLY.md). TRIAL, Sam 27 Dec. videos/rally/"
+  },
+  {
+    "at": "2027-01-08T21:00:00Z",
+    "style": "CLONE_PRESENTER",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_repeat.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_repeat_9x16.jpg",
+    "trial": "manual",
+    "ytTitle": "This prompt makes Claude Code build its own skills",
+    "caption": "You can stop explaining the same weekly job to Claude. This prompt turns it into a skill 👇\n\nPaste this into Claude Code, inside your project folder:\n\n\"Read this project and my past work. Ask which tasks I repeat every week, one question at a time. For each one I pick, create a skill with my steps, my rules and one good example from my files. Test it on a real task and show me the result. When I correct it later, suggest an edit to that skill and wait for my OK.\"\n\nWhy each part matters:\n1. \"Ask me\" gets the steps only you know\n2. \"One good example\" shows the finish line, which rules alone can't\n3. \"Test it\" catches a bad skill before you rely on it\n4. \"Wait for my OK\" stops it saving a one-off fix as a rule\n\nTry it first on something you did this week, like a report, a client reply or an invoice chase.\n\nHow to check it worked: open a new chat, ask for that job in one short line, and compare it with the one you made by hand.\n\nSave this for your next repeat job.\n\nComment REPEAT and I'll send you the full prompt.\n\nThe presenter is my AI clone. Follow @claude.cheats for more.\n\n#claude #claudecode #claudeai #aitools #aitips #productivity #claudeskills",
+    "note": "[CLONE] AI clone of Sam presents the skills prompt, labelled AI CLONE. Keyword REPEAT. Sam approved 30 Dec. videos/repeat/"
   }
 ]
