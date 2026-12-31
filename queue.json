@@ -2855,13 +2855,13 @@
   },
   {
     "at": "2027-01-05T18:00:00Z",
-    "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_cue_v2.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_cue_9x16.jpg",
+    "style": "FALLOW_SCREEN",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_screen.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_screen_9x16.jpg",
     "trial": "manual",
-    "ytTitle": "The Claude prompt that makes games feel better",
-    "caption": "\"Make it feel better\" gives AI nothing to work with. xQc's prompt to Claude does, because it has 4 parts.\n\nCopy it and fill in the brackets:\n\n\"Remove the [jump meter].\nPeople should still know [how hard they will jump].\nShow it as a visual difference on [the character].\nAt the start it looks like [a small crouch]. At full charge it looks like [a deep crouch with a glow].\"\n\nWhy each part matters:\n1. Remove: Claude knows what has to go\n2. Know: it keeps the information, not the bar\n3. Where: it puts the hint where people are already looking\n4. Start and end: two clear looks, so nothing is left to guess\n\nThe same prompt for a website:\n\"Remove the 'uploading' text. People should still know how far along it is. Show it on the button. At the start it is empty. At the end it is full, with a tick.\"\n\nTest it: hide every label and ask a friend what is happening. If they can tell, it works.\n\nSave this for the next thing you build.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #gamedev #xqc #prompts #ai",
-    "note": "[3D] xQc real stream clip + Blender parody (cue). No keyword. TRIAL, Sam 27 Dec. videos/xqc_cue/ | 29 Dec: v2 hook text."
+    "ytTitle": "Fix a screen that looks cheap with 3 Claude prompts",
+    "caption": "Comment TOWN and I'll send you the full prompt.\n\nThis is Fallowmarch, the medieval town builder Claude is building in Unreal Engine. The menus worked, but they looked cheap. \"Make it nicer\" is too vague to fix that. A list of faults isn't.\n\nCopy these in order:\n\n1. \"Look at this screenshot. List everything that makes it look unfinished. Don't fix it yet.\"\nWhy: ours came back with 3 panel styles, 2 icon styles and labels covering the town. Now there's something to fix.\n\n2. \"Choose one panel style, one icon set and four text sizes. Write them down. Rebuild every screen using only those.\"\nWhy: most screens look cheap because nothing matches. Written rules stop Claude inventing a new style each time.\n\n3. \"Take that screenshot again. Put before and after together. What still looks out of place?\"\nWhy: it checks the picture, not just the code.\n\nIt took an evening of rounds, not one go. Step 3 is the one to repeat.\n\nUse it on something else: your website, a slide deck, an app, a CV.\n\nHow to test it: count the button styles on your screen before and after. You want one.\n\nYou need a setup where Claude can see your screen, or just paste in a screenshot.\n\nSave this for your next project. Fallowmarch is coming to Steam, so follow @claude.cheats to watch it get finished.\n\nWhat would you build first in your town?\n\n#claudeai #claudecode #gamedev #uidesign #indiegame",
+    "note": "Fallowmarch menu redesign before/after. Keyword TOWN. videos/screen_reel/"
   },
   {
     "at": "2027-01-05T21:00:00Z",
@@ -2942,5 +2942,15 @@
     "ytTitle": "Claude made this film from code. No AI video.",
     "caption": "Comment BEE and I'll send you one prompt that covers all of it.\n\nClaude made this film from code. No AI video, no downloaded models, no photos and no sound files. Even the wing buzz is maths.\n\nThe 4 prompts, ready to copy:\n\n1. \"Plan a 15 second film seen through the eyes of [a bee]. Save each shot, time and camera path in shots.py.\"\nWhy: picture and sound read one file, so they stay together.\n\n2. \"Write film.py for Blender. Read shots.py and build every object from code. No downloaded models.\"\nWhy: Blender is free, and Claude can run it without opening the app.\n\n3. \"Render 2 test frames. List the 3 things that look most fake. Fix those before the full render.\"\nWhy: our first landing was a blur, with trees like lollipops.\n\n4. \"Make the sound in Python from shots.py. The wing buzz stops the moment we land.\"\nWhy: sound that follows the camera feels real.\n\nTry it on something else: a fish under ice, a cat at night, a paper plane. Swap the words in [brackets].\n\nHow to check it's working: if Claude starts the full render before showing you test frames, stop it and send prompt 3 again.\n\nYou need Claude Code and Blender installed.\n\nSave this for when you try it, then follow @claude.cheats for a new one every day.\n/install @claude.cheats\n\n#claudeai #claudecode #blender3d #aianimation #promptengineering",
     "note": "Bee film made in Blender from code. Keyword BEE. Sam approved 31 Dec, credit line removed at Sam's request. videos/bee_reel/"
+  },
+  {
+    "at": "2027-01-09T21:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_cue_v2.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_cue_9x16.jpg",
+    "trial": "manual",
+    "ytTitle": "The Claude prompt that makes games feel better",
+    "caption": "\"Make it feel better\" gives AI nothing to work with. xQc's prompt to Claude does, because it has 4 parts.\n\nCopy it and fill in the brackets:\n\n\"Remove the [jump meter].\nPeople should still know [how hard they will jump].\nShow it as a visual difference on [the character].\nAt the start it looks like [a small crouch]. At full charge it looks like [a deep crouch with a glow].\"\n\nWhy each part matters:\n1. Remove: Claude knows what has to go\n2. Know: it keeps the information, not the bar\n3. Where: it puts the hint where people are already looking\n4. Start and end: two clear looks, so nothing is left to guess\n\nThe same prompt for a website:\n\"Remove the 'uploading' text. People should still know how far along it is. Show it on the button. At the start it is empty. At the end it is full, with a tick.\"\n\nTest it: hide every label and ask a friend what is happening. If they can tell, it works.\n\nSave this for the next thing you build.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #gamedev #xqc #prompts #ai",
+    "note": "[3D] xQc real stream clip + Blender parody (cue). No keyword. TRIAL, Sam 27 Dec. videos/xqc_cue/ | 29 Dec: v2 hook text."
   }
 ]
