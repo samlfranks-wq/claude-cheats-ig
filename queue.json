@@ -2772,7 +2772,11 @@
     "trial": "manual",
     "ytTitle": "xQc acts out a game in a bodysuit. AI builds it",
     "caption": "xQc wanted a ping pong game, so they put on a black bodysuit with green dots, picked up a hairbrush and acted out every shot for the AI. We rebuilt it in Blender: the robot copies xQc's real movements, tracked from the clip.\n\nYou can do this with a phone:\n\n1. Film yourself, full body in frame, one room, good light.\n2. Say the name of each move out loud, then do it. \"Backhand.\" Swing. \"Slice.\" Swing.\n3. Say what your prop stands for. \"This hairbrush is my paddle.\"\n4. If you can't describe it, show it.\n5. Give the AI the video and this:\n\n\"Here is a video of me acting out the moves for a game. I name each move, then do it. List every move with its start and end time, then animate the character to match how my body moves in each one. Build a small playable version first and tell me which moves you are unsure about.\"\n\nNot every AI can watch video. If yours can't, send it screenshots of each move in order.\n\nSend it to a friend who'd wear the bodysuit.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #xqc #gamedev #blender #ai",
-    "note": "[3D] xQc ping pong mocap, half and half (pong): xQc's REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_pong/ | 29 Dec: v2 hook text."
+    "note": "[3D] xQc ping pong mocap, half and half (pong): xQc's REAL stream clip below, labelled fan-made parody, Blender scene above. Follow CTA, no keyword. TRIAL, Sam 27 Dec. videos/xqc_pong/ | 29 Dec: v2 hook text.",
+    "posted": "2026-12-31T22:27:55.346Z",
+    "fb": "2026-12-31T22:28:06.032Z",
+    "yt": "2026-12-31T22:28:08.503Z",
+    "ytId": "jnFYfjlfq7I"
   },
   {
     "at": "2027-01-01T18:00:00Z",
