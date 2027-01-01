@@ -2956,5 +2956,15 @@
     "ytTitle": "The Claude prompt that makes games feel better",
     "caption": "\"Make it feel better\" gives AI nothing to work with. xQc's prompt to Claude does, because it has 4 parts.\n\nCopy it and fill in the brackets:\n\n\"Remove the [jump meter].\nPeople should still know [how hard they will jump].\nShow it as a visual difference on [the character].\nAt the start it looks like [a small crouch]. At full charge it looks like [a deep crouch with a glow].\"\n\nWhy each part matters:\n1. Remove: Claude knows what has to go\n2. Know: it keeps the information, not the bar\n3. Where: it puts the hint where people are already looking\n4. Start and end: two clear looks, so nothing is left to guess\n\nThe same prompt for a website:\n\"Remove the 'uploading' text. People should still know how far along it is. Show it on the button. At the start it is empty. At the end it is full, with a tick.\"\n\nTest it: hide every label and ask a friend what is happening. If they can tell, it works.\n\nSave this for the next thing you build.\n\nFollow @claude.cheats for more.\n\nClip: xQc's stream. Fan-made parody, not affiliated with xQc.\n\n#claude #gamedev #xqc #prompts #ai",
     "note": "[3D] xQc real stream clip + Blender parody (cue). No keyword. TRIAL, Sam 27 Dec. videos/xqc_cue/ | 29 Dec: v2 hook text."
+  },
+  {
+    "at": "2027-01-01T19:30:00Z",
+    "style": "FIVE_LOOP",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_five.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_five_9x16.jpg",
+    "trial": "manual",
+    "ytTitle": "You get 5 seconds to read this Claude prompt",
+    "caption": "Did you get to the end? Here it is to copy:\n\n\"Before you answer, ask me the 3 questions that would change your answer most. Wait for my reply. Then answer, and tell me what you're least sure of.\"\n\nPut your question first, then paste this after it.\n\nWhy it works: Claude usually answers straight away and guesses whatever you left out. This makes it ask first. The last line shows you which part to double-check.\n\nTry it on: \"Should I go freelance?\", \"Which laptop should I buy?\", \"How much should I charge?\"\n\nTest it: ask the same question in two new chats, once with this and once without. Compare the answers.\n\nSave this so you don't have to read it in 5 seconds again.\n\n#claudeai #aiprompts #chatgpttips #productivity #aitips",
+    "note": "5 s seamless loop, no voice, no end card (would break the loop). videos/five/"
   }
 ]
