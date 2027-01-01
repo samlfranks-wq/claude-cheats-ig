@@ -2973,6 +2973,10 @@
     "trial": "manual",
     "ytTitle": "You get 5 seconds to read this Claude prompt",
     "caption": "Did you get to the end? Here it is to copy:\n\n\"Before you answer, ask me the 3 questions that would change your answer most. Wait for my reply. Then answer, and tell me what you're least sure of.\"\n\nPut your question first, then paste this after it.\n\nWhy it works: Claude usually answers straight away and guesses whatever you left out. This makes it ask first. The last line shows you which part to double-check.\n\nTry it on: \"Should I go freelance?\", \"Which laptop should I buy?\", \"How much should I charge?\"\n\nTest it: ask the same question in two new chats, once with this and once without. Compare the answers.\n\nSave this so you don't have to read it in 5 seconds again.\n\n#claudeai #aiprompts #chatgpttips #productivity #aitips",
-    "note": "5 s seamless loop, no voice, no end card (would break the loop). videos/five/"
+    "note": "5 s seamless loop, no voice, no end card (would break the loop). videos/five/",
+    "posted": "2027-01-01T22:09:35.061Z",
+    "fb": "2027-01-01T22:09:48.007Z",
+    "yt": "2027-01-01T22:09:50.335Z",
+    "ytId": "1Zuj6f6GzNs"
   }
 ]
