@@ -2859,13 +2859,13 @@
   },
   {
     "at": "2027-01-05T18:00:00Z",
-    "style": "FALLOW_SCREEN",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_screen.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_screen_9x16.jpg",
+    "style": "FALLOW_TOOLS4",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_tools4.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_tools4_9x16.jpg",
     "trial": "manual",
-    "ytTitle": "Fix a screen that looks cheap with 3 Claude prompts",
-    "caption": "Comment TOWN and I'll send you the full prompt.\n\nThis is Fallowmarch, the medieval town builder Claude is building in Unreal Engine. The menus worked, but they looked cheap. \"Make it nicer\" is too vague to fix that. A list of faults isn't.\n\nCopy these in order:\n\n1. \"Look at this screenshot. List everything that makes it look unfinished. Don't fix it yet.\"\nWhy: ours came back with 3 panel styles, 2 icon styles and labels covering the town. Now there's something to fix.\n\n2. \"Choose one panel style, one icon set and four text sizes. Write them down. Rebuild every screen using only those.\"\nWhy: most screens look cheap because nothing matches. Written rules stop Claude inventing a new style each time.\n\n3. \"Take that screenshot again. Put before and after together. What still looks out of place?\"\nWhy: it checks the picture, not just the code.\n\nIt took an evening of rounds, not one go. Step 3 is the one to repeat.\n\nUse it on something else: your website, a slide deck, an app, a CV.\n\nHow to test it: count the button styles on your screen before and after. You want one.\n\nYou need a setup where Claude can see your screen, or just paste in a screenshot.\n\nSave this for your next project. Fallowmarch is coming to Steam, so follow @claude.cheats to watch it get finished.\n\nWhat would you build first in your town?\n\n#claudeai #claudecode #gamedev #uidesign #indiegame",
-    "note": "Fallowmarch menu redesign before/after. Keyword TOWN. videos/screen_reel/"
+    "ytTitle": "4 tools that built this medieval game (Claude + Blender + Unreal)",
+    "caption": "Claude is building a medieval town builder, and these are the 4 tools behind it.\n\n1. Claude: writes the code, plays the game and fixes its own bugs.\n2. Blender (free): Claude writes scripts that model the houses and horses.\n3. Higgsfield: made the villagers' bodies and clothes.\n4. Unreal Engine: puts it all together and runs the game.\n\nThe trick that ties it together is making Claude look at its own work. Copy this:\n\n\"After every change, run it and take a screenshot. List anything that looks wrong or unfinished. Fix the worst one, then screenshot the same spot again and compare.\"\n\nWhy it works: code can pass every test and still look broken. The picture catches what the tests miss.\n\nUse it on something else: a website, an app, a slide deck.\n\nHow to test it: ask for the before and after side by side. If you can't spot the difference, it isn't fixed.\n\nThe game is called Fallowmarch and it's coming to Steam. Tap the link in bio and leave your email to hear when the Steam page opens. Or comment TOWN and I'll send you the link and the full prompt.\n\nSave this for your next build. What would you build first?\n\n#claudeai #claudecode #gamedev #unrealengine #indiegame",
+    "note": "Fallowmarch: moving gameplay, 4 tools, Fraser voice. CTA link in bio + TOWN. Replaced cc_screen. videos/tools4/"
   },
   {
     "at": "2027-01-05T21:00:00Z",
