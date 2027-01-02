@@ -2827,7 +2827,11 @@
     "trial": "manual",
     "ytTitle": "You get 5 seconds to read this Claude prompt",
     "caption": "My AI clone gave you five seconds. Take as long as you like here:\n\n\"Before you answer, ask me the 3 questions that would change your answer most. Wait for my reply. Then answer, and tell me what you're least sure of.\"\n\nPut your question first, then paste this after it.\n\nWhy it works: Claude can't see what you left out, so it often fills the gap with a guess. This makes it ask before it answers. The last line tells you which part to check yourself.\n\nUse it again for: planning a trip, pricing a job, or replying to a tricky email.\n\nTest it: ask the same question in two new chats, once with this and once without. Keep the one you'd act on.\n\nThe presenter is an AI clone of me, voice included, made on my own PC.\n\nSave this for your next big question.\n\n#claudeai #aiprompts #aiclone #productivity #aitips",
-    "note": "5-second loop with Sam's AI clone, videos/five5/"
+    "note": "5-second loop with Sam's AI clone, videos/five5/",
+    "posted": "2027-01-02T19:41:26.197Z",
+    "fb": "2027-01-02T19:41:36.805Z",
+    "yt": "2027-01-02T19:41:39.129Z",
+    "ytId": "A4plNNyw8ZE"
   },
   {
     "at": "2027-01-02T21:00:00Z",
