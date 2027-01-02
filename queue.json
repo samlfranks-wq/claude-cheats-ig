@@ -2827,13 +2827,13 @@
   },
   {
     "at": "2027-01-03T18:00:00Z",
-    "style": "3D",
-    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam.mp4",
-    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam_9x16.jpg",
+    "style": "TWO_CHECKS",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_check.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_check_9x16.jpg",
     "trial": "manual",
-    "ytTitle": "I built a job-hunting team of 4 Claudes",
-    "note": "[3D] JOBS TEAM (Blender split screen): four Claude Code subagents job hunting. Keyword HIRED (dm/HIRED.md). videos/jobs/",
-    "caption": "Comment HIRED and I'll send you the prompt. Follow so the DM lands.\n\nI'm job hunting, so I built a team of four Claudes. Each one has one job.\n\n1. Scout finds the jobs every morning\n2. Scorer scores each one against your CV\n3. Tailor rewrites your CV for the top three\n4. Coach writes your interview questions\n\nYou still press apply. Always.\n\nHow to build it:\n1. Tell Claude Code to split the job between four subagents\n2. Name each one and give it one job\n3. Make each one report what it changed\n\nRead every line before you send. Never let it invent experience.\n\nWhat would you hand to your fourth Claude?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #jobsearch #careers #ai #aitools #subagents #productivity"
+    "ytTitle": "Why Claude writes garbage (and the 2 checks that fix it)",
+    "caption": "Claude's first draft sounds like everyone else's because you never told it what yours sounds like. Two checks fix most of that.\n\nCHECK 1, before it writes. Paste in ten posts you're proud of, then this:\n\n\"What do these ten posts have in common? Turn it into a rulebook: 8 rules a stranger could check with yes or no. Give me 5 ideas about [topic]. Bin any idea that fails and name the rule it broke. Then write the best one that passed.\"\n\nCHECK 2, in a brand new chat. Paste the rulebook and the draft, then this:\n\n\"You didn't write this. Check it against every rule. Fail this if it breaks even one rule, and quote the line. Then name the weakest line, even if it passes. Don't rewrite it.\"\n\nWhy the new chat matters: the old one has just spent the whole conversation arguing for that draft. A new one only sees your rules and the words.\n\nWe ran both on ten of our own captions. Check 1 binned 3 of 5 ideas. Check 2 passed the draft, then pointed out an opening line that gave nobody a reason to comment.\n\nUse it on something else: sales emails, a CV, product descriptions. Swap the ten posts for ten that worked.\n\nTest it: give check 2 a draft you know is weak. If it passes, your rules are too vague.\n\nComment CHECK and I'll send you both prompts to copy.\n\nSave this for the next time you write something.\n\n#claudeai #aiprompts #contentcreation #socialmediatips #aitips",
+    "note": "three.js garbage machine, keyword CHECK, videos/check/"
   },
   {
     "at": "2027-01-03T21:00:00Z",
@@ -2978,5 +2978,15 @@
     "fb": "2027-01-01T22:09:48.007Z",
     "yt": "2027-01-01T22:09:50.335Z",
     "ytId": "1Zuj6f6GzNs"
+  },
+  {
+    "at": "2027-01-10T18:00:00Z",
+    "style": "3D",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/jobsteam_9x16.jpg",
+    "trial": "manual",
+    "ytTitle": "I built a job-hunting team of 4 Claudes",
+    "note": "[3D] JOBS TEAM (Blender split screen): four Claude Code subagents job hunting. Keyword HIRED (dm/HIRED.md). videos/jobs/",
+    "caption": "Comment HIRED and I'll send you the prompt. Follow so the DM lands.\n\nI'm job hunting, so I built a team of four Claudes. Each one has one job.\n\n1. Scout finds the jobs every morning\n2. Scorer scores each one against your CV\n3. Tailor rewrites your CV for the top three\n4. Coach writes your interview questions\n\nYou still press apply. Always.\n\nHow to build it:\n1. Tell Claude Code to split the job between four subagents\n2. Name each one and give it one job\n3. Make each one report what it changed\n\nRead every line before you send. Never let it invent experience.\n\nWhat would you hand to your fourth Claude?\n\nFollow @claude.cheats for more.\n\n#claude #claudeai #claudecode #claudetips #jobsearch #careers #ai #aitools #subagents #productivity"
   }
 ]
