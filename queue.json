@@ -2836,6 +2836,16 @@
     "note": "three.js garbage machine, keyword CHECK, videos/check/"
   },
   {
+    "at": "2027-01-03T19:30:00Z",
+    "style": "ONE_WEEK",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_week.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_week_9x16.jpg",
+    "trial": "manual",
+    "ytTitle": "Same game, one week apart: the screenshot trick",
+    "caption": "Same game, one week apart. Three huts on Christmas Eve, a walled castle town by New Year's Eve.\n\nThe trick is four steps, and it works on anything you can see. Copy this:\n\n\"Here is a screenshot. Name the ONE thing that looks most wrong and why. Fix only that. Then take a new screenshot from the same spot and show me both side by side.\"\n\nWhy each part matters:\n1. A screenshot, because code can pass every test and still look bad.\n2. One thing, because \"make it look better\" changes everything and fixes nothing.\n3. The same spot, so you can see what actually changed.\n\nUse it on something else: your website, your slides, your logo.\n\nHow to test it: cover the labels and ask someone which picture is newer. If they can't tell, it isn't fixed yet.\n\nThe game is Fallowmarch, a medieval town builder that's coming to Steam. Tap the link in bio and leave your email to hear when the Steam page opens. Or comment TOWN and I'll send you the link and a full prompt.\n\nSave this for the next thing you build. What would you screenshot first?\n\n#claudeai #claudecode #gamedev #unrealengine #indiegame",
+    "note": "Fallowmarch before/after, keyword TOWN, videos/week/"
+  },
+  {
     "at": "2027-01-03T21:00:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/xqc_asm.mp4",
