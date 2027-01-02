@@ -2816,6 +2816,16 @@
     "note": "Fallowmarch: moving gameplay, 4 tools, Fraser voice. CTA link in bio + TOWN. Replaced cc_screen. videos/tools4/"
   },
   {
+    "at": "2027-01-02T19:30:00Z",
+    "style": "FIVE_CLONE",
+    "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_five_clone.mp4",
+    "cover": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_five_clone_9x16.jpg",
+    "trial": "manual",
+    "ytTitle": "You get 5 seconds to read this Claude prompt",
+    "caption": "My AI clone gave you five seconds. Take as long as you like here:\n\n\"Before you answer, ask me the 3 questions that would change your answer most. Wait for my reply. Then answer, and tell me what you're least sure of.\"\n\nPut your question first, then paste this after it.\n\nWhy it works: Claude can't see what you left out, so it often fills the gap with a guess. This makes it ask before it answers. The last line tells you which part to check yourself.\n\nUse it again for: planning a trip, pricing a job, or replying to a tricky email.\n\nTest it: ask the same question in two new chats, once with this and once without. Keep the one you'd act on.\n\nThe presenter is an AI clone of me, voice included, made on my own PC.\n\nSave this for your next big question.\n\n#claudeai #aiprompts #aiclone #productivity #aitips",
+    "note": "5-second loop with Sam's AI clone, videos/five5/"
+  },
+  {
     "at": "2027-01-02T21:00:00Z",
     "style": "3D",
     "url": "https://github.com/samlfranks-wq/claude-cheats-ig/releases/download/media-2026-10/cc_owed.mp4",
